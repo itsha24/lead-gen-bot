@@ -1,6 +1,69 @@
 {
- "updated": "2026-11-28T19:08:08+00:00",
+ "updated": "2026-11-29T01:33:53+00:00",
  "jobs": [
+  {
+   "date_found": "2026-11-28",
+   "title": "DevSecOps Engineer",
+   "company": "Rogers",
+   "location": "Brampton, Peel region",
+   "url": "https://www.adzuna.ca/details/5982204442?utm_medium=api&utm_source=67a2fd52",
+   "posted": "2026-11-28T20:22:13Z",
+   "keyword_matched": "Java developer",
+   "fit_score": 35,
+   "seniority": "intermediate",
+   "years_required": null,
+   "matched_skills": [
+    "Java",
+    "Python",
+    "AWS",
+    "GitHub"
+   ],
+   "missing_required": [
+    "Linux systems RHEL",
+    "Groovy",
+    "CI/CD tools (GitHub Actions, ADO, Jenkins)",
+    "Sonarqube",
+    "DevSecOps tools"
+   ],
+   "dealbreakers_hit": [],
+   "reason": "Your Java and Python match well, but this is a DevSecOps role which falls outside your target software development and QA roles, and lacks key infrastructure and CI/CD requirements.",
+   "description": "DevSecOps Engineer Our Technology team wakes up every day with one goal in mind - connecting Canadians to the people and things that matter most. Together, we are proud to support 30 million Canadians each month through managing a robust portfolio that champions leading-edge technology. We drive lar",
+   "description_source": "full posting",
+   "source": "Adzuna",
+   "outreach_note": "",
+   "outreach_subject": "",
+   "outreach_email": ""
+  },
+  {
+   "date_found": "2026-11-28",
+   "title": "Software Quality Assurance and Automation Test Engineer - ADAS Controllers",
+   "company": "CIeNET International",
+   "location": "Markham, York region",
+   "url": "https://www.adzuna.ca/details/5980826461?utm_medium=api&utm_source=67a2fd52",
+   "posted": "2026-11-27T09:16:04Z",
+   "keyword_matched": "test automation engineer",
+   "fit_score": 35,
+   "seniority": "intermediate",
+   "years_required": 2,
+   "matched_skills": [
+    "QA test automation",
+    "Python"
+   ],
+   "missing_required": [
+    "embedded software testing",
+    "Automotive domain experience",
+    "CAN/Ethernet communication protocols",
+    "INCA/CANoe/Vector CANalyzer / Vspy"
+   ],
+   "dealbreakers_hit": [],
+   "reason": "Your QA automation and Python match well, but this role requires specific automotive domain and embedded testing experience that you do not have.",
+   "description": "Job DescriptionJob Description Position Title: Software Quality Assurance and Automation Test Engineer - ADAS Controllers \\n \\n CIeNET is a mobile, automotive, telecom and enterprise software services and solutions research, engineering and development company founded in the U.S. in the year 2000. W",
+   "description_source": "full posting",
+   "source": "Adzuna",
+   "outreach_note": "",
+   "outreach_subject": "",
+   "outreach_email": ""
+  },
   {
    "date_found": "2026-11-28",
    "title": "AI Operations Specialist",
