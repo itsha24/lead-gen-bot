@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T19:34:11+00:00",
+ "updated": "2026-11-30T02:10:11+00:00",
  "jobs": [
   {
    "date_found": "2026-11-29",
@@ -54,6 +54,37 @@
    "outreach_note": "Hi Seaspan team, I applied for the QA Analyst II role. With my background in QA automation, C#, and Python, I can help build and maintain your test scripts. I would love to connect about the team's testing workflow. Thanks, Hassan Awan https://itsha24.github.io/Portfolio/…",
    "outreach_subject": "Application: QA Analyst II - Hassan Awan",
    "outreach_email": "Hi Hiring Team, My name is Hassan Awan, and I recently applied for the QA Analyst II position at Seaspan. With my professional experience in software development and QA test automation, alongside strong skills in Python, C#, and SQL, I am confident in my ability to contribute effectively to your quality assurance and testing processes. I am comfortable working with automated test frameworks and validating back-end system outputs. I would appreciate the opportunity to discuss how my background aligns with your testing needs for industrial and enterprise applications. Thank you for your time and consideration. Best regards, Hassan Awan https://itsha24.github.io/Portfolio/ https://www.linkedin.com/in/hawan24/"
+  },
+  {
+   "date_found": "2026-11-29",
+   "title": "Software Developer / Engineer, Mobile Applications",
+   "company": "Acara Solutions",
+   "location": "Abbotsford, Fraser Valley",
+   "url": "https://www.adzuna.ca/details/5981844484?utm_medium=api&utm_source=67a2fd52",
+   "posted": "2026-11-28T09:18:28Z",
+   "keyword_matched": "backend developer",
+   "fit_score": 50,
+   "seniority": "intermediate",
+   "years_required": null,
+   "matched_skills": [
+    "React Native",
+    "RESTful APIs",
+    "SQL databases",
+    "AWS",
+    "Unit, integration, and end-to-end testing"
+   ],
+   "missing_required": [
+    "Native iOS/Android or advanced mobile framework expertise",
+    "Mobile UI/UX design tools (Figma, Adobe XD)"
+   ],
+   "dealbreakers_hit": [],
+   "reason": "Your React Native and API skills match well, but this intermediate mobile role expects broader full-stack and mobile UI/UX design ownership.",
+   "description": "Job DescriptionJob Description\\n Job Title: Software Developer / Engineer, Mobile Applications\\n\\n\\n Location: Abbotsford, BC\\n\\n\\n Employment Type: Permanent, Full-Time, Direct Placement\\n\\n\\n \\n\\n\\n About the Opportunity: \\n\\n\\n \\n\\n\\n The Software Developer/Engineer, Mobile Applications will join",
+   "description_source": "full posting",
+   "source": "Adzuna",
+   "outreach_note": "",
+   "outreach_subject": "",
+   "outreach_email": ""
   },
   {
    "date_found": "2026-11-29",
