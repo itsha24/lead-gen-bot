@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T13:53:44+00:00",
+ "updated": "2026-12-03T20:42:56+00:00",
  "jobs": [
   {
    "date_found": "2026-12-03",
@@ -54,6 +54,34 @@
    "outreach_note": "Hi, I applied for the QA Engineer I role at Paymentus. With my 2 years of experience in Java and QA test automation, I am confident I can contribute to your testing frameworks. Let us connect if you are open to a brief chat.",
    "outreach_subject": "Application: QA Engineer I - Hassan Awan",
    "outreach_email": "Hi Hiring Team,\n\nI am writing to express my interest in the QA Engineer I position at Paymentus. Having recently applied through your careers page, I wanted to reach out directly.\n\nWith two years of professional software development experience specializing in Java and QA test automation, I have built strong expertise in creating test frameworks, executing automated tests, and working with REST APIs and SQL.\n\nMy background includes hands-on experience in fast-paced agile environments where quality assurance and test coverage are paramount. I would welcome the opportunity to discuss how my technical skills align with your QA team's goals.\n\nWould you be open to a brief chat, or could you point me to the right person to speak with regarding this role?\n\nBest regards,\n\nHassan Awan\nhttps://itsha24.github.io/Portfolio/\nhttps://www.linkedin.com/in/hawan24/"
+  },
+  {
+   "date_found": "2026-12-03",
+   "title": "Développeur(euse) Logiciel / Software Developer - C#/.NET/Web",
+   "company": "Genetec",
+   "location": "Montréal, Québec",
+   "url": "https://www.adzuna.ca/details/5986353937?utm_medium=api&utm_source=67a2fd52",
+   "posted": "2026-12-02T09:05:51Z",
+   "keyword_matched": "C# developer",
+   "fit_score": 68,
+   "seniority": "junior",
+   "years_required": null,
+   "matched_skills": [
+    "C# / ASP.NET",
+    "REST APIs",
+    "QA test automation"
+   ],
+   "missing_required": [
+    "Typescript/Angular"
+   ],
+   "dealbreakers_hit": [],
+   "reason": "Your C# and .NET experience match this junior-leaning role well, though it expects familiarity with TypeScript and Angular which are gaps.",
+   "description": "Job DescriptionJob Description Aperçu du poste : \\n L’équipe de développement Web est à la recherche d’une personne autonome possédant une solide expérience en développement logiciel Web afin de contribuer à l’évolution d’une application Web utilisée à grande échelle. \\n Nous recherchons une personn",
+   "description_source": "full posting",
+   "source": "Adzuna",
+   "outreach_note": "Hi, I just applied to the Software Developer role at Genetec. With my background in C# and backend development, I would love to connect and learn more about your web team.",
+   "outreach_subject": "Candidature - Software Developer (C#/.NET)",
+   "outreach_email": "Hi [Name],\n\nI am writing to let you know that I have applied for the Software Developer position at Genetec in Montreal. With my professional experience in software development and strong skills in C# and ASP.NET, I am well-prepared to contribute to your web development team and help maintain high-quality applications.\n\nI am comfortable working in both English and French, and I appreciate how closely your team collaborates with quality assurance.\n\nCould we set up a brief chat to discuss how my background aligns with your team's current projects?\n\nBest regards,\n\nHassan Awan\nhttps://itsha24.github.io/Portfolio/\nhttps://www.linkedin.com/in/hawan24/"
   },
   {
    "date_found": "2026-12-03",
@@ -140,6 +168,60 @@
   },
   {
    "date_found": "2026-12-03",
+   "title": "Esports Web Developer - Rainbow Six Siege",
+   "company": "Ubisoft",
+   "location": "Montreal, QC, CA",
+   "url": "https://jobs.smartrecruiters.com/Ubisoft2/744000165054954-esports-web-developer-rainbow-six-siege",
+   "posted": "2026-12-03T14:26:04.135000+00:00",
+   "keyword_matched": "company board",
+   "fit_score": 45,
+   "seniority": "intermediate",
+   "years_required": null,
+   "matched_skills": [
+    "C#"
+   ],
+   "missing_required": [
+    "TypeScript",
+    "React",
+    "Next.js"
+   ],
+   "dealbreakers_hit": [],
+   "reason": "Your C# background matches the asset requirement, but the role asks for advanced TypeScript and React/Next.js with intermediate responsibilities.",
+   "description": "As an esports web developer at Ubisoft Montréal, you will help develop modern web applications using TypeScript, React and Next.js for the Rainbow Six Siege esports ecosystem. You’ll contribute throughout each project, from reviewing requirements to testing and debugging, in collaboration with teams",
+   "description_source": "full posting",
+   "source": "Ubisoft careers",
+   "outreach_note": "",
+   "outreach_subject": "",
+   "outreach_email": ""
+  },
+  {
+   "date_found": "2026-12-03",
+   "title": "Développeuse, développeur Web Esport - Rainbow Six Siege",
+   "company": "Ubisoft",
+   "location": "Montreal, QC, CA",
+   "url": "https://jobs.smartrecruiters.com/Ubisoft2/744000165052540-developpeuse-developpeur-web-esport-rainbow-six-siege",
+   "posted": "2026-12-03T14:15:38.422000+00:00",
+   "keyword_matched": "company board",
+   "fit_score": 45,
+   "seniority": "intermediate",
+   "years_required": null,
+   "matched_skills": [],
+   "missing_required": [
+    "TypeScript",
+    "React",
+    "Next.js"
+   ],
+   "dealbreakers_hit": [],
+   "reason": "Your React and full-stack background match your interests, but this role asks for advanced TypeScript and Next.js which you only have working or missing experience in, plus intermediate architecture ownership.",
+   "description": "Description de la compagnie Ubisoft est une référence mondiale du jeu vidéo, avec des équipes réparties aux quatre coins du monde qui créent des expériences de jeu originales et mémorables, de Assassin’s Creed à Rainbow Six en passant par Just Dance et bien d’autres encore. Nous croyons que la diver",
+   "description_source": "full posting",
+   "source": "Ubisoft careers",
+   "outreach_note": "",
+   "outreach_subject": "",
+   "outreach_email": ""
+  },
+  {
+   "date_found": "2026-12-03",
    "title": "Platform Engineer - Sales and Incentive Applications",
    "company": "Four Seasons",
    "location": "Canada",
@@ -162,6 +244,36 @@
    "description": "About Four Seasons: Four Seasons is powered by our people. We are a collective of individuals who crave to become better, to push ourselves to new heights and to treat each other as we wish to be treated in return. Our team members around the world create amazing experiences for our guests, resident",
    "description_source": "full posting",
    "source": "Adzuna",
+   "outreach_note": "",
+   "outreach_subject": "",
+   "outreach_email": ""
+  },
+  {
+   "date_found": "2026-12-03",
+   "title": "Cyber Defense & Response Engineer",
+   "company": "Coinbase",
+   "location": "Remote - USA",
+   "url": "https://www.coinbase.com/careers/positions/8439388?gh_jid=8439388",
+   "posted": "2026-12-03T20:18:07+00:00",
+   "keyword_matched": "company board",
+   "fit_score": 35,
+   "seniority": "intermediate",
+   "years_required": 2,
+   "matched_skills": [
+    "AWS"
+   ],
+   "missing_required": [
+    "security operations",
+    "incident response",
+    "threat hunting",
+    "SIEM and EDR telemetry",
+    "SOAR platforms"
+   ],
+   "dealbreakers_hit": [],
+   "reason": "This is a Cyber Defense & Response Engineer role requiring specialized security operations experience, which falls outside your target software development and QA automation roles.",
+   "description": "Ready to do the most impactful work of your career? Coinbase is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives and prediction markets, use stablecoins, and connect AI agents with clear controls. The bar is high and the ",
+   "description_source": "full posting",
+   "source": "Coinbase careers",
    "outreach_note": "",
    "outreach_subject": "",
    "outreach_email": ""
@@ -243,6 +355,37 @@
    "dealbreakers_hit": [],
    "reason": "This is an AI Engineer role in the wrong field (AI/ML research and security engineering rather than your target software development or QA automation), and hits your avoid roles criteria for specialized ML/AI engineering.",
    "description": "Job Description Insight Global is seeking an experienced AI Developer / Engineer to support the productionization, scaling, monitoring, and ongoing enhancement of an Azure-native, LLM-powered application security scanning platform. This individual will work on a platform leveraging Large Language Mo",
+   "description_source": "full posting",
+   "source": "Adzuna",
+   "outreach_note": "",
+   "outreach_subject": "",
+   "outreach_email": ""
+  },
+  {
+   "date_found": "2026-12-03",
+   "title": "Développeur logiciel, Backend SharePoint / Software Developer, SharePoint Backend",
+   "company": "Montrium Inc",
+   "location": "Montréal, Québec",
+   "url": "https://www.adzuna.ca/details/5986298511?utm_medium=api&utm_source=67a2fd52",
+   "posted": "2026-12-02T08:20:04Z",
+   "keyword_matched": "backend developer",
+   "fit_score": 30,
+   "seniority": "senior",
+   "years_required": 5,
+   "matched_skills": [
+    "C# / ASP.NET",
+    "REST APIs"
+   ],
+   "missing_required": [
+    "SharePoint applications or Microsoft platform development",
+    "SharePoint APIs, SDKs, object models, web services",
+    "SharePoint lists, libraries, content types, metadata"
+   ],
+   "dealbreakers_hit": [
+    "Requires 5+ years of experience"
+   ],
+   "reason": "Your C# background matches part of the tech stack, but it requires 5 or more years of experience which hits your dealbreaker.",
+   "description": "Job DescriptionJob Description Software Developer, SharePoint Backend \\n \\n Location: Montreal, Canada / Hybrid \\n Employment type: Full-time \\n Company: Montrium inc. \\n \\n Please note: This is a hybrid Montreal-based role. Candidates must either currently reside within commuting distance of Montre",
    "description_source": "full posting",
    "source": "Adzuna",
    "outreach_note": "",
@@ -645,6 +788,32 @@
    "dealbreakers_hit": [],
    "reason": "This is a senior SAP Integration Consultant role requiring specialised enterprise SAP BTP and S/4HANA migration experience which does not match your background.",
    "description": "Job DescriptionJob Description Job Title: SAP Integration Consultant BTP / Integration Suite (CPI) SAP S/4HANA \\n Location: Montreal, QC \\n Duration: 12 months contract \\nHybrid: 3 days per week in office \\n\\n Job Description: \\n\\n \\n We re Finding Better WaysTM to deliver one of largest digital tra",
+   "description_source": "full posting",
+   "source": "Adzuna",
+   "outreach_note": "",
+   "outreach_subject": "",
+   "outreach_email": ""
+  },
+  {
+   "date_found": "2026-12-03",
+   "title": "Junior Procurement Specialist",
+   "company": "Valard Construction",
+   "location": "Edmonton, Edmonton region",
+   "url": "https://www.adzuna.ca/details/5988424073?utm_medium=api&utm_source=67a2fd52",
+   "posted": "2026-12-03T13:27:26Z",
+   "keyword_matched": "junior developer",
+   "fit_score": 0,
+   "seniority": "junior",
+   "years_required": 2,
+   "matched_skills": [],
+   "missing_required": [
+    "Procurement",
+    "Contract management",
+    "Strategic sourcing"
+   ],
+   "dealbreakers_hit": [],
+   "reason": "This is a procurement and supply chain role, which is outside of your software development and technical background.",
+   "description": "Our Corporate Supply Chain group is currently looking to add a Junior Procurement Specialist to our growing team, based in Edmonton or Calgary, AB. Reporting to the Procurement Manager, we need a detail-oriented professional with a foundation in procurement practices and a collaborative approach to ",
    "description_source": "full posting",
    "source": "Adzuna",
    "outreach_note": "",
