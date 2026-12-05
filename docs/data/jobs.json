@@ -1,6 +1,62 @@
 {
- "updated": "2026-12-04T20:00:10+00:00",
+ "updated": "2026-12-05T02:42:05+00:00",
  "jobs": [
+  {
+   "date_found": "2026-12-04",
+   "title": "Software Developer, Platform",
+   "company": "Nakisa",
+   "location": "Montréal, Québec",
+   "url": "https://www.adzuna.ca/details/5988670140?utm_medium=api&utm_source=67a2fd52",
+   "posted": "2026-12-03T17:38:05Z",
+   "keyword_matched": "QA developer",
+   "fit_score": 85,
+   "seniority": "junior",
+   "years_required": 2,
+   "matched_skills": [
+    "Java",
+    "Spring Boot",
+    "REST APIs",
+    "SQL / PostgreSQL",
+    "React / React Native",
+    "Python"
+   ],
+   "missing_required": [],
+   "dealbreakers_hit": [],
+   "reason": "Your Java, Spring Boot, and PostgreSQL background fits this junior platform role well, meeting the 2 years experience requirement.",
+   "description": "Job DescriptionJob Description\\n About Nakisa \\n\\n\\n \\n\\n\\n Nakisa is a global leader in AI-powered enterprise software for Human Resources, Financial Management, and Commercial Real Estate (CRE). Our cloud platform powers mission-critical operations for 1,100+ organizations in 135 countries and ser",
+   "description_source": "full posting",
+   "source": "Adzuna",
+   "outreach_note": "Hi Nakisa team, I recently applied for the Software Developer, Platform role. With 2 years of experience building backend services in Java and Spring Boot alongside React, I am eager to contribute to your cloud-native products. Let us connect if you need a quick chat.",
+   "outreach_subject": "Application: Software Developer, Platform - Hassan Awan",
+   "outreach_email": "Hi [Name],\\n\\nI recently applied for the Software Developer, Platform role at Nakisa and wanted to reach out directly. With 2 years of professional software development experience, my background includes building robust backend services with Java, Spring Boot, and RESTful APIs, alongside full-stack work with React and PostgreSQL. Your focus on secure, privacy-first enterprise AI aligns closely with my interests and technical skills.\\n\\nI would love to discuss how my background in backend engineering and API design can support your Platform Engineering team.\\n\\nBest regards,\\n\\nHassan Awan\\nhttps://itsha24.github.io/Portfolio/\\nhttps://www.linkedin.com/in/hawan24/"
+  },
+  {
+   "date_found": "2026-12-04",
+   "title": "Développeur(euse) logiciel / Software Developer - GoLang",
+   "company": "Genetec",
+   "location": "Montréal, Québec",
+   "url": "https://www.adzuna.ca/details/5987647353?utm_medium=api&utm_source=67a2fd52",
+   "posted": "2026-12-03T05:35:36Z",
+   "keyword_matched": "backend developer",
+   "fit_score": 68,
+   "seniority": "junior",
+   "years_required": null,
+   "matched_skills": [
+    "REST APIs",
+    "backend services"
+   ],
+   "missing_required": [
+    "Go"
+   ],
+   "dealbreakers_hit": [],
+   "reason": "Your backend experience and professional French match this junior-inclusive role well, though Go is a missing required technology.",
+   "description": "Job DescriptionJob Description La dynamique de votre équipe : \\n Nous sommes à la recherche de développeurs logiciels passionnés ayant différents niveaux d’expérience — des personnes talentueuses en début de carrière aux professionnels chevronnés — afin de se joindre à l’une de nos équipes d’ingénie",
+   "description_source": "full posting",
+   "source": "Adzuna",
+   "outreach_note": "Hi [Name], I recently applied to the Software Developer - GoLang role. With my backend and API development background plus professional bilingualism, I am eager to contribute to Genetec. Let us connect if you have a moment.",
+   "outreach_subject": "Application: Software Developer - GoLang - Hassan Awan",
+   "outreach_email": "Hi [Name],\\n\\nI recently applied for the Software Developer - GoLang position at Genetec and wanted to reach out directly. With two years of professional software development experience focusing on backend services and APIs, combined with professional fluency in both French and English, I am excited about the opportunity to build scalable cloud-native systems with your team.\\n\\nWhile my core backend experience is in Java and C#, I am very comfortable learning new languages quickly and have a strong interest in developing production software in Go.\\n\\nDo you have a few minutes for a quick chat about the team, or could you point me to the right person to speak with regarding this role?\\n\\nBest regards,\\n\\nHassan Awan\\nhttps://itsha24.github.io/Portfolio/\\nhttps://www.linkedin.com/in/hawan24/"
+  },
   {
    "date_found": "2026-12-04",
    "title": "Java Developer",
@@ -52,6 +108,159 @@
    "dealbreakers_hit": [],
    "reason": "Your C# and SQL match, but it is an intermediate role asking for 2 to 4 years of experience and missing TypeScript.",
    "description": "Job DescriptionJob Description At SQM, our mission is to help call centers use our software to improve customer satisfaction, one agent at a time. SQM is a leading quality assurance (QA) and customer experience analytics company, ranked the #1 QA solution on G2 for customer satisfaction in the Ameri",
+   "description_source": "full posting",
+   "source": "Adzuna",
+   "outreach_note": "",
+   "outreach_subject": "",
+   "outreach_email": ""
+  },
+  {
+   "date_found": "2026-12-04",
+   "title": "Développeur de Tests Automatisés / Test Automation Developer",
+   "company": "OPAL-RT",
+   "location": "Montréal, Québec",
+   "url": "https://www.adzuna.ca/details/5987643301?utm_medium=api&utm_source=67a2fd52",
+   "posted": "2026-12-03T05:28:34Z",
+   "keyword_matched": "software developer in test",
+   "fit_score": 30,
+   "seniority": "intermediate",
+   "years_required": 3,
+   "matched_skills": [
+    "QA test automation"
+   ],
+   "missing_required": [
+    "Python",
+    "MATLAB/Simulink"
+   ],
+   "dealbreakers_hit": [
+    "Requires 5+ years of experience"
+   ],
+   "reason": "Your QA test automation matches the posting, but it requires 3-5 years of experience which hits your dealbreaker for experience requirements.",
+   "description": "Job DescriptionJob Description English will follow \\n \\n OPAL-RT Technologies recherche un Développeur en Automatisation de Tests. \\n À propos d’OPAL-RT Technologies : \\n \\n Leader mondial dans la diversité des applications, nos outils sont utilisés dans une multitude de secteurs tels que l'automobi",
+   "description_source": "full posting",
+   "source": "Adzuna",
+   "outreach_note": "",
+   "outreach_subject": "",
+   "outreach_email": ""
+  },
+  {
+   "date_found": "2026-12-04",
+   "title": "Software Engineer, Asset Management Digital Solutions (AMDS)",
+   "company": "KPMG",
+   "location": "Toronto, Ontario",
+   "url": "https://www.adzuna.ca/details/5990269536?utm_medium=api&utm_source=67a2fd52",
+   "posted": "2026-12-04T20:23:54Z",
+   "keyword_matched": "software developer in test",
+   "fit_score": 30,
+   "seniority": "intermediate",
+   "years_required": 3,
+   "matched_skills": [
+    "C# / ASP.NET",
+    "REST APIs",
+    "SQL / PostgreSQL"
+   ],
+   "missing_required": [
+    "Vue.js",
+    "Microsoft Azure",
+    "Entity Framework Core"
+   ],
+   "dealbreakers_hit": [
+    "Requires 5+ years of experience"
+   ],
+   "reason": "Your C# and API skills match well, but this role requires 3+ years of experience which hits your dealbreaker for 5+ years or more strict requirements, and asks for intermediate-to-senior Microsoft stack ownership.",
+   "description": "Overview At KPMG in Canada, our people bring their unique perspectives to Canada's most important challenges. Here, you can build momentum that reaches beyond our business, develop skills for the future, and take ownership of your career with support at every stage. Join a firm where your career can",
+   "description_source": "full posting",
+   "source": "Adzuna",
+   "outreach_note": "",
+   "outreach_subject": "",
+   "outreach_email": ""
+  },
+  {
+   "date_found": "2026-12-04",
+   "title": "Java Backend Developer 1016 Remote",
+   "company": "Veracity Ventures Inc.",
+   "location": "Canada",
+   "url": "https://www.adzuna.ca/details/5990023891?utm_medium=api&utm_source=67a2fd52",
+   "posted": "2026-12-04T17:36:39Z",
+   "keyword_matched": "backend developer",
+   "fit_score": 30,
+   "seniority": "intermediate",
+   "years_required": 4,
+   "matched_skills": [
+    "Java",
+    "Spring Boot",
+    "REST APIs",
+    "React"
+   ],
+   "missing_required": [
+    "Hibernate",
+    "Microservices architecture"
+   ],
+   "dealbreakers_hit": [
+    "Requires 5+ years of experience"
+   ],
+   "reason": "Your Java and Spring Boot match well, but this role requires 4+ years of experience which exceeds your 2 years.",
+   "description": "Job DescriptionJob DescriptionHiring: Java Backend Developer – Canada (Remote) Location: Canada\\n Experience: 4+ Years\\n Work Authorization: Open Work Permit (OWP), Permanent Resident (PR), Canadian Citizen\\n \\n \\n \\nJob Description\\n \\n \\n \\nWe are looking for an experienced Java Full Stack Develop",
+   "description_source": "full posting",
+   "source": "Adzuna",
+   "outreach_note": "",
+   "outreach_subject": "",
+   "outreach_email": ""
+  },
+  {
+   "date_found": "2026-12-04",
+   "title": "Data Analytical Specialist / Scientist",
+   "company": "Innosystech Inc",
+   "location": "Toronto, Ontario",
+   "url": "https://www.adzuna.ca/details/5990023235?utm_medium=api&utm_source=67a2fd52",
+   "posted": "2026-12-04T17:33:14Z",
+   "keyword_matched": "Java developer",
+   "fit_score": 30,
+   "seniority": "senior",
+   "years_required": null,
+   "matched_skills": [
+    "SQL",
+    "Python"
+   ],
+   "missing_required": [
+    "Data system architecture",
+    "PowerBI / Tableau",
+    "Security clearance"
+   ],
+   "dealbreakers_hit": [
+    "Requires security clearance"
+   ],
+   "reason": "This is a senior-level data science and architecture role that requires OPP Level 2 security clearance, which hits your dealbreakers and avoids roles.",
+   "description": "Job DescriptionJob Description Job Title: Data Analytical Specialist/Scientist - Senior \\n\\n Location: Toronto / North Bay \\n\\n Work Model: Hybrid \\n\\n Duration: 12 months \\n\\n Extension: 2 Times \\n\\n Security Clearance: OPP Level 2 \\n\\n\\n Must Haves \\n\\n \\n\\tExperience collecting, cleansing, and as",
+   "description_source": "full posting",
+   "source": "Adzuna",
+   "outreach_note": "",
+   "outreach_subject": "",
+   "outreach_email": ""
+  },
+  {
+   "date_found": "2026-12-04",
+   "title": "Developer",
+   "company": "JAVA Holdings Ltd.",
+   "location": "Edmonton, Edmonton region",
+   "url": "https://www.adzuna.ca/details/5989996051?utm_medium=api&utm_source=67a2fd52",
+   "posted": "2026-12-04T17:00:44Z",
+   "keyword_matched": "C# developer",
+   "fit_score": 30,
+   "seniority": "intermediate",
+   "years_required": 3,
+   "matched_skills": [
+    "C# / ASP.NET",
+    "React / React Native",
+    "REST APIs",
+    "SQL / PostgreSQL"
+   ],
+   "missing_required": [],
+   "dealbreakers_hit": [
+    "Requires 5+ years of experience"
+   ],
+   "reason": "Your C# and React skills match well, but the role requires 3-5 years of experience which triggers your dealbreaker of roles asking for 5+ years (or more than your current level).",
+   "description": "Java Holdings Ltd. owns a portfolio of companies and provides high-level execution support for large utility, oil and gas, and power generation projects, with a focus on EPCM (Engineering, Procurement, Construction & Management) services. We are seeking a motivated, detail-oriented Developer, to joi",
    "description_source": "full posting",
    "source": "Adzuna",
    "outreach_note": "",
@@ -699,6 +908,35 @@
    "dealbreakers_hit": [],
    "reason": "This is a senior Solution Designer role requiring technical leadership, data warehousing, and architecture experience, which hits your avoid roles for senior positions.",
    "description": "CGI Canada Career - Java Developer By playing this video you consent to Google/YouTube processing your data and using cookies – Learn more. Position Description: Senior Solution Designer to design solutions across Speech AI, contact centre technology, data warehousing, reporting, and integrations. T",
+   "description_source": "full posting",
+   "source": "Adzuna",
+   "outreach_note": "",
+   "outreach_subject": "",
+   "outreach_email": ""
+  },
+  {
+   "date_found": "2026-12-04",
+   "title": "Traffic Engineer",
+   "company": "WSP Canada",
+   "location": "Toronto, Ontario",
+   "url": "https://www.adzuna.ca/details/5990269745?utm_medium=api&utm_source=67a2fd52",
+   "posted": "2026-12-04T20:24:07Z",
+   "keyword_matched": "C# developer",
+   "fit_score": 0,
+   "seniority": "senior",
+   "years_required": 5,
+   "matched_skills": [
+    "C#"
+   ],
+   "missing_required": [
+    "Civil or Transportation Engineering degree",
+    "PEO licensing in Ontario",
+    "traffic engineering experience",
+    "traffic simulation modelling"
+   ],
+   "dealbreakers_hit": [],
+   "reason": "This is a Traffic Engineer role requiring civil engineering education and PEO licensing, which is completely outside your software development field.",
+   "description": "What if you could redefine what's possible? With us, you can. With us, you can. You want Purpose. Growth. Opportunity. People who get it. We are the home of ambitious, passionate, and innovative world shapers. With an unmatched breadth and depth of engineering, advisory and science-based expertise, ",
    "description_source": "full posting",
    "source": "Adzuna",
    "outreach_note": "",
