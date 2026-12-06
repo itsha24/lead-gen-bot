@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T19:33:30+00:00",
+ "updated": "2026-12-06T01:52:56+00:00",
  "jobs": [
   {
    "date_found": "2026-12-05",
@@ -120,6 +120,34 @@
   },
   {
    "date_found": "2026-12-05",
+   "title": ".Net Fullstack Developer - Développeur(euse) Fullstack .Net",
+   "company": "Nectari Software Inc.",
+   "location": "Montréal, Québec",
+   "url": "https://www.adzuna.ca/details/5988668948?utm_medium=api&utm_source=67a2fd52",
+   "posted": "2026-12-03T17:36:03Z",
+   "keyword_matched": "C# developer",
+   "fit_score": 35,
+   "seniority": "intermediate",
+   "years_required": 3,
+   "matched_skills": [
+    "C# / ASP.NET",
+    "React",
+    "SQL / PostgreSQL"
+   ],
+   "missing_required": [
+    "3+ years of web development experience"
+   ],
+   "dealbreakers_hit": [],
+   "reason": "Although your C# / ASP.NET, React, and SQL skills match well, the role requires at least 3 years of web development experience.",
+   "description": "Job DescriptionJob Description Qui sommes-nous ? \\n \\n Nectari Software Inc. est un leader mondial en matière d'intelligence d'affaires pour les petites et moyennes entreprises. Forts de plusieurs décennies d'expertise et d'une solide base en innovation, notre mission est d'aider les organisations à",
+   "description_source": "full posting",
+   "source": "Adzuna",
+   "outreach_note": "",
+   "outreach_subject": "",
+   "outreach_email": ""
+  },
+  {
+   "date_found": "2026-12-05",
    "title": "Full Stack Developer",
    "company": "Actalent",
    "location": "Brampton, Peel region",
@@ -211,6 +239,71 @@
   },
   {
    "date_found": "2026-12-05",
+   "title": "SAP BTP Full Stack Developer - Développeur Full Stack SAP BTP",
+   "company": "SDA",
+   "location": "Montréal, Québec",
+   "url": "https://www.adzuna.ca/details/5988664398?utm_medium=api&utm_source=67a2fd52",
+   "posted": "2026-12-03T17:30:33Z",
+   "keyword_matched": "backend developer",
+   "fit_score": 20,
+   "seniority": "senior",
+   "years_required": 7,
+   "matched_skills": [
+    "Java",
+    "Python",
+    "Git",
+    "REST APIs"
+   ],
+   "missing_required": [
+    "7+ years backend development experience",
+    "2+ years hands-on with SAP BTP (Cloud Foundry/Kyma, CAP, BTP services)",
+    "SAP HANA",
+    "SAP Cloud Connector",
+    "BTP Security (OAuth2)"
+   ],
+   "dealbreakers_hit": [
+    "Requires 5+ years of experience"
+   ],
+   "reason": "This role requires 7+ years of backend experience and specialized SAP BTP expertise, triggering your dealbreaker of requiring 5+ years.",
+   "description": "Job DescriptionJob Description About SDA \\n At SDA, we specialize in helping enterprises unlock the full value of the SAP Business Technology Platform (SAP BTP). We do this through two complementary pillars: \\n \\nProducts: We design and deliver innovative, user-centric solutions on SAP BTP, availabl",
+   "description_source": "full posting",
+   "source": "Adzuna",
+   "outreach_note": "",
+   "outreach_subject": "",
+   "outreach_email": ""
+  },
+  {
+   "date_found": "2026-12-05",
+   "title": "MERN Stack / Full Stack Developer Remote 1016",
+   "company": "Veracity Ventures Inc.",
+   "location": "Canada",
+   "url": "https://www.adzuna.ca/details/5991542189?utm_medium=api&utm_source=67a2fd52",
+   "posted": "2026-12-05T17:31:39Z",
+   "keyword_matched": "backend developer",
+   "fit_score": 20,
+   "seniority": "intermediate",
+   "years_required": 4,
+   "matched_skills": [
+    "React",
+    "REST APIs"
+   ],
+   "missing_required": [
+    "Node.js",
+    "Express.js",
+    "MongoDB",
+    "Angular"
+   ],
+   "dealbreakers_hit": [],
+   "reason": "This role requires 4+ years of experience and dedicated MERN stack proficiency (Node.js, Express, MongoDB) which does not align with your background.",
+   "description": "Job DescriptionJob DescriptionHiring: MERN Stack / Full Stack Developer – Canada (Remote) Location: Canada\\n Work Mode: Remote\\n Experience: 4+ Years\\n Work Authorization: Open Work Permit (OWP), Permanent Resident (PR), Canadian Citizen.\\n \\n \\n \\nJob Description\\n \\n \\n \\nWe are looking for an exp",
+   "description_source": "full posting",
+   "source": "Adzuna",
+   "outreach_note": "",
+   "outreach_subject": "",
+   "outreach_email": ""
+  },
+  {
+   "date_found": "2026-12-05",
    "title": "Networking QA Developer, Hybrid in Kanata, Ottawa",
    "company": "Cisco",
    "location": "Kanata, Ottawa region",
@@ -234,6 +327,79 @@
    ],
    "reason": "This role triggers your 5+ years dealbreaker and demands specialized Layer 2/3 networking protocol testing experience that you lack.",
    "description": "The application window is expected to close on: 12/28/2026 NOTE: Job posting may be removed earlier if the position is filled or if a sufficient number of applications are received. This role is a hybrid position, located in Cisco's Kanata, Ottawa office. Meet the Team Cisco Catalyst 1200/1300 Serie",
+   "description_source": "full posting",
+   "source": "Adzuna",
+   "outreach_note": "",
+   "outreach_subject": "",
+   "outreach_email": ""
+  },
+  {
+   "date_found": "2026-12-05",
+   "title": "Manufacturing Test Software Engineer",
+   "company": "dcbel Inc",
+   "location": "Montréal, Québec",
+   "url": "https://www.adzuna.ca/details/5988664570?utm_medium=api&utm_source=67a2fd52",
+   "posted": "2026-12-03T17:30:43Z",
+   "keyword_matched": "software developer in test",
+   "fit_score": 15,
+   "seniority": "senior",
+   "years_required": null,
+   "matched_skills": [],
+   "missing_required": [],
+   "dealbreakers_hit": [],
+   "reason": "Full posting requires 5+ years — filtered without AI.",
+   "description": "Job DescriptionJob Description dcbel Inc. (www.dcbel.energy) is a growing company developing technology and designing products that will make clean, efficient, and sustainable energy accessible to all — because everyone in the world deserves energy without compromise. \\n \\n dcbel at the leading edge",
+   "description_source": "full posting",
+   "source": "Adzuna",
+   "outreach_note": null,
+   "outreach_subject": null,
+   "outreach_email": null
+  },
+  {
+   "date_found": "2026-12-05",
+   "title": "Software Developer - Toronto, ON (Hybrid)",
+   "company": "Amicis Global",
+   "location": "Toronto, Ontario",
+   "url": "https://www.adzuna.ca/details/5991311164?utm_medium=api&utm_source=67a2fd52",
+   "posted": "2026-12-05T11:30:55Z",
+   "keyword_matched": "Java developer",
+   "fit_score": 15,
+   "seniority": "senior",
+   "years_required": null,
+   "matched_skills": [],
+   "missing_required": [],
+   "dealbreakers_hit": [],
+   "reason": "Full posting requires 8+ years — filtered without AI.",
+   "description": "Job DescriptionJob DescriptionTitle: Software Developer\\n\\nLocation: Toronto, ON (Hybrid)\\n\\nDuration: 12+ Months\\n\\n \\n\\nDescription:\\n\\nResponsibilities\\n\\n• Required to translate technical systems specifications into working, tested applications.\\n\\n \\n\\nThis includes:\\n\\ndeveloping detailed prog",
+   "description_source": "full posting",
+   "source": "Adzuna",
+   "outreach_note": null,
+   "outreach_subject": null,
+   "outreach_email": null
+  },
+  {
+   "date_found": "2026-12-05",
+   "title": "Release Train Engineer, Deloitte Global Technology",
+   "company": "Deloitte",
+   "location": "Toronto, Ontario",
+   "url": "https://www.adzuna.ca/details/5991800789?utm_medium=api&utm_source=67a2fd52",
+   "posted": "2026-12-05T20:23:42Z",
+   "keyword_matched": "software developer in test",
+   "fit_score": 15,
+   "seniority": "senior",
+   "years_required": 4,
+   "matched_skills": [
+    "QA test automation"
+   ],
+   "missing_required": [
+    "3+ years of Program Management or RTE experience",
+    "SAFe Agile framework facilitation",
+    "4+ years of experience supporting software projects",
+    "Enterprise cross-functional project management"
+   ],
+   "dealbreakers_hit": [],
+   "reason": "This is a senior Agile program management and RTE role requiring 4+ years of experience, which falls outside your background in junior software development and QA.",
+   "description": "Job Type: Permanent Work Model: Hybrid Reference code: 134893 Primary Location: Toronto, ON All Available Locations: Toronto, ON; Calgary, AB; Halifax, NS; Ottawa, ON Our Purpose At Deloitte, our Purpose is to make an impact that matters. We exist to inspire and help our people, organizations, commu",
    "description_source": "full posting",
    "source": "Adzuna",
    "outreach_note": "",
