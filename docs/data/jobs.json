@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T09:18:42+00:00",
+ "updated": "2026-12-16T20:28:20+00:00",
  "jobs": [
   {
    "date_found": "2026-12-16",
@@ -28,6 +28,145 @@
    "outreach_note": "Hi [Name], I recently applied for the Quality Assurance Testing Specialist role. With my background in QA automation and Java, I would love to connect. Best, Hassan",
    "outreach_subject": "Application: Quality Assurance Testing Specialist - Hassan Awan",
    "outreach_email": "Hi [Name], I am writing to express my interest in the Quality Assurance Testing Specialist position at Scotiabank. I have recently submitted my application and wanted to connect directly. With two years of professional experience in software development and a strong focus on QA automation and Java, I have built reliable test code and integrated checks into pipelines. Your focus on building quality trust aligns well with my background in backend testing and REST APIs. I would appreciate a brief conversation about the team's testing infrastructure. Thank you for your time. Best regards, Hassan Awan https://itsha24.github.io/Portfolio/ https://www.linkedin.com/in/hawan24/"
+  },
+  {
+   "date_found": "2026-12-16",
+   "title": "Software Engineer I, Session Replay - Product Engineering",
+   "company": "EngRadar",
+   "location": "Greater Vancouver, British Columbia",
+   "url": "https://www.adzuna.ca/details/6006344636?utm_medium=api&utm_source=67a2fd52",
+   "posted": "2026-12-16T07:54:59Z",
+   "keyword_matched": "backend developer",
+   "fit_score": 75,
+   "seniority": "junior",
+   "years_required": null,
+   "matched_skills": [
+    "Java",
+    "Python",
+    "React"
+   ],
+   "missing_required": [],
+   "dealbreakers_hit": [],
+   "reason": "Your background matches this early-career software engineer role well, though TypeScript is listed as helpful rather than required.",
+   "description": "EngRadar / Amplitude Software Engineer I, Session Replay - Product Engineering Amplitude Amplitude is the employer — EngRadar is a job radar, not a recruiter. We track this posting from their own careers page and send you straight there; we never handle applications or CVs. Vancouver Full-time Poste",
+   "description_source": "full posting",
+   "source": "Adzuna",
+   "outreach_note": "Hi, I applied to the Software Engineer I role at Amplitude. With my background in Java and full-stack development, I can help build and improve the Session Replay product. Let us connect if you have a moment.",
+   "outreach_subject": "Application: Software Engineer I, Session Replay - Hassan Awan",
+   "outreach_email": "Hi [Name],\n\nI recently applied to the Software Engineer I, Session Replay position at Amplitude and wanted to reach out directly.\n\nWith two years of software development experience and a strong background in Java, Python, and React, I am well-prepared to contribute to your product engineering team and help build reliable, high-scale user experiences.\n\nCould we schedule a brief chat, or could you point me to the right person on the hiring team to connect with regarding this role?\n\nBest regards,\n\nHassan Awan\nhttps://itsha24.github.io/Portfolio/\nhttps://www.linkedin.com/in/hawan24/"
+  },
+  {
+   "date_found": "2026-12-16",
+   "title": "Software Engineer I, Session Replay - Product Engineering",
+   "company": "Amplitude",
+   "location": "Greater Vancouver, British Columbia",
+   "url": "https://www.adzuna.ca/details/6006189769?utm_medium=api&utm_source=67a2fd52",
+   "posted": "2026-12-16T05:38:27Z",
+   "keyword_matched": "backend developer",
+   "fit_score": 75,
+   "seniority": "junior",
+   "years_required": null,
+   "matched_skills": [
+    "Java",
+    "Python",
+    "QA test automation"
+   ],
+   "missing_required": [],
+   "dealbreakers_hit": [],
+   "reason": "Your background matches this early-career software engineer role well, though it is located in Vancouver.",
+   "description": "Amplitude is the leading AI analytics platform, helping over 5,200 customers—including Atlassian, Burger King, NBCUniversal, and Square—build better products and digital experiences. With powerful AI Agents embedded across our platform, teams can analyze, test, and optimize user experiences faster t",
+   "description_source": "full posting",
+   "source": "Adzuna",
+   "outreach_note": "Hi [Name], I recently applied to the Software Engineer I, Session Replay role at Amplitude. With my background in Java, Python, and full-stack development from my previous roles, I am confident I can contribute effectively to your team. I would love to connect.",
+   "outreach_subject": "Application for Software Engineer I, Session Replay - Hassan Awan",
+   "outreach_email": "Hi [Name],\n\nI recently applied for the Software Engineer I, Session Replay position at Amplitude and wanted to reach out directly. \n\nWith my professional experience as a software developer working with Java, Python, and modern backend and frontend systems, I am excited about the opportunity to build and improve product features at Amplitude.\n\nMy background includes hands-on development and testing across various technologies, which aligns well with the early-career focus of this role.\n\nDo you have a few minutes for a quick chat about the team, or could you point me to the right person to speak with regarding this position?\n\nBest regards,\n\nHassan Awan\nPortfolio: https://itsha24.github.io/Portfolio/\nLinkedIn: https://www.linkedin.com/in/hawan24/"
+  },
+  {
+   "date_found": "2026-12-16",
+   "title": "Software Developer - AI Projects",
+   "company": "Default Project",
+   "location": "Canada",
+   "url": "https://www.adzuna.ca/details/6006200619?utm_medium=api&utm_source=67a2fd52",
+   "posted": "2026-12-16T05:48:25Z",
+   "keyword_matched": "Java developer",
+   "fit_score": 50,
+   "seniority": "junior",
+   "years_required": 2,
+   "matched_skills": [
+    "Java"
+   ],
+   "missing_required": [
+    "MacBook",
+    "Python or JavaScript/TypeScript or Swift or Go"
+   ],
+   "dealbreakers_hit": [],
+   "reason": "Your Java background matches the requirements, but the role specifically asks for 2-3 years plus a Bachelor's from a prestigious institution and macOS development tools like Xcode/Swift, making it a stretch.",
+   "description": "Job DescriptionJob Description About the job Mercor connects elite creative and technical talent with leading AI research labs. Headquartered in San Francisco, our investors include Benchmark , General Catalyst , Peter Thiel , Adam D'Angelo , Larry Summers , and Jack Dorsey . Position: Software Deve",
+   "description_source": "full posting",
+   "source": "Adzuna",
+   "outreach_note": "",
+   "outreach_subject": "",
+   "outreach_email": ""
+  },
+  {
+   "date_found": "2026-12-16",
+   "title": "Full-Stack Software Developer / Développeur de logiciels généraliste",
+   "company": "Maples Group",
+   "location": "Montréal, Québec",
+   "url": "https://www.adzuna.ca/details/6006194640?utm_medium=api&utm_source=67a2fd52",
+   "posted": "2026-12-16T05:42:56Z",
+   "keyword_matched": "C# developer",
+   "fit_score": 35,
+   "seniority": "intermediate",
+   "years_required": 3,
+   "matched_skills": [
+    "C# / ASP.NET",
+    "React / React Native",
+    "REST APIs",
+    "SQL / PostgreSQL"
+   ],
+   "missing_required": [
+    "Angular or TypeScript",
+    "Azure DevOps / Cosmos DB"
+   ],
+   "dealbreakers_hit": [],
+   "reason": "Your C# and React skills match well, but this intermediate role requires 3 years of experience.",
+   "description": "Description Position at The Maples Group (Financial Services) Position: Full-Stack Software Developer Location: Montreal, Canada About Us The Maples Group is a global leader in financial services, trusted by many of the world’s largest hedge fund managers, private equity firms, and international cor",
+   "description_source": "full posting",
+   "source": "Adzuna",
+   "outreach_note": "",
+   "outreach_subject": "",
+   "outreach_email": ""
+  },
+  {
+   "date_found": "2026-12-16",
+   "title": "Full Stack Application Developer",
+   "company": "GTT, LLC",
+   "location": "Toronto, Ontario",
+   "url": "https://www.adzuna.ca/details/6006197735?utm_medium=api&utm_source=67a2fd52",
+   "posted": "2026-12-16T05:45:48Z",
+   "keyword_matched": "C# developer",
+   "fit_score": 35,
+   "seniority": "intermediate",
+   "years_required": 3,
+   "matched_skills": [
+    "C# / ASP.NET",
+    "SQL / PostgreSQL",
+    "REST APIs"
+   ],
+   "missing_required": [
+    "Angular",
+    "TypeScript",
+    "Microsoft Azure"
+   ],
+   "dealbreakers_hit": [],
+   "reason": "Your C# and SQL match well, but this role requires 3 years of experience and strong Angular/TypeScript skills which you lack.",
+   "description": "Job DescriptionJob Description Full Stack Application Developer Location: Toronto, ON Onsite Flexibility: Hybrid Contract Details Position Type: Contract Contract Duration: 6 months (with potential for extension) Pay Rate: C$80.00 C$85.00 / Hour (CAD) Shift / Schedule: Monday Friday, 9:00 AM 5:00 PM",
+   "description_source": "full posting",
+   "source": "Adzuna",
+   "outreach_note": "",
+   "outreach_subject": "",
+   "outreach_email": ""
   },
   {
    "date_found": "2026-12-16",
@@ -85,6 +224,237 @@
    "description": "WHO ARE WE?\n\nCohere is the leading security-first enterprise AI company.  We build cutting-edge foundation AI models and end-to-end products that are designed to solve real-world business problems.\n\nWe’re training and deploying frontier models for enterprises who are building AI systems. We believe ",
    "description_source": "full posting",
    "source": "Cohere careers",
+   "outreach_note": "",
+   "outreach_subject": "",
+   "outreach_email": ""
+  },
+  {
+   "date_found": "2026-12-16",
+   "title": "Anti-Cheat Programmer  (March of Giants)",
+   "company": "Ubisoft",
+   "location": "Montreal, QC, CA",
+   "url": "https://jobs.smartrecruiters.com/Ubisoft2/744000167419701-anti-cheat-programmer-march-of-giants-",
+   "posted": "2026-12-16T12:25:34.301000+00:00",
+   "keyword_matched": "company board",
+   "fit_score": 30,
+   "seniority": "senior",
+   "years_required": null,
+   "matched_skills": [],
+   "missing_required": [
+    "C++",
+    "Unreal Engine",
+    "gameplay programming"
+   ],
+   "dealbreakers_hit": [],
+   "reason": "This is a senior-level anti-cheat programmer role requiring C++ and Unreal Engine experience, which does not match your junior backend and QA profile.",
+   "description": "The incumbent is responsible for contributing to the mission of the March of Giants team, ensuring a fair, safe and competitive environment for the community. This role focuses on player safety and trust, with a strong emphasis on detecting and controlling scripting, botting and other behaviors that",
+   "description_source": "full posting",
+   "source": "Ubisoft careers",
+   "outreach_note": "",
+   "outreach_subject": "",
+   "outreach_email": ""
+  },
+  {
+   "date_found": "2026-12-16",
+   "title": "Programmeur·euse Anti-triche (March of Giants)",
+   "company": "Ubisoft",
+   "location": "Montreal, QC, CA",
+   "url": "https://jobs.smartrecruiters.com/Ubisoft2/744000167419469-programmeur-euse-anti-triche-march-of-giants-",
+   "posted": "2026-12-16T12:23:02.835000+00:00",
+   "keyword_matched": "company board",
+   "fit_score": 30,
+   "seniority": "senior",
+   "years_required": null,
+   "matched_skills": [
+    "REST APIs"
+   ],
+   "missing_required": [
+    "C++",
+    "Unreal Engine",
+    "gameplay programming"
+   ],
+   "dealbreakers_hit": [],
+   "reason": "Your profile matches the avoid_roles criteria for senior roles, as this posting explicitly asks for a senior programmer with C++ and Unreal Engine experience.",
+   "description": "La personne titulaire de ce poste est responsable de contribuer à la mission de l'équipe de March of Giants, en veillant à offrir à la communauté un environnement de jeu juste, sûr et compétitif. Ce rôle est axé sur la sécurité et la confiance des joueur·euse·s, avec un accent particulier sur la dét",
+   "description_source": "full posting",
+   "source": "Ubisoft careers",
+   "outreach_note": "",
+   "outreach_subject": "",
+   "outreach_email": ""
+  },
+  {
+   "date_found": "2026-12-16",
+   "title": "Ingénieur AQ logiciel 2 // Software QA Engineer 2",
+   "company": "IQVIA",
+   "location": "Ottawa, Ottawa region",
+   "url": "https://www.adzuna.ca/details/6006198543?utm_medium=api&utm_source=67a2fd52",
+   "posted": "2026-12-16T05:46:36Z",
+   "keyword_matched": "QA developer",
+   "fit_score": 30,
+   "seniority": "intermediate",
+   "years_required": 3,
+   "matched_skills": [
+    "QA test automation"
+   ],
+   "missing_required": [
+    "3 years of QA experience",
+    "Agile SDLC experience"
+   ],
+   "dealbreakers_hit": [
+    "Requires 3+ years of experience"
+   ],
+   "reason": "Your QA automation skills match, but it requires 3 years of experience and is an intermediate level role.",
+   "description": "Ingénieur AQ logiciel 2 Résumé du poste L’analyste en assurance qualité est un collaborateur individuel expérimenté chargé d’assurer la livraison de produits logiciels de haute qualité grâce à une planification, une exécution et une automatisation efficaces des tests, ainsi qu’à la promotion de la q",
+   "description_source": "full posting",
+   "source": "Adzuna",
+   "outreach_note": "",
+   "outreach_subject": "",
+   "outreach_email": ""
+  },
+  {
+   "date_found": "2026-12-16",
+   "title": "Data Driven QA Automation Engineer",
+   "company": "BPO Wing",
+   "location": "Vancouver, Greater Vancouver",
+   "url": "https://www.adzuna.ca/details/6006201771?utm_medium=api&utm_source=67a2fd52",
+   "posted": "2026-12-16T05:49:42Z",
+   "keyword_matched": "QA automation engineer",
+   "fit_score": 30,
+   "seniority": "senior",
+   "years_required": 5,
+   "matched_skills": [
+    "SQL / PostgreSQL",
+    "Python",
+    "QA test automation"
+   ],
+   "missing_required": [
+    "Snowflake",
+    "dbt",
+    "Airflow or Dagster",
+    "ETL and ELT data pipeline testing"
+   ],
+   "dealbreakers_hit": [
+    "Requires 5+ years of experience"
+   ],
+   "reason": "Your QA automation and Python match, but this senior role requires 4-6 years of experience and data engineering expertise you do not have.",
+   "description": "Job DescriptionJob Description Job Context: Riseup Labs is seeking a QA Engineer ( who lives in Canada near at Vancouver, Calgary or Toronto ) to own quality across their data pipelines, platforms and applications. The data stack includes Snowflake, SQL, dbt, AWS or Azure, and Airflow or Dagster. So",
+   "description_source": "full posting",
+   "source": "Adzuna",
+   "outreach_note": "",
+   "outreach_subject": "",
+   "outreach_email": ""
+  },
+  {
+   "date_found": "2026-12-16",
+   "title": "Data Engineer, Graduate Opportunity",
+   "company": "Avanade",
+   "location": "Canada",
+   "url": "https://www.adzuna.ca/details/6006197578?utm_medium=api&utm_source=67a2fd52",
+   "posted": "2026-12-16T05:45:38Z",
+   "keyword_matched": "software developer in test",
+   "fit_score": 30,
+   "seniority": "junior",
+   "years_required": 0,
+   "matched_skills": [
+    "Python",
+    "SQL / PostgreSQL"
+   ],
+   "missing_required": [],
+   "dealbreakers_hit": [
+    "Requires security clearance"
+   ],
+   "reason": "Your Python and SQL match the entry-level data engineering role, but it requires Government of Canada Reliability Status which hits your security clearance dealbreaker.",
+   "description": "At Avanade, we're looking for Data Engineers who are passionate about technology, data, AI, and solving real business challenges. As an entry-level Data Engineer, you'll work alongside experienced engineers, architects, and consultants to develop innovative solutions using Microsoft technologies, in",
+   "description_source": "full posting",
+   "source": "Adzuna",
+   "outreach_note": "",
+   "outreach_subject": "",
+   "outreach_email": ""
+  },
+  {
+   "date_found": "2026-12-16",
+   "title": "Embedded Software Developer – Intrusion Products",
+   "company": "Johnson Controls",
+   "location": "Concord, York region",
+   "url": "https://www.adzuna.ca/details/6006195523?utm_medium=api&utm_source=67a2fd52",
+   "posted": "2026-12-16T05:43:50Z",
+   "keyword_matched": "software developer in test",
+   "fit_score": 30,
+   "seniority": "junior",
+   "years_required": 2,
+   "matched_skills": [],
+   "missing_required": [
+    "C/C++",
+    "embedded systems",
+    "microcontrollers"
+   ],
+   "dealbreakers_hit": [],
+   "reason": "This is an embedded software development role focusing on C/C++ and microcontroller hardware, which falls outside your background in Java, C# enterprise development, and QA automation.",
+   "description": "What You Will Do Johnson Controls' Intrusion Security engineering team develops embedded software for a range of electronic security products, including control panels, communicators, keypads, wireless sensors, and other connected devices. These products work together to detect, process, and communi",
+   "description_source": "full posting",
+   "source": "Adzuna",
+   "outreach_note": "",
+   "outreach_subject": "",
+   "outreach_email": ""
+  },
+  {
+   "date_found": "2026-12-16",
+   "title": "Software Developer – AI & Application Solutions",
+   "company": "Solutions Techso",
+   "location": "Canada",
+   "url": "https://www.adzuna.ca/details/6006461376?utm_medium=api&utm_source=67a2fd52",
+   "posted": "2026-12-16T08:25:43Z",
+   "keyword_matched": "Java developer",
+   "fit_score": 30,
+   "seniority": "senior",
+   "years_required": null,
+   "matched_skills": [
+    "Java",
+    "C#",
+    "Python",
+    "REST APIs",
+    "SQL / PostgreSQL"
+   ],
+   "missing_required": [],
+   "dealbreakers_hit": [
+    "Senior, Staff, Principal, Lead, Manager, Architect"
+   ],
+   "reason": "This is a senior-level role hitting your avoid_roles criteria for senior titles, capping your score at 30.",
+   "description": "Your Next Challenge at Techso Are you passionate about software development and eager to put your technical expertise to work on exciting and diverse projects? Do you enjoy designing application solutions, tackling technical challenges and exploring the potential of artificial intelligence to enhanc",
+   "description_source": "full posting",
+   "source": "Adzuna",
+   "outreach_note": "",
+   "outreach_subject": "",
+   "outreach_email": ""
+  },
+  {
+   "date_found": "2026-12-16",
+   "title": "Software Engineer III (Java/Kotlin ), Toronto",
+   "company": "Rakuten Kobo",
+   "location": "Toronto, Ontario",
+   "url": "https://www.adzuna.ca/details/6006181218?utm_medium=api&utm_source=67a2fd52",
+   "posted": "2026-12-16T05:31:52Z",
+   "keyword_matched": "Java developer",
+   "fit_score": 30,
+   "seniority": "senior",
+   "years_required": null,
+   "matched_skills": [
+    "Java",
+    "Spring Boot",
+    "REST APIs",
+    "SQL / PostgreSQL"
+   ],
+   "missing_required": [
+    "Kotlin",
+    "Docker",
+    "Kubernetes",
+    "CI/CD"
+   ],
+   "dealbreakers_hit": [],
+   "reason": "This is a senior-level role (Software Engineer III) requiring mentoring and architecture ownership, which violates your seniority preference and hits the avoid_roles list.",
+   "description": "Job Description: Here at Rakuten Kobo Inc., we offer a casual working start-up environment and a group of friendly and talented individuals. We realize that for our people to be innovative, creative, and passionate, they need to feel valued and supported. We believe in rewarding all our employees wi",
+   "description_source": "full posting",
+   "source": "Adzuna",
    "outreach_note": "",
    "outreach_subject": "",
    "outreach_email": ""
@@ -152,6 +522,68 @@
   },
   {
    "date_found": "2026-12-16",
+   "title": "Java Full Stack Developer ( Fintech with Banking ) (Remote)",
+   "company": "Jay Analytix",
+   "location": "Canada",
+   "url": "https://www.adzuna.ca/details/6006204787?utm_medium=api&utm_source=67a2fd52",
+   "posted": "2026-12-16T05:51:58Z",
+   "keyword_matched": "Java developer",
+   "fit_score": 25,
+   "seniority": "senior",
+   "years_required": null,
+   "matched_skills": [
+    "Java",
+    "Spring Boot",
+    "React",
+    "REST APIs",
+    "SQL"
+   ],
+   "missing_required": [
+    "microservices architecture",
+    "technical leadership",
+    "mentoring"
+   ],
+   "dealbreakers_hit": [],
+   "reason": "This is a Lead/Senior position requiring technical leadership, team guidance, and architecture ownership, which exceeds your junior seniority level.",
+   "description": "Job DescriptionJob Description We are looking for a Lead Full Stack Java Developer to design, develop, and lead delivery of enterprise-grade web applications. The role involves hands-on development along with technical leadership, guiding a team, and ensuring high-quality, scalable solutions in a ba",
+   "description_source": "full posting",
+   "source": "Adzuna",
+   "outreach_note": "",
+   "outreach_subject": "",
+   "outreach_email": ""
+  },
+  {
+   "date_found": "2026-12-16",
+   "title": "Intermediate Instrumentation, Control & Electrical Engineer",
+   "company": "AtkinsRéalis",
+   "location": "Canada",
+   "url": "https://www.adzuna.ca/details/6006200458?utm_medium=api&utm_source=67a2fd52",
+   "posted": "2026-12-16T05:48:15Z",
+   "keyword_matched": "software developer in test",
+   "fit_score": 20,
+   "seniority": "senior",
+   "years_required": 4,
+   "matched_skills": [],
+   "missing_required": [
+    "Electrical Engineering degree",
+    "PLC programming (Siemens)",
+    "HMI/SCADA",
+    "Instrumentation and controls"
+   ],
+   "dealbreakers_hit": [
+    "Requires 5+ years of experience",
+    "Requires security clearance"
+   ],
+   "reason": "Your background is in software development and QA, but this is a senior-level Electrical and Controls Engineering role requiring 4+ years of hardware/PLC experience and security clearance.",
+   "description": "Job Description Overview AtkinsRéalis is seeking an Intermediate Instrumentation, Control & Electrical Engineer to join the Retube Tooling & Field Services Department. This role offers the opportunity to contribute to the design, development, integration, testing, commissioning, and field deployment",
+   "description_source": "full posting",
+   "source": "Adzuna",
+   "outreach_note": "",
+   "outreach_subject": "",
+   "outreach_email": ""
+  },
+  {
+   "date_found": "2026-12-16",
    "title": "Analyste de données BI / BI Data Analyst",
    "company": "Genetec",
    "location": "Montréal, Québec",
@@ -180,6 +612,94 @@
    "outreach_note": "",
    "outreach_subject": "",
    "outreach_email": ""
+  },
+  {
+   "date_found": "2026-12-16",
+   "title": "Conseiller technique, Indemnisation , Cautionnement",
+   "company": "Intact Financial",
+   "location": "Harbour Centre, Vancouver",
+   "url": "https://www.adzuna.ca/details/6007111801?utm_medium=api&utm_source=67a2fd52",
+   "posted": "2026-12-16T14:41:24Z",
+   "keyword_matched": "junior developer",
+   "fit_score": 15,
+   "seniority": "senior",
+   "years_required": null,
+   "matched_skills": [],
+   "missing_required": [],
+   "dealbreakers_hit": [],
+   "reason": "Full posting requires 5+ years — filtered without AI.",
+   "description": "Nos équipes sont au coeur de tout ce que nous faisons. Ensemble, nous aidons les gens, les entreprises et la société à aller de l’avant dans les bons moments et à être résilients dans les moments difficiles. Notre promesse aux employés, c’est ce qu’Intact vous promet en échange de votre engagement à",
+   "description_source": "full posting",
+   "source": "Adzuna",
+   "outreach_note": null,
+   "outreach_subject": null,
+   "outreach_email": null
+  },
+  {
+   "date_found": "2026-12-16",
+   "title": "Claims Consultant, Surety",
+   "company": "Intact Financial",
+   "location": "Oliver, Edmonton",
+   "url": "https://www.adzuna.ca/details/6007111792?utm_medium=api&utm_source=67a2fd52",
+   "posted": "2026-12-16T14:41:22Z",
+   "keyword_matched": "junior developer",
+   "fit_score": 15,
+   "seniority": "senior",
+   "years_required": null,
+   "matched_skills": [],
+   "missing_required": [],
+   "dealbreakers_hit": [],
+   "reason": "Full posting requires 5+ years — filtered without AI.",
+   "description": "Our employees are at the heart of everything we do. Together, we help people, businesses, and society prosper in good times and be resilient in bad times. Our employee promise represents Intact’s commitment to you in exchange for living our Values, striving to do your best work, being open to change",
+   "description_source": "full posting",
+   "source": "Adzuna",
+   "outreach_note": null,
+   "outreach_subject": null,
+   "outreach_email": null
+  },
+  {
+   "date_found": "2026-12-16",
+   "title": "Siemens PLM Specialist",
+   "company": "CGI",
+   "location": "Montréal, Québec",
+   "url": "https://www.adzuna.ca/details/6006171658?utm_medium=api&utm_source=67a2fd52",
+   "posted": "2026-12-16T05:28:20Z",
+   "keyword_matched": "Java developer",
+   "fit_score": 15,
+   "seniority": "senior",
+   "years_required": null,
+   "matched_skills": [],
+   "missing_required": [],
+   "dealbreakers_hit": [],
+   "reason": "Full posting requires 5+ years — filtered without AI.",
+   "description": "Position Description: Siemens PLM Specialist The Siemens PLM Specialist is responsible for the implementation, support and optimisation of Siemens' Product Lifecycle Management (PLM) solutions: Teamcenter. He or she acts as a liaison between business teams, technical teams and partners to ensure the",
+   "description_source": "full posting",
+   "source": "Adzuna",
+   "outreach_note": null,
+   "outreach_subject": null,
+   "outreach_email": null
+  },
+  {
+   "date_found": "2026-12-16",
+   "title": "Data Analyst - ADF  Databricks",
+   "company": "GTT, LLC",
+   "location": "Toronto, Ontario",
+   "url": "https://www.adzuna.ca/details/6005844949?utm_medium=api&utm_source=67a2fd52",
+   "posted": "2026-12-15T23:46:18Z",
+   "keyword_matched": "C# developer",
+   "fit_score": 15,
+   "seniority": "senior",
+   "years_required": null,
+   "matched_skills": [],
+   "missing_required": [],
+   "dealbreakers_hit": [],
+   "reason": "Full posting requires 7+ years — filtered without AI.",
+   "description": "Job DescriptionJob Description Data Analyst - ADF Databricks Location: Toronto, ON Onsite Flexibility: Hybrid Thursday and 4th Friday of the month (may change due to business requirements) Contract Details Position Type: Contract Contract Duration: 6 months (with potential for extension; possible co",
+   "description_source": "full posting",
+   "source": "Adzuna",
+   "outreach_note": null,
+   "outreach_subject": null,
+   "outreach_email": null
   },
   {
    "date_found": "2026-12-16",
@@ -248,6 +768,36 @@
    "description": "WHO ARE WE?\n\nCohere is the leading security-first enterprise AI company.  We build cutting-edge foundation AI models and end-to-end products that are designed to solve real-world business problems.\n\nWe’re training and deploying frontier models for enterprises who are building AI systems. We believe ",
    "description_source": "full posting",
    "source": "Cohere careers",
+   "outreach_note": "",
+   "outreach_subject": "",
+   "outreach_email": ""
+  },
+  {
+   "date_found": "2026-12-16",
+   "title": "CLDRSRC10613 - CRM Quality Assurance (QA) Analyst - Salesforce experience - Canada - Remote",
+   "company": "Cloud Resourcing",
+   "location": "Fredericton Junction, Sunbury",
+   "url": "https://www.adzuna.ca/details/6007090919?utm_medium=api&utm_source=67a2fd52",
+   "posted": "2026-12-16T14:02:03Z",
+   "keyword_matched": "QA developer",
+   "fit_score": 10,
+   "seniority": "senior",
+   "years_required": 10,
+   "matched_skills": [
+    "QA test automation"
+   ],
+   "missing_required": [
+    "10 years of testing experience",
+    "Salesforce Health Cloud",
+    "Salesforce Administrator Certification"
+   ],
+   "dealbreakers_hit": [
+    "Requires 5+ years of experience"
+   ],
+   "reason": "Your QA automation matches, but this senior role requires 10 years of experience and Salesforce expertise.",
+   "description": "We require a Quality Assurance (QA) Analyst for a short-term engagement. The QA Analyst will play a leadership role in ensuring the quality, stability, and reliability of applications. This QA Analyst will be responsible for creating test cases (automated and manual), execution of test cases and def",
+   "description_source": "full posting",
+   "source": "Adzuna",
    "outreach_note": "",
    "outreach_subject": "",
    "outreach_email": ""
