@@ -1,6 +1,377 @@
 {
- "updated": "2026-12-17T01:34:33+00:00",
+ "updated": "2026-12-17T17:22:56+00:00",
  "jobs": [
+  {
+   "date_found": "2026-12-17",
+   "title": "Junior Software Developer",
+   "company": "Solace Corporation",
+   "location": "Kanata, Ottawa region",
+   "url": "https://www.adzuna.ca/details/6007697888?utm_medium=api&utm_source=67a2fd52",
+   "posted": "2026-12-16T23:49:11Z",
+   "keyword_matched": "junior software developer",
+   "fit_score": 90,
+   "seniority": "junior",
+   "years_required": null,
+   "matched_skills": [
+    "Java",
+    "Spring Boot",
+    "REST APIs",
+    "React",
+    "SQL / PostgreSQL"
+   ],
+   "missing_required": [],
+   "dealbreakers_hit": [],
+   "reason": "Your Java, Spring Boot, REST APIs, and React skills match this junior role exceptionally well, with no required experience minimum stated and strong alignment to your background.",
+   "description": "Job DescriptionJob Description Enterprise AI is moving from pilots to production, and the constraint is no longer the model — it's the data. Agents are only as good as what they can sense, trust, and act on in the moment, and real-time, event-driven data is becoming the foundation every serious AI s",
+   "description_source": "full posting",
+   "source": "Adzuna",
+   "outreach_note": "Hi! I just applied for the Junior Software Developer role. With my background in Java, Spring Boot, and React from my previous software roles, I am excited about helping build your SaaS platform onboarding flows. Would love to connect.",
+   "outreach_subject": "Application: Junior Software Developer - Hassan Awan",
+   "outreach_email": "Hi [Name],\n\nI recently applied for the Junior Software Developer position at Solace. Your focus on building product-led growth experiences and real-time data messaging platforms really caught my attention.\n\nFrom my experience working with Java, Spring Boot, and REST APIs during my previous developer roles, along with my familiarity with React for front-end development, I feel well-prepared to contribute to building your onboarding flows and backend services. I am comfortable collaborating with cross-functional teams and eager to learn fast within your SaaS platform group.\n\nCould we set up a quick chat, or could you let me know who the right person is to follow up with regarding this role?\n\nBest,\n\nHassan Awan\nhttps://itsha24.github.io/Portfolio/\nhttps://www.linkedin.com/in/hawan24/"
+  },
+  {
+   "date_found": "2026-12-17",
+   "title": "Software Developer - AI & Security Platform",
+   "company": "Arctic Wolf Networks",
+   "location": "Canada",
+   "url": "https://www.adzuna.ca/details/6008087893?utm_medium=api&utm_source=67a2fd52",
+   "posted": "2026-12-17T05:29:17Z",
+   "keyword_matched": "software developer in test",
+   "fit_score": 40,
+   "seniority": "intermediate",
+   "years_required": null,
+   "matched_skills": [
+    "REST APIs",
+    "AWS",
+    "automated testing"
+   ],
+   "missing_required": [
+    "Golang (Go)",
+    "Kubernetes (EKS)",
+    "Terraform",
+    "Elasticsearch",
+    "DynamoDB"
+   ],
+   "dealbreakers_hit": [],
+   "reason": "This is an intermediate-level role requiring extensive cloud-native and Golang experience that you do not have.",
+   "description": "#RunwiththePack At Arctic Wolf, we’re on a mission to end cyber risk . We are a global leader in security operations, helping organizations stay resilient against evolving cyber threats through industry-leading security operations, threat intelligence, and a people-first approach to cybersecurity. M",
+   "description_source": "full posting",
+   "source": "Adzuna",
+   "outreach_note": "",
+   "outreach_subject": "",
+   "outreach_email": ""
+  },
+  {
+   "date_found": "2026-12-17",
+   "title": "Quality Assurance Analyst",
+   "company": "Maplesoft Group, an SEB Company",
+   "location": "Ottawa, Ottawa region",
+   "url": "https://www.adzuna.ca/details/6008255715?utm_medium=api&utm_source=67a2fd52",
+   "posted": "2026-12-17T07:55:19Z",
+   "keyword_matched": "QA developer",
+   "fit_score": 30,
+   "seniority": "senior",
+   "years_required": 5,
+   "matched_skills": [
+    "QA test automation",
+    "Java",
+    "C#"
+   ],
+   "missing_required": [
+    "5+ years of Quality Assurance experience",
+    "3 years of Business Analyst experience",
+    "3 years of test automation experience",
+    "Salesforce implementation experience",
+    "Foundation-Level Quality Assurance certification (ISTQB, CSTE, CAST, etc.)"
+   ],
+   "dealbreakers_hit": [
+    "Requires 5+ years of experience"
+   ],
+   "reason": "Your QA automation skills match, but this senior role requires 5 years of experience and specific mandatory certifications that you do not have.",
+   "description": "Job Title : Quality Assurance Analyst Contract Length : 12 months Location : Hybrid, two days on location within the GTA, and three days remote Vacancy Type : New Position Maplesoft Group is a trusted provider of professional consulting services to public and private sector organizations across Cana",
+   "description_source": "full posting",
+   "source": "Adzuna",
+   "outreach_note": "",
+   "outreach_subject": "",
+   "outreach_email": ""
+  },
+  {
+   "date_found": "2026-12-17",
+   "title": "Intermediate QA Automation Engineer",
+   "company": "Strive Capital Corporation",
+   "location": "Toronto, Ontario",
+   "url": "https://www.adzuna.ca/details/6008154979?utm_medium=api&utm_source=67a2fd52",
+   "posted": "2026-12-17T05:57:34Z",
+   "keyword_matched": "QA automation engineer",
+   "fit_score": 30,
+   "seniority": "intermediate",
+   "years_required": 3,
+   "matched_skills": [
+    "QA test automation",
+    "C# / ASP.NET",
+    "REST APIs",
+    "SQL / PostgreSQL"
+   ],
+   "missing_required": [
+    "Playwright",
+    "Grafana k6",
+    "Azure DevOps"
+   ],
+   "dealbreakers_hit": [
+    "Requires 5+ years of experience"
+   ],
+   "reason": "Your QA automation and C# match well, but this intermediate role requires 3-5 years of experience which hits your dealbreaker.",
+   "description": "Job DescriptionJob Description Strive is an award winning Canadian residential mortgage lender obsessed with employee and customer satisfaction. Our mission is simple: to provide a better lending experience. We offer industry leading products and services to Canadian mortgage brokers and their clien",
+   "description_source": "full posting",
+   "source": "Adzuna",
+   "outreach_note": "",
+   "outreach_subject": "",
+   "outreach_email": ""
+  },
+  {
+   "date_found": "2026-12-17",
+   "title": "Product Security Engineer",
+   "company": "Trojan Technologies",
+   "location": "London, Middlesex",
+   "url": "https://www.adzuna.ca/details/6008255909?utm_medium=api&utm_source=67a2fd52",
+   "posted": "2026-12-17T07:55:21Z",
+   "keyword_matched": "software developer in test",
+   "fit_score": 30,
+   "seniority": "intermediate",
+   "years_required": 3,
+   "matched_skills": [
+    "Python"
+   ],
+   "missing_required": [
+    "cybersecurity",
+    "threat modeling",
+    "vulnerability analysis",
+    "IEC 62443"
+   ],
+   "dealbreakers_hit": [
+    "Requires 3+ years of experience (triggers dealbreaker cap for 3+ years)"
+   ],
+   "reason": "Your background is in software and QA development, but this is a security engineering role requiring 3+ years of cybersecurity experience which hits your dealbreaker.",
+   "description": "Imagine yourself… Doing meaningful work that helps protect the technology behind one of the world's most essential resources: water. Growing your cybersecurity expertise while working with innovative connected products and industrial technologies. Collaborating with talented engineering teams to mak",
+   "description_source": "full posting",
+   "source": "Adzuna",
+   "outreach_note": "",
+   "outreach_subject": "",
+   "outreach_email": ""
+  },
+  {
+   "date_found": "2026-12-17",
+   "title": "Software Engineer, Developer Experience",
+   "company": "TrueContext",
+   "location": "Beacon Hill, Ottawa",
+   "url": "https://www.adzuna.ca/details/6008116896?utm_medium=api&utm_source=67a2fd52",
+   "posted": "2026-12-17T05:42:20Z",
+   "keyword_matched": "Java developer",
+   "fit_score": 30,
+   "seniority": "intermediate",
+   "years_required": 3,
+   "matched_skills": [
+    "REST APIs",
+    "AWS (S3)",
+    "Python"
+   ],
+   "missing_required": [
+    "3+ years of professional software engineering",
+    "CI/CD pipelines experience",
+    "Bash scripting",
+    "Docker"
+   ],
+   "dealbreakers_hit": [
+    "Requires 3+ years of experience"
+   ],
+   "reason": "Your background has 2 years of experience and lacks the required 3+ years and deep CI/CD or internal tooling focus, and it hits your dealbreaker for experience.",
+   "description": "About TrueContext TrueContext makes field work smarter. Its field intelligence platform connects frontline teams with the back office and turns what they capture into clean, AI-ready data that both teams can act on in real time. More than 100,000 users at over 1,500 organizations use it to run safer",
+   "description_source": "full posting",
+   "source": "Adzuna",
+   "outreach_note": "",
+   "outreach_subject": "",
+   "outreach_email": ""
+  },
+  {
+   "date_found": "2026-12-17",
+   "title": "Developer Analyst III",
+   "company": "TELUS Health",
+   "location": "Québec, Canada",
+   "url": "https://www.adzuna.ca/details/6008113146?utm_medium=api&utm_source=67a2fd52",
+   "posted": "2026-12-17T05:39:48Z",
+   "keyword_matched": "C# developer",
+   "fit_score": 30,
+   "seniority": "intermediate",
+   "years_required": 4,
+   "matched_skills": [
+    "C# / ASP.NET",
+    "REST APIs",
+    "SQL / PostgreSQL",
+    "React / React Native"
+   ],
+   "missing_required": [
+    "4+ years of professional experience",
+    ".NET Framework",
+    "Modern frontend framework proficiency"
+   ],
+   "dealbreakers_hit": [
+    "Requires 5+ years of experience"
+   ],
+   "reason": "Your C# and full-stack background match well, but this intermediate-to-senior role asks for at least 4 years of experience, triggering your dealbreaker for experience requirements.",
+   "description": "TELUS Health is empowering every person to live their healthiest life. Guided by our vision, we are leveraging the power of our leading edge technology and focusing on the uniqueness of each individual to create the future of health. As a global-leading health and well-being provider – encompassing ",
+   "description_source": "full posting",
+   "source": "Adzuna",
+   "outreach_note": "",
+   "outreach_subject": "",
+   "outreach_email": ""
+  },
+  {
+   "date_found": "2026-12-17",
+   "title": "Business Systems Analyst",
+   "company": "Kaltire",
+   "location": "Vernon, Ottawa region",
+   "url": "https://www.adzuna.ca/details/6007697542?utm_medium=api&utm_source=67a2fd52",
+   "posted": "2026-12-16T23:48:37Z",
+   "keyword_matched": "C# developer",
+   "fit_score": 30,
+   "seniority": "intermediate",
+   "years_required": 3,
+   "matched_skills": [],
+   "missing_required": [
+    "Microsoft Dynamics 365 CE",
+    "Microsoft Power Platform",
+    "Dataverse"
+   ],
+   "dealbreakers_hit": [
+    "Requires 5+ years of experience"
+   ],
+   "reason": "This is a Business Systems Analyst role focused on Microsoft Dynamics 365, which does not match your software development and QA background, and it requires 3-5 years of experience.",
+   "description": "Job DescriptionJob Description Business Systems Analyst Vernon, BC Role Description The Business Systems Analyst is a member of the Digital Solutions team within the broader IS organization and works as part of a cross-functional Agile/Scrum team supporting the operation and enhancement of Microsoft",
+   "description_source": "full posting",
+   "source": "Adzuna",
+   "outreach_note": "",
+   "outreach_subject": "",
+   "outreach_email": ""
+  },
+  {
+   "date_found": "2026-12-17",
+   "title": "Electrical Engineer",
+   "company": "LAPORTE",
+   "location": "Calgary, Calgary region",
+   "url": "https://www.adzuna.ca/details/6008350377?utm_medium=api&utm_source=67a2fd52",
+   "posted": "2026-12-17T08:26:34Z",
+   "keyword_matched": "junior developer",
+   "fit_score": 15,
+   "seniority": "senior",
+   "years_required": null,
+   "matched_skills": [],
+   "missing_required": [],
+   "dealbreakers_hit": [],
+   "reason": "Full posting requires 7+ years — filtered without AI.",
+   "description": "LAPORTE is a consulting engineering firm offering a high value-added engineering services to pharmaceutical, agri-food, industrial and industrial biotech factories. The company now has 30 agencies across North America and Europe, and has more than 500 passionate engineering employees. Electrical Eng",
+   "description_source": "full posting",
+   "source": "Adzuna",
+   "outreach_note": null,
+   "outreach_subject": null,
+   "outreach_email": null
+  },
+  {
+   "date_found": "2026-12-17",
+   "title": "Intermediate Electrical Engineer",
+   "company": "Employ Global",
+   "location": "Edmonton, Edmonton region",
+   "url": "https://www.adzuna.ca/details/6008147619?utm_medium=api&utm_source=67a2fd52",
+   "posted": "2026-12-17T05:56:08Z",
+   "keyword_matched": "junior developer",
+   "fit_score": 15,
+   "seniority": "senior",
+   "years_required": null,
+   "matched_skills": [],
+   "missing_required": [],
+   "dealbreakers_hit": [],
+   "reason": "Full posting requires 5+ years — filtered without AI.",
+   "description": "Job DescriptionJob DescriptionIntermediate Electrical Engineer Edmonton, Alberta | Engineering Consultancy Deliver practical electrical engineering solutions for industrial projects. Employ Global is recruiting an Intermediate Electrical Engineer on behalf of our client, a multidisciplinary engineer",
+   "description_source": "full posting",
+   "source": "Adzuna",
+   "outreach_note": null,
+   "outreach_subject": null,
+   "outreach_email": null
+  },
+  {
+   "date_found": "2026-12-17",
+   "title": "Dot Net Full Stack Developer -Remote",
+   "company": "RELQ TECHNOLOGIES LLC",
+   "location": "Canada",
+   "url": "https://www.adzuna.ca/details/6008136688?utm_medium=api&utm_source=67a2fd52",
+   "posted": "2026-12-17T05:53:39Z",
+   "keyword_matched": "QA developer",
+   "fit_score": 15,
+   "seniority": "senior",
+   "years_required": null,
+   "matched_skills": [],
+   "missing_required": [],
+   "dealbreakers_hit": [],
+   "reason": "Full posting requires 10+ years — filtered without AI.",
+   "description": "Job DescriptionJob Description Job Title: Senior .NET Developer (Full-Stack) Location: Remote (Canada) Duration: 6+ Months (Contract) Client Domain: HRMS (Human Resource Management System) – Public Sector About the Role We are seeking a highly skilled Senior Full-Stack .NET Developer to join our rem",
+   "description_source": "full posting",
+   "source": "Adzuna",
+   "outreach_note": null,
+   "outreach_subject": null,
+   "outreach_email": null
+  },
+  {
+   "date_found": "2026-12-17",
+   "title": "Product Owner",
+   "company": "OTT Financial Group",
+   "location": "Toronto, Ontario",
+   "url": "https://www.adzuna.ca/details/6008143110?utm_medium=api&utm_source=67a2fd52",
+   "posted": "2026-12-17T05:55:09Z",
+   "keyword_matched": "QA developer",
+   "fit_score": 10,
+   "seniority": "intermediate",
+   "years_required": 3,
+   "matched_skills": [],
+   "missing_required": [
+    "Product Owner experience",
+    "Technical Business Analyst experience",
+    "Backlog management",
+    "User story writing"
+   ],
+   "dealbreakers_hit": [],
+   "reason": "This is a Product Owner role rather than software development or QA, and requires 3 years of experience in product/business analysis.",
+   "description": "Job DescriptionJob Description OTT Pay is seeking an experienced Product Owner to join our technology team. The Product Owner will work closely with Product Managers, business stakeholders, and software development teams to manage and deliver assigned product areas. This role is responsible for tran",
+   "description_source": "full posting",
+   "source": "Adzuna",
+   "outreach_note": "",
+   "outreach_subject": "",
+   "outreach_email": ""
+  },
+  {
+   "date_found": "2026-12-17",
+   "title": "Maintenance Technician",
+   "company": "Aerotek",
+   "location": "Burnaby, Greater Vancouver",
+   "url": "https://www.adzuna.ca/land/ad/6008592120?se=Mk_4Dj768RGURMHsYEUUUw&utm_medium=api&utm_source=67a2fd52&v=08AF6EDA9072B62D61DB37A006E3374E88DE7E98",
+   "posted": "2026-12-17T11:48:31Z",
+   "keyword_matched": "junior developer",
+   "fit_score": 0,
+   "seniority": "junior",
+   "years_required": null,
+   "matched_skills": [],
+   "missing_required": [
+    "Mechanical maintenance",
+    "Robotics hardware",
+    "Pneumatics"
+   ],
+   "dealbreakers_hit": [],
+   "reason": "This is a hardware maintenance technician role rather than a software development or QA position, which does not match your target roles.",
+   "description": "Job Description Job Description Job Title: Mechanical and Robotics Technician Job Description The Mechanical and Robotics Technician supports operations and maintenance teams by installing, repairing, and maintaining automated packaging, distribution, and material handling equipment, including mecha",
+   "description_source": "snippet",
+   "source": "Adzuna",
+   "outreach_note": "",
+   "outreach_subject": "",
+   "outreach_email": ""
+  },
   {
    "date_found": "2026-12-16",
    "title": "Quality Assurance Testing Specialist",
@@ -19265,64 +19636,6 @@
   },
   {
    "date_found": "2026-11-17",
-   "title": "Java Developer",
-   "company": "Zortech Solutions",
-   "location": "Montréal, Québec",
-   "url": "https://www.adzuna.ca/details/5967788131?utm_medium=api&utm_source=67a2fd52",
-   "posted": "2026-11-16T08:27:18Z",
-   "keyword_matched": "Java developer",
-   "fit_score": 85,
-   "seniority": "junior",
-   "years_required": null,
-   "matched_skills": [
-    "Java",
-    "Spring Boot",
-    "SQL / PostgreSQL",
-    "REST APIs"
-   ],
-   "missing_required": [],
-   "dealbreakers_hit": [],
-   "reason": "Your Java and SQL skills match well for this junior-friendly backend role in Montreal with no experience minimum.",
-   "description": "Job DescriptionJob Description Title: Java Developer \\n\\n Location: Montreal Canada - 3 Days Hybrid from Day 1 \\n\\n Mode: Contract \\n\\n Note: Need only Montreal Local candidates \\n\\n \\n\\n We are seeking a talented Java Backend Developer with a strong foundation in Python to join our dynamic developm",
-   "description_source": "full posting",
-   "source": "Adzuna",
-   "outreach_note": "Hi [Name], I recently applied for the Java Developer role at Zortech Solutions. With my background in Java and Spring Boot backend development, I would love to connect and chat about how I can contribute to your team. Thanks, Hassan Awan",
-   "outreach_subject": "Java Developer Application - Hassan Awan",
-   "outreach_email": "Hi [Name],\n\nI am writing to express my interest in the Java Developer position at Zortech Solutions and to let you know that I have submitted my application. With two years of professional software development experience, I have built a strong foundation in Java, Spring Boot, and REST API development.\n\nDuring my recent roles, I have focused on designing and maintaining robust backend systems and working extensively with SQL databases, which directly aligns with the technical requirements for your team in Montreal. I am comfortable with the 3-day hybrid setup and eager to bring my backend skills to Zortech.\n\nDo you have 10 minutes next week for a quick chat, or could you point me to the right person to speak with regarding this opening?\n\nBest regards,\n\nHassan Awan\nPortfolio: https://itsha24.github.io/Portfolio/\nLinkedIn: https://www.linkedin.com/in/hawan24/"
-  },
-  {
-   "date_found": "2026-11-17",
-   "title": "Développeur(euse) logiciel / Software Developer - C#/.NET, WPF and Web",
-   "company": "Genetec",
-   "location": "Montréal, Québec",
-   "url": "https://www.adzuna.ca/details/5967826685?utm_medium=api&utm_source=67a2fd52",
-   "posted": "2026-11-16T08:54:50Z",
-   "keyword_matched": "C# developer",
-   "fit_score": 75,
-   "seniority": "junior",
-   "years_required": null,
-   "matched_skills": [
-    "C# / ASP.NET",
-    "React",
-    "REST APIs",
-    "QA test automation"
-   ],
-   "missing_required": [
-    "WPF",
-    "TypeScript",
-    "Angular"
-   ],
-   "dealbreakers_hit": [],
-   "reason": "Your C# and React background matches well, and the role is suitable for a junior developer despite some missing web frameworks like Angular.",
-   "description": "Job DescriptionJob Description Aperçu du poste : Nous recherchons un(e) développeur(euse) logiciel pour créer et assurer la maintenance de logiciels de bureau, web et cloud destinés à l’ensemble des produits Genetec dans les domaines des transports et de la sécurité physique. Ce poste couvre le déve",
-   "description_source": "full posting",
-   "source": "Adzuna",
-   "outreach_note": "Hi, I just applied for the Software Developer role. With my background in C# and full-stack development, I am eager to contribute to your transit and security products. Let's connect.",
-   "outreach_subject": "Application: Software Developer (C#/.NET) - Hassan Awan",
-   "outreach_email": "Hi Genetec Team,\n\nI recently applied for the Software Developer position. With my professional experience in C# and backend development, along with my background in REST APIs and test automation, I am confident in my ability to contribute effectively to your desktop, web, and cloud software teams.\n\nI have worked on full-stack projects using technologies like C#/.NET and React, and I am comfortable learning new tools such as WPF and TypeScript as required by the projects.\n\nCould we schedule a brief chat to discuss how my skills align with your team's needs?\n\nBest regards,\n\nHassan Awan\nhttps://itsha24.github.io/Portfolio/\nhttps://www.linkedin.com/in/hawan24/"
-  },
-  {
-   "date_found": "2026-11-17",
    "title": "Software Engineer",
    "company": "Thomson Reuters",
    "location": "Toronto, Ontario",
@@ -19381,38 +19694,6 @@
   },
   {
    "date_found": "2026-11-17",
-   "title": "AI Solutions Designer",
-   "company": "National Bank of Canada",
-   "location": "Montréal, Québec",
-   "url": "https://www.adzuna.ca/details/5968011979?utm_medium=api&utm_source=67a2fd52",
-   "posted": "2026-11-16T12:15:58Z",
-   "keyword_matched": "Java developer",
-   "fit_score": 40,
-   "seniority": "intermediate",
-   "years_required": null,
-   "matched_skills": [
-    "Java",
-    "React",
-    "Amazon Web Services"
-   ],
-   "missing_required": [
-    "Python",
-    "TypeScript",
-    "Solution Design",
-    "Microservices Development",
-    "AWS Bedrock"
-   ],
-   "dealbreakers_hit": [],
-   "reason": "Your Java skills match well, but this is an intermediate solution design and AI role requiring architecture experience and missing several key technologies.",
-   "description": "A career as an AI Solutions Designer within the Wealth Management and Capital Markets team at National Bank means playing a key role in the evolution of my digital platforms by integrating new artificial intelligence capabilities. This role allows you to make a positive impact on our organization th",
-   "description_source": "full posting",
-   "source": "Adzuna",
-   "outreach_note": "",
-   "outreach_subject": "",
-   "outreach_email": ""
-  },
-  {
-   "date_found": "2026-11-17",
    "title": "Technical Operations Engineer, Revenue",
    "company": "Stripe",
    "location": "US",
@@ -19434,70 +19715,6 @@
    "description": "Who we are About Stripe Stripe is a financial infrastructure platform for businesses. Millions of companies—from the world’s largest enterprises to the most ambitious startups—use Stripe to accept payments, grow their revenue, and accelerate new business opportunities. Our mission is to increase the",
    "description_source": "full posting",
    "source": "Stripe careers",
-   "outreach_note": "",
-   "outreach_subject": "",
-   "outreach_email": ""
-  },
-  {
-   "date_found": "2026-11-17",
-   "title": "Online Programmer (Online Services - Player Identity)",
-   "company": "Game Companies",
-   "location": "Montréal, Québec",
-   "url": "https://www.adzuna.ca/details/5968010730?utm_medium=api&utm_source=67a2fd52",
-   "posted": "2026-11-16T12:15:43Z",
-   "keyword_matched": "software developer in test",
-   "fit_score": 35,
-   "seniority": "intermediate",
-   "years_required": 3,
-   "matched_skills": [
-    "C# / ASP.NET",
-    "REST APIs",
-    "AWS (S3)",
-    "React / React Native"
-   ],
-   "missing_required": [
-    "distributed systems",
-    "microservices architecture",
-    "Docker",
-    "CI/CD pipelines"
-   ],
-   "dealbreakers_hit": [],
-   "reason": "This is an intermediate role asking for 2-5 years of experience and independent architectural ownership, which exceeds your junior level and triggers your avoid_roles criteria for intermediate/senior scope.",
-   "description": "Company Description Ubisoft is a global leader in gaming, with teams across the world creating original and memorable experiences — from Assassin’s Creed and Rainbow Six to Just Dance and more. We believe that diverse perspectives help both players and teams thrive. If you’re passionate about innova",
-   "description_source": "full posting",
-   "source": "Adzuna",
-   "outreach_note": "",
-   "outreach_subject": "",
-   "outreach_email": ""
-  },
-  {
-   "date_found": "2026-11-17",
-   "title": "Programmer",
-   "company": "AGAT Laboratories",
-   "location": "Bridgeland, Calgary",
-   "url": "https://www.adzuna.ca/details/5968268606?utm_medium=api&utm_source=67a2fd52",
-   "posted": "2026-11-16T17:36:53Z",
-   "keyword_matched": "QA developer",
-   "fit_score": 30,
-   "seniority": "senior",
-   "years_required": 5,
-   "matched_skills": [
-    "C# / ASP.NET",
-    "REST APIs",
-    "SQL / PostgreSQL"
-   ],
-   "missing_required": [
-    "Angular",
-    "Oracle",
-    "Legacy modernization experience"
-   ],
-   "dealbreakers_hit": [
-    "Requires 5+ years of experience"
-   ],
-   "reason": "Your C# and API skills match the stack, but the role requires 5+ years of experience which hits your dealbreaker.",
-   "description": "Your future is bright at AGAT! At AGAT Laboratories, we are the next step in your career! By joining AGAT, you become part of a dynamic, purpose-driven team that fosters innovation, collaboration, and personal growth. Our dedicated professionals come together every day with passion and determination",
-   "description_source": "full posting",
-   "source": "Adzuna",
    "outreach_note": "",
    "outreach_subject": "",
    "outreach_email": ""
@@ -19591,37 +19808,6 @@
   },
   {
    "date_found": "2026-11-17",
-   "title": "Software Developer - Data Platform",
-   "company": "Squarepoint Capital",
-   "location": "Montréal, Québec",
-   "url": "https://www.adzuna.ca/details/5968012543?utm_medium=api&utm_source=67a2fd52",
-   "posted": "2026-11-16T12:16:05Z",
-   "keyword_matched": "backend developer",
-   "fit_score": 30,
-   "seniority": "intermediate",
-   "years_required": 4,
-   "matched_skills": [
-    "REST APIs",
-    "AWS (S3)",
-    "React",
-    "SQL"
-   ],
-   "missing_required": [
-    "Python"
-   ],
-   "dealbreakers_hit": [
-    "Requires 5+ years of experience"
-   ],
-   "reason": "Your profile hits the dealbreaker for requiring 4+ years of experience when you have 2, and the role primarily requires Python.",
-   "description": "Position Overview: The Data Development group manages the lifecycle of data used for trading, back-testing, and research at Squarepoint. We work with quantitative researchers and tech teams to integrate, process, and serve data from a huge variety of sources into our data infrastructure. We are curr",
-   "description_source": "full posting",
-   "source": "Adzuna",
-   "outreach_note": "",
-   "outreach_subject": "",
-   "outreach_email": ""
-  },
-  {
-   "date_found": "2026-11-17",
    "title": "Forward Deployed Engineer, Sovereign AI",
    "company": "Cohere",
    "location": "Toronto, Ontario",
@@ -19644,72 +19830,6 @@
    ],
    "reason": "This role requires security clearance, which triggers your dealbreakers and caps your score.",
    "description": "Who are we? Cohere is the leading security-first enterprise AI company. We build cutting-edge foundation AI models and end-to-end products that are designed to solve real-world business problems. We’re training and deploying frontier models for enterprises who are building AI systems. We believe tha",
-   "description_source": "full posting",
-   "source": "Adzuna",
-   "outreach_note": "",
-   "outreach_subject": "",
-   "outreach_email": ""
-  },
-  {
-   "date_found": "2026-11-17",
-   "title": "Intermediate Full-Stack Software Developer (SaaS Healthcare)",
-   "company": "Medfar",
-   "location": "Montréal, Québec",
-   "url": "https://www.adzuna.ca/details/5967820201?utm_medium=api&utm_source=67a2fd52",
-   "posted": "2026-11-16T08:52:52Z",
-   "keyword_matched": "C# developer",
-   "fit_score": 30,
-   "seniority": "intermediate",
-   "years_required": 4,
-   "matched_skills": [
-    "C# / ASP.NET",
-    "React / React Native",
-    "SQL / PostgreSQL",
-    "QA test automation"
-   ],
-   "missing_required": [
-    "Azure",
-    "CI/CD workflows",
-    "JavaScript or TypeScript"
-   ],
-   "dealbreakers_hit": [
-    "Requires 5+ years of experience"
-   ],
-   "reason": "Your C# and React match well, but this role requires 4+ years of experience and triggers your dealbreaker for experience requirements.",
-   "description": "Job DescriptionJob DescriptionCompany Description MEDFAR Clinical Solutions was founded in 2010 by two aeronautical engineers who realized that the healthcare system was not exploiting the full potential of technology. Supported by a large community of medical experts and focused on clinical success",
-   "description_source": "full posting",
-   "source": "Adzuna",
-   "outreach_note": "",
-   "outreach_subject": "",
-   "outreach_email": ""
-  },
-  {
-   "date_found": "2026-11-17",
-   "title": "Azure Cloud Platform Engineer, Deloitte Global Technology",
-   "company": "Deloitte",
-   "location": "Toronto, Ontario",
-   "url": "https://www.adzuna.ca/details/5968526911?utm_medium=api&utm_source=67a2fd52",
-   "posted": "2026-11-16T23:00:04Z",
-   "keyword_matched": "C# developer",
-   "fit_score": 30,
-   "seniority": "senior",
-   "years_required": 5,
-   "matched_skills": [
-    "C# / ASP.NET",
-    "REST APIs"
-   ],
-   "missing_required": [
-    "5+ years of relevant cloud, platform, infrastructure or DevOps engineering experience",
-    "Azure cloud platform engineering",
-    "Infrastructure as Code (Terraform, Bicep)",
-    "PowerShell",
-    "CI/CD pipelines (Azure DevOps, GitHub Actions)"
-   ],
-   "dealbreakers_hit": [
-    "Requires 5+ years of experience"
-   ],
-   "reason": "Your background matches C# and APIs, but this senior Azure Cloud Platform Engineer role requires 5+ years of experience and hits your dealbreaker.",
-   "description": "Job Type: Permanent Work Model: Remote Reference code: 135950 Primary Location: Toronto, ON All Available Locations: Calgary, AB; Edmonton, AB; Ottawa, ON; Toronto, ON; Vancouver, BC Our Purpose At Deloitte, our Purpose is to make an impact that matters. We exist to inspire and help our people, orga",
    "description_source": "full posting",
    "source": "Adzuna",
    "outreach_note": "",
@@ -19762,28 +19882,6 @@
   },
   {
    "date_found": "2026-11-17",
-   "title": "QA Engineer (AI Native)",
-   "company": "Affinity",
-   "location": "Greater Vancouver, British Columbia",
-   "url": "https://www.adzuna.ca/details/5968010555?utm_medium=api&utm_source=67a2fd52",
-   "posted": "2026-11-16T12:15:41Z",
-   "keyword_matched": "QA automation engineer",
-   "fit_score": 15,
-   "seniority": "senior",
-   "years_required": null,
-   "matched_skills": [],
-   "missing_required": [],
-   "dealbreakers_hit": [],
-   "reason": "Full posting requires 5+ years — filtered without AI.",
-   "description": "Job Description We are seeking an experienced Senior QA Engineer (AI Native) to join Semios' Engineering team. This position will take ownership of quality throughout the software development lifecycle, from initial requirements and design through testing, deployment, and production monitoring. The ",
-   "description_source": "full posting",
-   "source": "Adzuna",
-   "outreach_note": null,
-   "outreach_subject": null,
-   "outreach_email": null
-  },
-  {
-   "date_found": "2026-11-17",
    "title": "Nanny Wanted - Hoping To Connect With Fredericton, New Brunswick Babysitting Service Provider",
    "company": "CanadianNanny.ca",
    "location": "Fredericton, York region",
@@ -19825,39 +19923,6 @@
    "outreach_note": null,
    "outreach_subject": null,
    "outreach_email": null
-  },
-  {
-   "date_found": "2026-11-17",
-   "title": ".Net Developer",
-   "company": "TEEMA Group",
-   "location": "Regina region, Saskatchewan",
-   "url": "https://www.adzuna.ca/details/5968012683?utm_medium=api&utm_source=67a2fd52",
-   "posted": "2026-11-16T12:16:06Z",
-   "keyword_matched": "C# developer",
-   "fit_score": 15,
-   "seniority": "senior",
-   "years_required": 5,
-   "matched_skills": [
-    "C# / ASP.NET",
-    "REST APIs",
-    "SQL / PostgreSQL"
-   ],
-   "missing_required": [
-    "Angular",
-    "Node.js",
-    "TypeScript",
-    "5+ years of experience"
-   ],
-   "dealbreakers_hit": [
-    "Requires 5+ years of experience"
-   ],
-   "reason": "Your C# and API skills match well, but this is a senior role requiring 5 years of experience, hitting one of your dealbreakers.",
-   "description": "Job Title: .Net Developer Job ID: 91570 Location: Regina, Saskatchewan Overview: Our client in Regina, SK is looking for a .Net Developer for an initial 15 month contract till March 31, 2028, reference 8SE, with the option for renewals. This is an onsite role and the successful candidate(s) must be ",
-   "description_source": "full posting",
-   "source": "Adzuna",
-   "outreach_note": "",
-   "outreach_subject": "",
-   "outreach_email": ""
   },
   {
    "date_found": "2026-11-17",
@@ -19952,363 +20017,6 @@
   },
   {
    "date_found": "2026-11-16",
-   "title": "Product Integration Reliability Engineer, Money Management",
-   "company": "Stripe",
-   "location": "Toronto",
-   "url": "https://stripe.com/jobs/search?gh_jid=8358071",
-   "posted": "2026-11-16T17:19:43+00:00",
-   "keyword_matched": "company board",
-   "fit_score": 65,
-   "seniority": "junior",
-   "years_required": null,
-   "matched_skills": [
-    "Java",
-    "SQL / PostgreSQL",
-    "REST APIs"
-   ],
-   "missing_required": [],
-   "dealbreakers_hit": [],
-   "reason": "Your Java and SQL skills match well for this reliability role, which fits your integration and backend background.",
-   "description": "Who we are About Stripe Stripe is a financial infrastructure platform for businesses. Millions of companies—from the world’s largest enterprises to the most ambitious startups—use Stripe to accept payments, grow their revenue, and accelerate new business opportunities. Our mission is to increase the",
-   "description_source": "full posting",
-   "source": "Stripe careers",
-   "outreach_note": "Hi [Name], I recently applied for the Product Integration Reliability Engineer role at Stripe. With my background in Java and API integrations, I am excited about the opportunity to help scale Stripe Issuing's operations. Let's connect.",
-   "outreach_subject": "Application: Product Integration Reliability Engineer - Hassan Awan",
-   "outreach_email": "Hi [Name],\n\nI recently applied for the Product Integration Reliability Engineer position on the Money Management team at Stripe. Given my professional experience with Java and backend integrations, I was immediately drawn to this role supporting Stripe Issuing.\n\nDuring my development experience, I have focused heavily on building robust APIs, working extensively with SQL, and automating workflows to improve reliability. I am confident that my technical problem-solving skills align well with what your team is looking for.\n\nCould we connect for a brief chat, or could you point me to the right person to speak with regarding this role?\n\nBest regards,\n\nHassan Awan\nhttps://itsha24.github.io/Portfolio/\nhttps://www.linkedin.com/in/hawan24/"
-  },
-  {
-   "date_found": "2026-11-16",
-   "title": "Backend Software Developer, Live Content",
-   "company": "Unity",
-   "location": "Montréal, Québec",
-   "url": "https://www.adzuna.ca/details/5968011525?utm_medium=api&utm_source=67a2fd52",
-   "posted": "2026-11-16T12:15:53Z",
-   "keyword_matched": "backend developer",
-   "fit_score": 65,
-   "seniority": "intermediate",
-   "years_required": null,
-   "matched_skills": [
-    "REST APIs",
-    "QA test automation"
-   ],
-   "missing_required": [
-    "Golang",
-    "Kubernetes",
-    "MongoDB"
-   ],
-   "dealbreakers_hit": [],
-   "reason": "Your backend and testing background matches well, but this intermediate role expects scalable cloud systems experience which is a slight stretch for your 2 years.",
-   "description": "L'opportunité Chez Unity, nous croyons que le monde est meilleur avec plus de créateurs. Pour soutenir cette vision, nous offrons une suite d'outils LiveOps qui permet aux studios de jeux de toutes tailles de créer des jeux en service continu qui résistent à l'épreuve du temps. Nous fournissons de p",
-   "description_source": "full posting",
-   "source": "Adzuna",
-   "outreach_note": "Hi, I applied for the Backend Software Developer, Live Content role in Montreal. With my backend and testing background, I was drawn to your focus on reliable distributed services. I would love to connect.",
-   "outreach_subject": "Application: Backend Software Developer, Live Content",
-   "outreach_email": "Hi [Name],\n\nI recently applied for the Backend Software Developer, Live Content position in Montreal. With my background in backend development and test automation, I was particularly interested in your team's focus on reliable and scalable content delivery services.\n\nDuring my previous experience, I have built and tested robust backend services and worked extensively with API integrations and automated testing frameworks, which aligns well with the goals of this role. I am comfortable collaborating in distributed teams and eager to contribute to your platform.\n\nDo you have a few minutes for a quick chat, or could you point me to the right person on the hiring team?\n\nBest regards,\n\nHassan Awan\nhttps://itsha24.github.io/Portfolio/\nhttps://www.linkedin.com/in/hawan24/"
-  },
-  {
-   "date_found": "2026-11-16",
-   "title": "Integration Reliability Engineer, Technical Operations",
-   "company": "Stripe",
-   "location": "Toronto",
-   "url": "https://stripe.com/jobs/search?gh_jid=8360332",
-   "posted": "2026-11-16T18:42:59+00:00",
-   "keyword_matched": "company board",
-   "fit_score": 60,
-   "seniority": "junior",
-   "years_required": 2,
-   "matched_skills": [
-    "SQL / PostgreSQL",
-    "REST APIs"
-   ],
-   "missing_required": [
-    "AI/LLM tooling production experience"
-   ],
-   "dealbreakers_hit": [],
-   "reason": "Your 2 years of experience and API background fit the requirements well, though you have a gap in production AI/LLM tooling.",
-   "description": "Who we are About Stripe Stripe is a financial infrastructure platform for businesses. Millions of cmpanies—from the world's largest enterprises to the most ambitious startups—use Stripe to accept payments, grow their revenue, and accelerate new business opportunities. Our mission is to increase the ",
-   "description_source": "full posting",
-   "source": "Stripe careers",
-   "outreach_note": "Hi, I just applied for the Integration Reliability Engineer role at Stripe. With my 2 years of software development and API integration experience, I bring a strong background in building automation and troubleshooting systems. Would love to connect.",
-   "outreach_subject": "Application: Integration Reliability Engineer - Hassan Awan",
-   "outreach_email": "Hi [Name], I recently applied for the Integration Reliability Engineer position at Stripe in Toronto. With two years of professional software development experience and a strong background in API integrations, debugging, and SQL data analysis, I am confident in my ability to help eliminate operational toil and support payment integrations on your team. My experience includes hands-on work with backend services and system automation. I would appreciate the chance to discuss how my background aligns with your team's needs. Thank you for your time. Best regards, Hassan Awan https://itsha24.github.io/Portfolio/ https://www.linkedin.com/in/hawan24/"
-  },
-  {
-   "date_found": "2026-11-16",
-   "title": "Software Engineer – Applications and User Interface",
-   "company": "Salience Labs Ltd",
-   "location": "Canada",
-   "url": "https://www.adzuna.ca/details/5968012581?utm_medium=api&utm_source=67a2fd52",
-   "posted": "2026-11-16T12:16:05Z",
-   "keyword_matched": "software developer in test",
-   "fit_score": 60,
-   "seniority": "intermediate",
-   "years_required": null,
-   "matched_skills": [
-    "Python",
-    "REST APIs",
-    "SQL / PostgreSQL"
-   ],
-   "missing_required": [
-    "JavaScript/TypeScript",
-    "modern web technologies"
-   ],
-   "dealbreakers_hit": [],
-   "reason": "Your Python and API experience match well, but the role asks for frontend web technologies and expects independent ownership at an intermediate level.",
-   "description": "About us: Salience Labs is building an industry-defining approach to optical circuit switching for AI infrastructure, engineered for real latency reduction and cost savings. We're moving towards real-world deployment, and joining at this stage means genuine ownership over that next chapter, working ",
-   "description_source": "full posting",
-   "source": "Adzuna",
-   "outreach_note": "Hi, I applied for the Software Engineer role. With my background in Python and backend systems, I am excited about your optical circuit switching technology. Let us connect if you have a moment.",
-   "outreach_subject": "Application: Software Engineer – Salience Labs",
-   "outreach_email": "Hi [Name],\n\nI recently applied for the Software Engineer – Applications and User Interface role at Salience Labs. With my experience developing software solutions, including strong Python and API integration skills, I am excited about the opportunity to help build intuitive interfaces for your optical circuit switching platform.\n\nI have worked across backend and full-stack environments and am comfortable collaborating with cross-functional teams to deliver reliable software. I would welcome a brief chat about your product development plans and whether my background aligns with what you need.\n\nBest regards,\n\nHassan Awan\nPortfolio: https://itsha24.github.io/Portfolio/\nLinkedIn: https://www.linkedin.com/in/hawan24/"
-  },
-  {
-   "date_found": "2026-11-16",
-   "title": "Software Engineer, Web3 Backend Engineering Toronto, Canada 7 Oct 2026",
-   "company": "Hood L2",
-   "location": "Toronto, Ontario",
-   "url": "https://www.adzuna.ca/details/5968012228?utm_medium=api&utm_source=67a2fd52",
-   "posted": "2026-11-16T12:16:01Z",
-   "keyword_matched": "backend developer",
-   "fit_score": 60,
-   "seniority": "intermediate",
-   "years_required": 2,
-   "matched_skills": [
-    "Java",
-    "Python",
-    "REST APIs",
-    "SQL / PostgreSQL"
-   ],
-   "missing_required": [
-    "Go",
-    "Web3/Blockchain backend experience"
-   ],
-   "dealbreakers_hit": [],
-   "reason": "Your Java and Python match the backend requirements and it asks for 2 years of experience, but it is an intermediate Web3 role requiring domain knowledge you are still learning.",
-   "description": "Join us in building the future of finance. Our mission is to democratize finance for all. An estimated $124 trillion of assets will be inherited by younger generations in the next two decades. The largest transfer of wealth in human history. If you’re ready to be at the epicenter of this historic cu",
-   "description_source": "full posting",
-   "source": "Adzuna",
-   "outreach_note": "Hi, I applied for the Software Engineer, Web3 Backend role in Toronto. With my background in Java backend development and REST APIs, I can help build scalable systems. Would love to connect.",
-   "outreach_subject": "Application: Software Engineer, Web3 Backend - Hassan Awan",
-   "outreach_email": "Hi [Name],\n\nI recently applied for the Software Engineer, Web3 Backend Engineering role at Hood L2 in Toronto. With my professional background in Java backend development, building REST APIs, and working with SQL databases, I am well-equipped to contribute to your backend services and infrastructure.\n\nI would appreciate a brief chat about the team's engineering priorities, or if you could let me know who the best person to contact regarding this position is.\n\nBest regards,\n\nHassan Awan\nhttps://itsha24.github.io/Portfolio/\nhttps://www.linkedin.com/in/hawan24/"
-  },
-  {
-   "date_found": "2026-11-16",
-   "title": "Full-Stack IoT Systems Developer",
-   "company": "Able Innovations",
-   "location": "Toronto, Ontario",
-   "url": "https://www.adzuna.ca/details/5968012858?utm_medium=api&utm_source=67a2fd52",
-   "posted": "2026-11-16T12:16:08Z",
-   "keyword_matched": "software developer in test",
-   "fit_score": 35,
-   "seniority": "intermediate",
-   "years_required": 3,
-   "matched_skills": [
-    "REST APIs",
-    "SQL / PostgreSQL"
-   ],
-   "missing_required": [
-    "IoT systems development",
-    "Python or JavaScript/TypeScript backend",
-    "physical IoT devices or robotics experience",
-    "cloud platforms experience"
-   ],
-   "dealbreakers_hit": [],
-   "reason": "Your backend and API skills match well, but this intermediate role asks for 2 to 4 years of experience and specialized IoT and robotics background.",
-   "description": "Full-Stack IoT Systems Developer (ISD2611) Location: Toronto, ON Type: Full-time, In-office Vacancy Status: New / Existing Start date: Immediate Experience: 2–4 years of relevant industry experience in full-stack development, IoT systems, cloud integration, or related fields. Preference given to can",
-   "description_source": "full posting",
-   "source": "Adzuna",
-   "outreach_note": "",
-   "outreach_subject": "",
-   "outreach_email": ""
-  },
-  {
-   "date_found": "2026-11-16",
-   "title": "Project Engineer – Municipal / Land Development",
-   "company": "CIMA Canada Inc",
-   "location": "Toronto, Ontario",
-   "url": "https://www.adzuna.ca/details/5968012911?utm_medium=api&utm_source=67a2fd52",
-   "posted": "2026-11-16T12:16:09Z",
-   "keyword_matched": "junior developer",
-   "fit_score": 30,
-   "seniority": "senior",
-   "years_required": 5,
-   "matched_skills": [],
-   "missing_required": [
-    "Civil Engineering degree",
-    "P.Eng license",
-    "Municipal infrastructure design experience"
-   ],
-   "dealbreakers_hit": [
-    "Requires 5+ years of experience"
-   ],
-   "reason": "This is a civil engineering role requiring 5+ years of experience and a P.Eng, which completely mismatches your software development background and triggers your experience dealbreaker.",
-   "description": "Project Engineer – Municipal / Land Development Address: 305–119 Spadina Avenue Location: Toronto, ON Reference number: REF3670V Sector: Infrastructure Salary range: $92,800 - $127,600 Type of opening: New headcount Company Description Welcome to a commitment to sustainable development you can relat",
-   "description_source": "full posting",
-   "source": "Adzuna",
-   "outreach_note": "",
-   "outreach_subject": "",
-   "outreach_email": ""
-  },
-  {
-   "date_found": "2026-11-16",
-   "title": "Engineer, Risk, Risk & Total Fund Management",
-   "company": "CPP Investments | Investissements RPC",
-   "location": "Toronto, Ontario",
-   "url": "https://www.adzuna.ca/details/5968012655?utm_medium=api&utm_source=67a2fd52",
-   "posted": "2026-11-16T12:16:06Z",
-   "keyword_matched": "software developer in test",
-   "fit_score": 30,
-   "seniority": "intermediate",
-   "years_required": 3,
-   "matched_skills": [
-    "Java",
-    "SQL",
-    "REST APIs",
-    "Python",
-    "AWS"
-   ],
-   "missing_required": [],
-   "dealbreakers_hit": [
-    "Requires 5+ years of experience"
-   ],
-   "reason": "Your Java and Python match well, but it requires 3+ years of experience which hits your dealbreaker.",
-   "description": "Purpose.Performance. People. Joining CPP Investments means joining one of the world’s most admired and respected institutional investors to drive a single mandate: to deliver strong, sustainable returns for generations of Canadians. With a long-term horizon and global reach, we deploy capital at sca",
-   "description_source": "full posting",
-   "source": "Adzuna",
-   "outreach_note": "",
-   "outreach_subject": "",
-   "outreach_email": ""
-  },
-  {
-   "date_found": "2026-11-16",
-   "title": "Software Developer",
-   "company": "SOTI",
-   "location": "Canada",
-   "url": "https://www.adzuna.ca/details/5967625717?utm_medium=api&utm_source=67a2fd52",
-   "posted": "2026-11-16T05:10:53Z",
-   "keyword_matched": "C# developer",
-   "fit_score": 30,
-   "seniority": "intermediate",
-   "years_required": 4,
-   "matched_skills": [
-    "C# / ASP.NET",
-    "REST APIs",
-    "SQL / PostgreSQL"
-   ],
-   "missing_required": [
-    "Angular",
-    "NodeJS"
-   ],
-   "dealbreakers_hit": [
-    "Requires 5+ years of experience"
-   ],
-   "reason": "Your C# and SQL match well, but this role requires 4 years of experience which triggers your dealbreaker.",
-   "description": "SOTI is committed to providing its employees with endless possibilities; learning new things, working with the latest technologies and making a difference in the world. Job Title : Full stack Developer (C#, .NET, Angular) Location : Mississauga, Ontario, Canada Work Model: Hybrid It all started with",
-   "description_source": "full posting",
-   "source": "Adzuna",
-   "outreach_note": "",
-   "outreach_subject": "",
-   "outreach_email": ""
-  },
-  {
-   "date_found": "2026-11-16",
-   "title": "Automation System Programmer",
-   "company": "Tata Steel Minerals Canada Limited",
-   "location": "Montréal, Québec",
-   "url": "https://www.adzuna.ca/details/5968012277?utm_medium=api&utm_source=67a2fd52",
-   "posted": "2026-11-16T12:16:02Z",
-   "keyword_matched": "software developer in test",
-   "fit_score": 25,
-   "seniority": "intermediate",
-   "years_required": 4,
-   "matched_skills": [],
-   "missing_required": [
-    "PLC programming",
-    "Wonderware HMI",
-    "Ladder Logic",
-    "industrial automation",
-    "Schneider / Allen-Bradley / Siemens PLCs"
-   ],
-   "dealbreakers_hit": [
-    "Requires 5+ years of experience"
-   ],
-   "reason": "Your background is in software and QA automation, but this role requires industrial PLC programming and 4 years of heavy industry experience.",
-   "description": "About us Tata Steel Minerals Canada Limited (TSMC) with its headquarters at 1000 Sherbrooke W., Suite 1120, Montreal (Quebec), operates iron ore mines in the provinces of Newfoundland and Labrador and Quebec. TSMC is a joint venture between Tata Steel Limited and the Government of Quebec. Tata Steel",
-   "description_source": "full posting",
-   "source": "Adzuna",
-   "outreach_note": "",
-   "outreach_subject": "",
-   "outreach_email": ""
-  },
-  {
-   "date_found": "2026-11-16",
-   "title": "IVR Application Developer – Cisco CVP/ Amazon Connect",
-   "company": "Astra-North Infoteck Inc.",
-   "location": "Toronto, Ontario",
-   "url": "https://www.adzuna.ca/details/5968013069?utm_medium=api&utm_source=67a2fd52",
-   "posted": "2026-11-16T12:16:10Z",
-   "keyword_matched": "backend developer",
-   "fit_score": 25,
-   "seniority": "intermediate",
-   "years_required": 4,
-   "matched_skills": [
-    "Java",
-    "REST APIs",
-    "SQL / PostgreSQL"
-   ],
-   "missing_required": [
-    "Cisco CVP",
-    "Amazon Connect",
-    "VXML Server",
-    "UCCE / ICM"
-   ],
-   "dealbreakers_hit": [
-    "Requires 5+ years of experience"
-   ],
-   "reason": "Your Java skills match, but it requires 4+ years of experience and specialized Cisco CVP/Amazon Connect expertise, and hits your dealbreaker for experience.",
-   "description": "IVR Application Developer – Cisco CVP/ Amazon Connect IVR Application Developer – Cisco CVP / Amazon Connect Location: Toronto, ON Work Mode: 4 days hybrid Skill Required 4+ years of experience in DTMF IVR application development in CVP (Contact Center). Cisco Call Studio / Cisco CVP, VXML Server, C",
-   "description_source": "full posting",
-   "source": "Adzuna",
-   "outreach_note": "",
-   "outreach_subject": "",
-   "outreach_email": ""
-  },
-  {
-   "date_found": "2026-11-16",
-   "title": "SQL Server DBA",
-   "company": "Astra-North Infoteck Inc.",
-   "location": "Brampton, Peel region",
-   "url": "https://www.adzuna.ca/details/5968013132?utm_medium=api&utm_source=67a2fd52",
-   "posted": "2026-11-16T12:16:11Z",
-   "keyword_matched": "Java developer",
-   "fit_score": 20,
-   "seniority": "senior",
-   "years_required": 7,
-   "matched_skills": [
-    "Java",
-    "Spring Boot",
-    "REST APIs"
-   ],
-   "missing_required": [
-    "7+ years of SQL Server DBA experience",
-    "Performance Tuning",
-    "HA/DR",
-    "SSIS",
-    "Azure Data Factory"
-   ],
-   "dealbreakers_hit": [
-    "Requires 5+ years of experience"
-   ],
-   "reason": "Your Java and Spring Boot skills match well, but this role requires 7+ years of SQL Server DBA experience and triggers your dealbreaker for 5+ years of experience.",
-   "description": "Key Skills: T-SQL +Azure SQL MI, Performance Tuning + Always On + HA/DR + Backup/Recovery + SSIS +ADF Brampton, ON - Hybrid(3 Days WFO) Role Descriptions: Key Responsibilities Administer andsupport Microsoft SQL Server and Azure SQL Managed Instance environments. Monitor databaseperformance, availab",
-   "description_source": "full posting",
-   "source": "Adzuna",
-   "outreach_note": "",
-   "outreach_subject": "",
-   "outreach_email": ""
-  },
-  {
-   "date_found": "2026-11-16",
    "title": "Product Security Engineer, Offensive Security",
    "company": "Coinbase",
    "location": "Remote - USA",
@@ -20333,269 +20041,6 @@
    "description": "Ready to do the most impactful work of your career? At Coinbase , we are uncompromising on our mission to increase economic freedom. The bar is high, the environment is intense, and we like it that way. This isn't a place for complacency, it’s a place to be pushed past your perceived limits. If you'",
    "description_source": "full posting",
    "source": "Coinbase careers",
-   "outreach_note": "",
-   "outreach_subject": "",
-   "outreach_email": ""
-  },
-  {
-   "date_found": "2026-11-16",
-   "title": "EverPro - Software Development Engineer in Test",
-   "company": "Joist Software Inc.",
-   "location": "Canada",
-   "url": "https://www.adzuna.ca/details/5968012917?utm_medium=api&utm_source=67a2fd52",
-   "posted": "2026-11-16T12:16:09Z",
-   "keyword_matched": "software developer in test",
-   "fit_score": 15,
-   "seniority": "senior",
-   "years_required": null,
-   "matched_skills": [],
-   "missing_required": [],
-   "dealbreakers_hit": [],
-   "reason": "Full posting requires 5+ years — filtered without AI.",
-   "description": "EverPro - Software Development Engineer in Test, Joist – REMOTE (Canada) EverCommerce (Nasdaq: EVCM) is a leading service commerce platform, providing vertically-tailored, integrated SaaS solutions that help more than 745,000 global service-based businesses accelerate growth, streamline operations, ",
-   "description_source": "full posting",
-   "source": "Adzuna",
-   "outreach_note": null,
-   "outreach_subject": null,
-   "outreach_email": null
-  },
-  {
-   "date_found": "2026-11-16",
-   "title": "Développeur logiciel - Analyse d'essai moteur / Software Developer - Engine Test Analysis",
-   "company": "Pratt & Whitney",
-   "location": "Longueuil, Champlain",
-   "url": "https://www.adzuna.ca/details/5968012529?utm_medium=api&utm_source=67a2fd52",
-   "posted": "2026-11-16T12:16:05Z",
-   "keyword_matched": "software developer in test",
-   "fit_score": 15,
-   "seniority": "senior",
-   "years_required": null,
-   "matched_skills": [],
-   "missing_required": [],
-   "dealbreakers_hit": [],
-   "reason": "Full posting requires 8+ years — filtered without AI.",
-   "description": "Pratt & Whitney Canada (P&WC) est un leader mondial de l’innovation aérospatiale, dont le siège social est situé à Longueuil, au Québec, depuis 1928. Nous concevons et fabriquons des moteurs d’aéronefs de nouvelle génération qui propulsent la plus grande flotte mondiale d’avions et d’hélicoptères da",
-   "description_source": "full posting",
-   "source": "Adzuna",
-   "outreach_note": null,
-   "outreach_subject": null,
-   "outreach_email": null
-  },
-  {
-   "date_found": "2026-11-16",
-   "title": "Java Software Engineer",
-   "company": "TEKsystems",
-   "location": "Toronto, Ontario",
-   "url": "https://www.adzuna.ca/details/5968012499?utm_medium=api&utm_source=67a2fd52",
-   "posted": "2026-11-16T12:16:04Z",
-   "keyword_matched": "backend developer",
-   "fit_score": 15,
-   "seniority": "senior",
-   "years_required": null,
-   "matched_skills": [],
-   "missing_required": [],
-   "dealbreakers_hit": [],
-   "reason": "Full posting requires 5+ years — filtered without AI.",
-   "description": "Senior Software EngineerLocation: Toronto, ONWork Model: Hybrid (2x/week onsite)Industry: Financial ServicesAbout the Opportunity We are seeking a Senior Software Engineer to join a high-profile enterprise modernization initiative within the Canadian financial services sector. The successful candida",
-   "description_source": "full posting",
-   "source": "Adzuna",
-   "outreach_note": null,
-   "outreach_subject": null,
-   "outreach_email": null
-  },
-  {
-   "date_found": "2026-11-16",
-   "title": "Azure Cloud Application Integration Engineer",
-   "company": "Astra-North Infoteck Inc.",
-   "location": "Toronto, Ontario",
-   "url": "https://www.adzuna.ca/details/5968010744?utm_medium=api&utm_source=67a2fd52",
-   "posted": "2026-11-16T12:15:43Z",
-   "keyword_matched": "C# developer",
-   "fit_score": 15,
-   "seniority": "senior",
-   "years_required": null,
-   "matched_skills": [],
-   "missing_required": [],
-   "dealbreakers_hit": [],
-   "reason": "Full posting requires 8+ years — filtered without AI.",
-   "description": "Snr. Integration Engineer – Interac e-Transfer ModernizationProject Summary / Objective Vancity is upgrading its Interac e-Transfer Send and Receive capabilities to API version 3.7 to modernize its payments platform and align with evolving Interac standards. The primary objective is to ensure the pl",
-   "description_source": "full posting",
-   "source": "Adzuna",
-   "outreach_note": null,
-   "outreach_subject": null,
-   "outreach_email": null
-  },
-  {
-   "date_found": "2026-11-16",
-   "title": "Observability Engineer",
-   "company": "Astra-North Infoteck Inc.",
-   "location": "Toronto, Ontario",
-   "url": "https://www.adzuna.ca/details/5968012209?utm_medium=api&utm_source=67a2fd52",
-   "posted": "2026-11-16T12:16:01Z",
-   "keyword_matched": "QA developer",
-   "fit_score": 15,
-   "seniority": "senior",
-   "years_required": null,
-   "matched_skills": [],
-   "missing_required": [
-    "Kubernetes",
-    "Prometheus",
-    "Grafana",
-    "Observability"
-   ],
-   "dealbreakers_hit": [],
-   "reason": "This is a senior-level infrastructure and observability role requiring ownership of Kubernetes platforms, which does not align with your software development and QA background.",
-   "description": "Role Overview Experienced Observability Engineer to join an Enterprise Kubernetes Platform team within a leading financial services organization Own and manage the complete observability stack across 50+ production Kubernetes clusters, providing metrics, logging, tracing, and alerting capabilities B",
-   "description_source": "full posting",
-   "source": "Adzuna",
-   "outreach_note": "",
-   "outreach_subject": "",
-   "outreach_email": ""
-  },
-  {
-   "date_found": "2026-11-16",
-   "title": "Business Systems Analyst (BSA) - etransfer Temenos",
-   "company": "Astra-North Infoteck Inc.",
-   "location": "Toronto, Ontario",
-   "url": "https://www.adzuna.ca/details/5968012264?utm_medium=api&utm_source=67a2fd52",
-   "posted": "2026-11-16T12:16:01Z",
-   "keyword_matched": "QA developer",
-   "fit_score": 15,
-   "seniority": "intermediate",
-   "years_required": null,
-   "matched_skills": [
-    "SQL",
-    "Python"
-   ],
-   "missing_required": [
-    "Temenos core banking platform",
-    "Temenos Telemetry",
-    "ITIL Framework"
-   ],
-   "dealbreakers_hit": [],
-   "reason": "This is a Business Systems Analyst role focused on Temenos core banking and NFRs, which is outside your target software development and QA roles, and requires specialized banking domain knowledge.",
-   "description": "Business Systems Analyst (BSA) - etransfer Temenos AA Deposits products, Canadian Deposit product, terms, Chequeing registered product Systems Analyst specializing in Non-Functional Requirements (NFRs) responsible for ensuring that systems, applications, and infrastructure meet performance, security",
-   "description_source": "full posting",
-   "source": "Adzuna",
-   "outreach_note": "",
-   "outreach_subject": "",
-   "outreach_email": ""
-  },
-  {
-   "date_found": "2026-11-16",
-   "title": "Product Assurance Specialist",
-   "company": "Thales Alenia Space",
-   "location": "Canada",
-   "url": "https://www.adzuna.ca/details/5968012401?utm_medium=api&utm_source=67a2fd52",
-   "posted": "2026-11-16T12:16:03Z",
-   "keyword_matched": "QA developer",
-   "fit_score": 10,
-   "seniority": "senior",
-   "years_required": null,
-   "matched_skills": [
-    "QA test automation"
-   ],
-   "missing_required": [
-    "Product Assurance experience",
-    "ESA/UK MoD quality standards",
-    "Supplier quality management"
-   ],
-   "dealbreakers_hit": [
-    "Requires security clearance"
-   ],
-   "reason": "Your QA skills match slightly, but this role requires UK security clearance and focuses on aerospace product assurance rather than software engineering.",
-   "description": "Location: Oxford, United Kingdom Thales is a global technology leader with more than 83,000 employees on five continents. With over 7,500 people in the UK, operating across defence, space, aerospace, and digital security, we help build a future we can all trust. Thales supports the security and stab",
-   "description_source": "full posting",
-   "source": "Adzuna",
-   "outreach_note": "",
-   "outreach_subject": "",
-   "outreach_email": ""
-  },
-  {
-   "date_found": "2026-11-16",
-   "title": "Angular Developer – Angular, TypeScript, REST APIs & Front-End Development",
-   "company": "Astra-North Infoteck Inc.",
-   "location": "Montréal, Québec",
-   "url": "https://www.adzuna.ca/details/5968011250?utm_medium=api&utm_source=67a2fd52",
-   "posted": "2026-11-16T12:15:49Z",
-   "keyword_matched": "backend developer",
-   "fit_score": 10,
-   "seniority": "senior",
-   "years_required": 5,
-   "matched_skills": [
-    "REST APIs"
-   ],
-   "missing_required": [
-    "Angular",
-    "TypeScript",
-    "RxJS",
-    "NgRx"
-   ],
-   "dealbreakers_hit": [
-    "Requires 5+ years of experience"
-   ],
-   "reason": "Your Java and REST API skills match the domain, but this senior role requires 5+ years of experience and deep Angular expertise.",
-   "description": "Angular Developer – Angular, TypeScript, REST APIs & Front-End Development Key Responsibilities Develop reusable, modular, and scalable UI components. Integrate front-end applications with RESTful APIs and backend services. Optimize application performance, responsiveness, and user experience. Colla",
-   "description_source": "full posting",
-   "source": "Adzuna",
-   "outreach_note": "",
-   "outreach_subject": "",
-   "outreach_email": ""
-  },
-  {
-   "date_found": "2026-11-16",
-   "title": "Geophysics Professional",
-   "company": "WSP Canada",
-   "location": "Calgary, Calgary region",
-   "url": "https://www.adzuna.ca/details/5968395708?utm_medium=api&utm_source=67a2fd52",
-   "posted": "2026-11-16T20:18:33Z",
-   "keyword_matched": "junior developer",
-   "fit_score": 0,
-   "seniority": "senior",
-   "years_required": 5,
-   "matched_skills": [],
-   "missing_required": [
-    "Geophysics",
-    "Earth Sciences"
-   ],
-   "dealbreakers_hit": [
-    "Requires 5+ years of experience"
-   ],
-   "reason": "This is a senior geophysics professional role requiring 5 to 10 years of experience in earth sciences, which is completely outside your software development field.",
-   "description": "What if you could redefine what's possible? With us, you can. With us, you can. You want Purpose. Growth. Opportunity. People who get it. We are the home of ambitious, passionate, and innovative world shapers. With an unmatched breadth and depth of engineering, advisory and science-based expertise, ",
-   "description_source": "full posting",
-   "source": "Adzuna",
-   "outreach_note": "",
-   "outreach_subject": "",
-   "outreach_email": ""
-  },
-  {
-   "date_found": "2026-11-16",
-   "title": "Data Scientist II",
-   "company": "SOTICAN SOTI",
-   "location": "Mississauga, Peel region",
-   "url": "https://www.adzuna.ca/details/5968012956?utm_medium=api&utm_source=67a2fd52",
-   "posted": "2026-11-16T12:16:09Z",
-   "keyword_matched": "QA developer",
-   "fit_score": 0,
-   "seniority": "senior",
-   "years_required": 5,
-   "matched_skills": [
-    "Python"
-   ],
-   "missing_required": [
-    "Machine Learning",
-    "Data Science",
-    "NLP",
-    "Statistical Modeling"
-   ],
-   "dealbreakers_hit": [
-    "Requires 5+ years of experience"
-   ],
-   "reason": "Your background is in software and QA development, but this is a senior data scientist role requiring 5+ years of machine learning experience, hitting your avoid roles and years-of-experience dealbreakers.",
-   "description": "SOTI is committed to providing its employees with endless possibilities; learning new things, working with the latest technologies and making a difference in the world. Who We Are At SOTI, we are committed to delivering best-in-class mobile and IoT device management solutions. We are looking for unc",
-   "description_source": "full posting",
-   "source": "Adzuna",
    "outreach_note": "",
    "outreach_subject": "",
    "outreach_email": ""
