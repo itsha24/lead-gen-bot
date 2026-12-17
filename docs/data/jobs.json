@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T20:28:20+00:00",
+ "updated": "2026-12-17T01:34:33+00:00",
  "jobs": [
   {
    "date_found": "2026-12-16",
@@ -554,6 +554,37 @@
   },
   {
    "date_found": "2026-12-16",
+   "title": "Forward Deployed Engineer - Product Infra",
+   "company": "Cohere",
+   "location": "Canada / Ottawa / Toronto / Montreal (remote)",
+   "url": "https://jobs.ashbyhq.com/cohere/4c4ca464-3613-4d3d-96e1-980dc4f6e6c8",
+   "posted": "2026-12-16T23:59:34.231000+00:00",
+   "keyword_matched": "company board",
+   "fit_score": 20,
+   "seniority": "senior",
+   "years_required": null,
+   "matched_skills": [
+    "Python"
+   ],
+   "missing_required": [
+    "Kubernetes at scale",
+    "Terraform",
+    "Helm",
+    "GitOps / Argo CD",
+    "Cloud networking & security (VPCs, TLS, IAM)",
+    "Go"
+   ],
+   "dealbreakers_hit": [],
+   "reason": "This is a senior-to-staff level infrastructure role expecting you to set technical direction and manage Kubernetes across thousands of nodes, which far exceeds your junior profile.",
+   "description": "WHO ARE WE?\n\nCohere is the leading security-first enterprise AI company.  We build cutting-edge foundation AI models and end-to-end products that are designed to solve real-world business problems.\n\nWe’re training and deploying frontier models for enterprises who are building AI systems. We believe ",
+   "description_source": "full posting",
+   "source": "Cohere careers",
+   "outreach_note": "",
+   "outreach_subject": "",
+   "outreach_email": ""
+  },
+  {
+   "date_found": "2026-12-16",
    "title": "Intermediate Instrumentation, Control & Electrical Engineer",
    "company": "AtkinsRéalis",
    "location": "Canada",
@@ -607,6 +638,67 @@
    ],
    "reason": "This is a BI Data Analyst role requiring 3 to 5 years of experience and domain expertise in business intelligence tools like Power BI and SSIS, which falls outside your software development and QA background.",
    "description": "Job DescriptionJob Description: La dynamique de votre équipe : Nous recherchons un(e) analyste de données en intelligence d’affaires hautement qualifié(e) pour rejoindre notre équipe d’architecture de l’information et d’analyse. À ce poste, vous servirez de trait d’union stratégique entre nos proces",
+   "description_source": "full posting",
+   "source": "Adzuna",
+   "outreach_note": "",
+   "outreach_subject": "",
+   "outreach_email": ""
+  },
+  {
+   "date_found": "2026-12-16",
+   "title": "Fixed Income Trading Analyst",
+   "company": "BMO",
+   "location": "Toronto, Ontario",
+   "url": "https://www.adzuna.ca/details/6007496730?utm_medium=api&utm_source=67a2fd52",
+   "posted": "2026-12-16T20:26:55Z",
+   "keyword_matched": "Java developer",
+   "fit_score": 15,
+   "seniority": "intermediate",
+   "years_required": null,
+   "matched_skills": [
+    "SQL",
+    "Java"
+   ],
+   "missing_required": [
+    "Fixed income trading domain knowledge",
+    "Electronic bond trading venues experience",
+    "Bloomberg-TOMS/E-TOMS",
+    "Broker/dealer trading systems knowledge"
+   ],
+   "dealbreakers_hit": [],
+   "reason": "This is a specialized capital markets trading analyst role requiring deep fixed income and bond market knowledge rather than a software development or SDET position.",
+   "description": "Application Deadline: 11/29/2026 Address: 100 King Street West Job Family Group: Technology Description: Lead various workstreams associated with BMO's program to build, consolidate and improve fixed income trading platforms Work very closely with the Agile development team to formulate requirements",
+   "description_source": "full posting",
+   "source": "Adzuna",
+   "outreach_note": "",
+   "outreach_subject": "",
+   "outreach_email": ""
+  },
+  {
+   "date_found": "2026-12-16",
+   "title": "Guidewire Developer, Digital Stream",
+   "company": "Maarut",
+   "location": "Charlesbourg, Québec City",
+   "url": "https://www.adzuna.ca/details/6007355301?utm_medium=api&utm_source=67a2fd52",
+   "posted": "2026-12-16T18:29:08Z",
+   "keyword_matched": "Java developer",
+   "fit_score": 15,
+   "seniority": "senior",
+   "years_required": 5,
+   "matched_skills": [
+    "Java",
+    "REST APIs"
+   ],
+   "missing_required": [
+    "Guidewire development (GOSU/Java)",
+    "Guidewire Jutro",
+    "P&C insurance processes"
+   ],
+   "dealbreakers_hit": [
+    "Requires 5+ years of experience"
+   ],
+   "reason": "The posting explicitly excludes profiles with less than 5 years of experience (triggering your dealbreaker) and requires specialized Guidewire experience you do not have.",
+   "description": "Mandate Overview: The client is looking for two Guidewire developers for its technology projects, with a strong digital component. The role combines configuring Guidewire modules in GOSU and Java, exposing REST APIs consumed by the portals, and integrations with billing, claims, document management ",
    "description_source": "full posting",
    "source": "Adzuna",
    "outreach_note": "",
