@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T16:59:35+00:00",
+ "updated": "2026-12-18T23:52:39+00:00",
  "jobs": [
   {
    "date_found": "2026-12-18",
@@ -105,6 +105,66 @@
    "dealbreakers_hit": [],
    "reason": "This is a Business Analyst role rather than a software development or QA role matching your target roles, hitting avoid_roles.",
    "description": "We are hiring a Application Business Analyst, IT Application Management Reporting To: Manager, IT Business Analysis Full-Time/Part- Time: Full-time (12-month contract) Posting Date: December 16, 2026 Closing Date: January 18, 2026 Salary Range: $60,306-$90,459 Hours of Work: 8:30 a.m. – 5:00 p.m. Gr",
+   "description_source": "full posting",
+   "source": "Adzuna",
+   "outreach_note": "",
+   "outreach_subject": "",
+   "outreach_email": ""
+  },
+  {
+   "date_found": "2026-12-18",
+   "title": "Software Tester - Fully Remote | Upto $60/hr",
+   "company": "Default Project",
+   "location": "Canada",
+   "url": "https://www.adzuna.ca/details/6006929813?utm_medium=api&utm_source=67a2fd52",
+   "posted": "2026-12-16T11:49:44Z",
+   "keyword_matched": "QA automation engineer",
+   "fit_score": 30,
+   "seniority": "intermediate",
+   "years_required": 3,
+   "matched_skills": [
+    "QA test automation"
+   ],
+   "missing_required": [
+    "Playwright or Cypress or Selenium"
+   ],
+   "dealbreakers_hit": [
+    "Requires 5+ years of experience"
+   ],
+   "reason": "Your QA automation skills match, but it requires 3+ years of experience which hits your dealbreaker.",
+   "description": "Job DescriptionJob Description About the job Mercor connects elite creative and technical talent with leading AI research labs. Headquartered in San Francisco, our investors include Benchmark , General Catalyst , Peter Thiel , Adam D'Angelo , Larry Summers , and Jack Dorsey . Position: QA / Software",
+   "description_source": "full posting",
+   "source": "Adzuna",
+   "outreach_note": "",
+   "outreach_subject": "",
+   "outreach_email": ""
+  },
+  {
+   "date_found": "2026-12-18",
+   "title": "Java Developer",
+   "company": "eTeam Inc.",
+   "location": "Mississauga, Peel region",
+   "url": "https://www.adzuna.ca/details/6009551852?utm_medium=api&utm_source=67a2fd52",
+   "posted": "2026-12-18T05:47:02Z",
+   "keyword_matched": "backend developer",
+   "fit_score": 30,
+   "seniority": "intermediate",
+   "years_required": 3,
+   "matched_skills": [
+    "Java",
+    "Spring Boot",
+    "REST APIs"
+   ],
+   "missing_required": [
+    "MongoDB",
+    "Kafka",
+    "microservices"
+   ],
+   "dealbreakers_hit": [
+    "Requires 5+ years of experience"
+   ],
+   "reason": "Your Java and Spring Boot match well, but this role requires 3 to 4 years of experience and you hit a dealbreaker for experience.",
+   "description": "Job DescriptionJob Description Role Name: Java Developer Location: Toronto, ON JOB DESCRIPTION: Must have skills : Java, SpringBoot, MongoDB Good to have skills : Java ProgrammingGrade(s) : C1 Location(s) : Toronto, CA (all 5 days in office) Detailed JD : Java Backend Developer focused on building h",
    "description_source": "full posting",
    "source": "Adzuna",
    "outreach_note": "",
@@ -238,6 +298,36 @@
   },
   {
    "date_found": "2026-12-18",
+   "title": "QA Engineer - Browser Test Specialist",
+   "company": "Default Project",
+   "location": "Canada",
+   "url": "https://www.adzuna.ca/details/6006922940?utm_medium=api&utm_source=67a2fd52",
+   "posted": "2026-12-16T11:45:26Z",
+   "keyword_matched": "QA automation engineer",
+   "fit_score": 25,
+   "seniority": "intermediate",
+   "years_required": 3,
+   "matched_skills": [
+    "QA test automation"
+   ],
+   "missing_required": [
+    "Playwright",
+    "Cypress",
+    "Selenium"
+   ],
+   "dealbreakers_hit": [
+    "Requires 5+ years of experience"
+   ],
+   "reason": "Your QA automation background matches, but the role requires 3+ years of experience which exceeds your 2 years.",
+   "description": "Job DescriptionJob Description About the job Mercor connects elite creative and technical talent with leading AI research labs. Headquartered in San Francisco, our investors include Benchmark , General Catalyst , Peter Thiel , Adam D'Angelo , Larry Summers , and Jack Dorsey . Position: QA / Software",
+   "description_source": "full posting",
+   "source": "Adzuna",
+   "outreach_note": "",
+   "outreach_subject": "",
+   "outreach_email": ""
+  },
+  {
+   "date_found": "2026-12-18",
    "title": "Consultant, Application Developer",
    "company": "Canadian Imperial Bank of Commerce",
    "location": "Canada",
@@ -299,6 +389,54 @@
    "outreach_note": "",
    "outreach_subject": "",
    "outreach_email": ""
+  },
+  {
+   "date_found": "2026-12-18",
+   "title": "Salesforce Developer",
+   "company": "Spectrum Health Care",
+   "location": "Toronto, Ontario",
+   "url": "https://www.adzuna.ca/details/6010124037?utm_medium=api&utm_source=67a2fd52",
+   "posted": "2026-12-18T14:57:16Z",
+   "keyword_matched": "junior developer",
+   "fit_score": 20,
+   "seniority": "senior",
+   "years_required": null,
+   "matched_skills": [],
+   "missing_required": [
+    "Salesforce",
+    "Health Cloud",
+    "Apex"
+   ],
+   "dealbreakers_hit": [],
+   "reason": "This is a senior-level role involving mentoring junior developers and leading technical design reviews, which is outside your target scope.",
+   "description": "Job Description Develop and customize Health Cloud objects, components, and integrations to support patient management and outcomes tracking, adhering to healthcare standards and privacy requirements Design and implement data-driven solutions, ensuring integrity, security, and compliance with PHIPA,",
+   "description_source": "full posting",
+   "source": "Adzuna",
+   "outreach_note": "",
+   "outreach_subject": "",
+   "outreach_email": ""
+  },
+  {
+   "date_found": "2026-12-18",
+   "title": "Artiste de niveaux avancé.e / Advanced Level Artist",
+   "company": "WB Games",
+   "location": "Montréal, Québec",
+   "url": "https://www.adzuna.ca/details/6010015084?utm_medium=api&utm_source=67a2fd52",
+   "posted": "2026-12-18T12:36:01Z",
+   "keyword_matched": "junior developer",
+   "fit_score": 15,
+   "seniority": "senior",
+   "years_required": null,
+   "matched_skills": [],
+   "missing_required": [],
+   "dealbreakers_hit": [],
+   "reason": "Full posting requires 8+ years — filtered without AI.",
+   "description": "La narration est, et restera toujours, au cœur de tout ce que nous faisons chez Skydance. Notre vision est de bâtir un écosystème du divertissement florissant où les histoires et les univers sont imaginés, prennent vie et sont vécus par le public. Nous créons des expériences et des contenus qui s’ad",
+   "description_source": "full posting",
+   "source": "Adzuna",
+   "outreach_note": null,
+   "outreach_subject": null,
+   "outreach_email": null
   },
   {
    "date_found": "2026-12-18",
@@ -369,6 +507,31 @@
    "dealbreakers_hit": [],
    "reason": "This is a senior role (Software Engineer III) requiring mentoring of junior developers, architecture ownership, and extensive JVM experience, which does not match your junior level.",
    "description": "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for a Software Engineer III Java/Kotlin based in Canada. We are looking for an experienced Software Engineer III to join a collaborative Catalog Management Development team on ",
+   "description_source": "full posting",
+   "source": "Adzuna",
+   "outreach_note": "",
+   "outreach_subject": "",
+   "outreach_email": ""
+  },
+  {
+   "date_found": "2026-12-18",
+   "title": "Accounts Payable Administrator",
+   "company": "City of Airdrie",
+   "location": "Airdrie, Calgary region",
+   "url": "https://www.adzuna.ca/details/6010015423?utm_medium=api&utm_source=67a2fd52",
+   "posted": "2026-12-18T12:36:09Z",
+   "keyword_matched": "Java developer",
+   "fit_score": 10,
+   "seniority": "senior",
+   "years_required": null,
+   "matched_skills": [],
+   "missing_required": [
+    "front end design",
+    "UX research"
+   ],
+   "dealbreakers_hit": [],
+   "reason": "This is a senior front-end design role, which falls under your avoid_roles for senior positions and is outside your software engineering and QA background.",
+   "description": "Job Title: Front End Designer – Senior. Primarily remote, with occasional in-person meetings and work sessions in Alberta Work. All work must be performed within Canada. We are seeking experienced ... CA$18.00 hourly Permanent, Full-time, Part-time Are you someone who lights up a room and genuinely ",
    "description_source": "full posting",
    "source": "Adzuna",
    "outreach_note": "",
