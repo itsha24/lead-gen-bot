@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T16:05:00+00:00",
+ "updated": "2026-12-19T23:23:23+00:00",
  "jobs": [
   {
    "date_found": "2026-12-19",
@@ -28,6 +28,37 @@
    "outreach_note": "Hi, I just applied for the Systems Developer role. With my software development background and strong problem-solving skills, I am confident I can contribute effectively to your quantitative public markets team.",
    "outreach_subject": "Application: Systems Developer - Quantitative Public Markets",
    "outreach_email": "Hi Talent Acquisition Team,\n\nI recently applied for the Systems Developer, Quantitative Public Markets position at Connor, Clark & Lunn Financial Group and wanted to connect.\n\nWith my background in software development and experience building reliable backend solutions and data pipelines, I am eager to bring my problem-solving skills to your technology team. I am comfortable balancing development tasks with production support and continuous improvement.\n\nCould we arrange a brief chat to discuss how my technical skills align with your team's needs, or who the best person to speak with would be?\n\nBest regards,\n\nHassan Awan\nPortfolio: https://itsha24.github.io/Portfolio/\nLinkedIn: https://www.linkedin.com/in/hawan24/"
+  },
+  {
+   "date_found": "2026-12-19",
+   "title": "RQ11467 - Software Developer - Intermediate",
+   "company": "Maarut",
+   "location": "East York, Toronto",
+   "url": "https://www.adzuna.ca/details/6011415172?utm_medium=api&utm_source=67a2fd52",
+   "posted": "2026-12-19T11:57:34Z",
+   "keyword_matched": "QA developer",
+   "fit_score": 60,
+   "seniority": "intermediate",
+   "years_required": null,
+   "matched_skills": [
+    "Java",
+    "Spring Boot",
+    "REST APIs",
+    "SQL / PostgreSQL"
+   ],
+   "missing_required": [
+    "Angular",
+    "NodeJS",
+    "SOAP Web Services"
+   ],
+   "dealbreakers_hit": [],
+   "reason": "Your Java, Spring Boot, and REST API skills match well for this intermediate role, though it asks for additional stack experience like Angular and NodeJS.",
+   "description": "Job DescriptionJob Description Responsibilities: Design, develop, test, and maintain high-quality Java applications throughout the full software development lifecycle (SDLC). Build and enhance applications using Java, Spring Boot, JPA, EJB, Angular, NodeJS, Jasper Reports, and PDF generation tools. ",
+   "description_source": "full posting",
+   "source": "Adzuna",
+   "outreach_note": "Hi, I recently applied for the Software Developer - Intermediate role at Maarut. With my background in Java and Spring Boot backend development, I can quickly contribute to your web services and microservices. Let's connect.",
+   "outreach_subject": "Application: Software Developer - Intermediate - Hassan Awan",
+   "outreach_email": "Hi Maarut Team,\n\nI recently applied for the Software Developer - Intermediate position. With two years of professional experience building backend services using Java and Spring Boot, I bring strong expertise in developing robust REST APIs and working with relational databases.\n\nI am confident that my core software development background will allow me to ramp up quickly on your distributed systems and enterprise integrations. I would welcome a brief conversation to discuss how my technical skills align with your project requirements.\n\nThank you for your time and consideration.\n\nBest regards,\n\nHassan Awan\nPortfolio: https://itsha24.github.io/Portfolio/\nLinkedIn: https://www.linkedin.com/in/hawan24/"
   },
   {
    "date_found": "2026-12-19",
@@ -79,6 +110,34 @@
    "dealbreakers_hit": [],
    "reason": "Your Java and backend experience match the 2-year requirement, but Software Engineer II roles at major tech companies typically expect intermediate independent architecture scope and distributed systems background.",
    "description": "About Pinterest: Millions of people around the world come to our platform to find creative ideas, dream about new possibilities and plan for memories that will last a lifetime. At Pinterest, we’re on a mission to bring everyone the inspiration to create a life they love, and that starts with the peo",
+   "description_source": "full posting",
+   "source": "Adzuna",
+   "outreach_note": "",
+   "outreach_subject": "",
+   "outreach_email": ""
+  },
+  {
+   "date_found": "2026-12-19",
+   "title": "Intermediate Java Developer",
+   "company": "Maarut",
+   "location": "Québec, Canada",
+   "url": "https://www.adzuna.ca/details/6011414266?utm_medium=api&utm_source=67a2fd52",
+   "posted": "2026-12-19T11:56:58Z",
+   "keyword_matched": "Java developer",
+   "fit_score": 35,
+   "seniority": "intermediate",
+   "years_required": 3,
+   "matched_skills": [
+    "Java",
+    "REST APIs",
+    "SQL / PostgreSQL"
+   ],
+   "missing_required": [
+    "3 years of Java development experience"
+   ],
+   "dealbreakers_hit": [],
+   "reason": "Your Java and REST API skills match well, but this intermediate role asks for 3 years of experience which is above your current level.",
+   "description": "Job DescriptionJob Description Mandate Overview: Client is seeking an intermediate-level Java developer to contribute to the development, maintenance and evolution of applications, with progressive integration into the Guidewire ecosystem (Gosu, InsuranceSuite). The candidate will take part in REST ",
    "description_source": "full posting",
    "source": "Adzuna",
    "outreach_note": "",
@@ -441,6 +500,66 @@
    ],
    "reason": "Your profile matches software development and QA, but this is a hardware/robotics technician role requiring security clearance for defense programs.",
    "description": "Job DescriptionJob Description About GN Corporations Inc GN Corporations Inc is a leading advanced manufacturing company serving the aerospace, defense, energy, and emerging technology sectors. With a team of approximately 120 employees, we specialize in precision machining, fabrication, assembly, a",
+   "description_source": "full posting",
+   "source": "Adzuna",
+   "outreach_note": "",
+   "outreach_subject": "",
+   "outreach_email": ""
+  },
+  {
+   "date_found": "2026-12-19",
+   "title": "Software Developer",
+   "company": "Lambert Nemec Group",
+   "location": "Winnipeg, Winnipeg region",
+   "url": "https://www.adzuna.ca/details/6011048104?utm_medium=api&utm_source=67a2fd52",
+   "posted": "2026-12-19T05:57:13Z",
+   "keyword_matched": "junior developer",
+   "fit_score": 10,
+   "seniority": "senior",
+   "years_required": 7,
+   "matched_skills": [
+    "C#",
+    "React",
+    "REST APIs"
+   ],
+   "missing_required": [
+    "7+ years of experience",
+    "technical leadership",
+    "mentoring junior developers"
+   ],
+   "dealbreakers_hit": [
+    "Requires 5+ years of experience"
+   ],
+   "reason": "Your C# and React match well, but this is a senior role requiring 7+ years of experience, mentoring, and technical leadership, which hits your experience dealbreaker and avoid roles.",
+   "description": "Job DescriptionJob Description Senior C# / React Developer Position Overview : Lambert Nemec Group is partnering with a respected public sector organization in Winnipeg in their search for a Senior C# / React Developer. This is an exceptional opportunity for a seasoned software engineering professio",
+   "description_source": "full posting",
+   "source": "Adzuna",
+   "outreach_note": "",
+   "outreach_subject": "",
+   "outreach_email": ""
+  },
+  {
+   "date_found": "2026-12-19",
+   "title": "Building Science Engineer",
+   "company": "Fuze HR Solutions Inc.",
+   "location": "Toronto, Ontario",
+   "url": "https://www.adzuna.ca/details/6011050169?utm_medium=api&utm_source=67a2fd52",
+   "posted": "2026-12-19T05:58:19Z",
+   "keyword_matched": "junior developer",
+   "fit_score": 0,
+   "seniority": "senior",
+   "years_required": 8,
+   "matched_skills": [],
+   "missing_required": [
+    "Civil Engineering Degree",
+    "P.Eng designation",
+    "Building Science experience"
+   ],
+   "dealbreakers_hit": [
+    "Requires 5+ years of experience"
+   ],
+   "reason": "This is a senior civil engineering and building science role requiring 8-15 years of experience and a P.Eng, which is completely outside your software development field.",
+   "description": "Job DescriptionJob Description Senior Building Science Project Engineer / Project Manager – Major Projects Building Envelope Engineering Salary Range $110K to $130K Location: Toronto, ON Join a highly regarded engineering consulting team and play a leading role in the delivery of complex building en",
    "description_source": "full posting",
    "source": "Adzuna",
    "outreach_note": "",
