@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T10:55:53+00:00",
+ "updated": "2026-12-19T16:10:55+00:00",
  "offers": {
   "website": "New website or redesign",
   "online_store": "Shopify / online store",
@@ -8,6 +8,779 @@
   "custom_tool": "Custom web app or internal tool"
  },
  "leads": [
+  {
+   "date_found": "2026-12-19",
+   "place_id": "ChIJGyNigDsjyUwRGYuPiOdiJ-Q",
+   "name": "Sel, Poivre Et Pommes Laval",
+   "category": "Breakfast Restaurant",
+   "address": "4840 Blvd. Samson, Laval, QC H7W 2H7, Canada",
+   "phone": "(450) 688-0328",
+   "website": "http://www.selpoivreetpommes.com/",
+   "rating": 4.9,
+   "reviews": 2355,
+   "maps_url": "https://maps.google.com/?cid=16440217711307361049&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "matched_query": "cafés in Laval",
+   "lead_score": 90,
+   "best_offer": "booking_ordering",
+   "why": "This popular restaurant has over 2355 reviews and multiple locations, but offers no online ordering or reservation system on their website.",
+   "opportunities": [
+    "Add a direct online ordering system for takeout",
+    "Set up table reservations on their website",
+    "Update the menu layout for mobile users"
+   ],
+   "language": "fr",
+   "email_subject": "Réservation et commande en ligne pour Sel, Poivre Et Pommes",
+   "message": "Bonjour,\n\nJ'ai consulté votre site web et j'ai vu que vous proposez d'excellents déjeuners à Laval et à Terrebonne avec plus de deux mille avis positifs, mais je n'ai pas trouvé de moyen pour vos clients de commander ou de réserver directement en ligne.\n\nJe m'appelle Hassan et je aide les restaurants de la région à mettre en place la commande en ligne et la réservation sans passer par des applications tierces qui prennent une commission.\n\nSeriez-vous ouvert à un court appel cette semaine pour en discuter ?\n\nHassan Awan\nhttps://itsha24.github.io/Portfolio/",
+   "emails": [],
+   "issues": [
+    "no online booking, ordering or store found"
+   ],
+   "platform": [],
+   "ordering_booking": [],
+   "socials": [
+    "facebook",
+    "instagram"
+   ],
+   "copyright_year": 2026,
+   "https": true
+  },
+  {
+   "date_found": "2026-12-19",
+   "place_id": "ChIJZQ562FAjyUwRauX2YA9V4io",
+   "name": "Dose Cafe",
+   "category": "Coffee Shop",
+   "address": "1500 R. Montgolfier #102, Laval, QC H7T 0A2, Canada",
+   "phone": "(450) 686-1115",
+   "website": null,
+   "rating": 4.5,
+   "reviews": 295,
+   "maps_url": "https://maps.google.com/?cid=3090125818869245290&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "matched_query": "cafés in Laval",
+   "lead_score": 90,
+   "best_offer": "website",
+   "why": "Dose Cafe is an established local coffee shop with 295 reviews and a 4.5 rating, but they have no website.",
+   "opportunities": [
+    "Create a fast, mobile-friendly website",
+    "Display the menu and operating hours clearly",
+    "Add location and contact information to help local customers find them"
+   ],
+   "language": "fr",
+   "email_subject": "Site web pour Dose Cafe",
+   "message": "Bonjour, j'ai remarqué que Dose Cafe a de très bons avis sur Google à Laval mais n'a pas de site web pour présenter son menu et ses horaires. Je m'appelle Hassan Awan et je conçois des sites web rapides et adaptés aux téléphones pour les commerces locaux. Seriez-vous ouvert à un court échange sur ce sujet? Hassan Awan https://itsha24.github.io/Portfolio/",
+   "emails": [],
+   "issues": [
+    "no website"
+   ],
+   "platform": [],
+   "ordering_booking": [],
+   "socials": [],
+   "copyright_year": null,
+   "https": null
+  },
+  {
+   "date_found": "2026-12-19",
+   "place_id": "ChIJSUQhYgAbyUwRknOYbV3RV5Y",
+   "name": "Café FLŌR",
+   "category": "Coffee Shop",
+   "address": "26 Bd Curé-Labelle, Laval, QC H7L 2Y9, Canada",
+   "phone": null,
+   "website": null,
+   "rating": 4.8,
+   "reviews": 264,
+   "maps_url": "https://maps.google.com/?cid=10833357627863888786&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "matched_query": "cafés in Laval",
+   "lead_score": 90,
+   "best_offer": "website",
+   "why": "Café FLŌR has 264 reviews with a 4.8 rating in Laval but has no website at all.",
+   "opportunities": [
+    "Build a clean, mobile-friendly website with menu and hours",
+    "Add location and contact details for local search",
+    "Showcase coffee and atmosphere photos"
+   ],
+   "language": "fr",
+   "email_subject": "Café FLŌR - site web",
+   "message": "Bonjour, je suis tombé sur votre page Google et j'ai vu que Café FLŌR n'a pas encore de site web malgré vos excellents avis. Je m'appelle Hassan et je conçois des sites web rapides et adaptés aux téléphones pour les commerces locaux. Avoir un site simple permettrait à vos clients de trouver facilement votre menu et vos heures d'ouverture. Seriez-vous ouvert à en discuter brièvement cette semaine? Hassan Awan https://itsha24.github.io/Portfolio/",
+   "emails": [],
+   "issues": [
+    "no website"
+   ],
+   "platform": [],
+   "ordering_booking": [],
+   "socials": [],
+   "copyright_year": null,
+   "https": null
+  },
+  {
+   "date_found": "2026-12-19",
+   "place_id": "ChIJh2rUpNUjyUwRKxd_y9kcEUk",
+   "name": "Cafe Grace",
+   "category": "Cafe",
+   "address": "601 Bd Curé-Labelle, Laval, QC H7V 2T5, Canada",
+   "phone": null,
+   "website": null,
+   "rating": 4.7,
+   "reviews": 234,
+   "maps_url": "https://maps.google.com/?cid=5265021161120405291&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "matched_query": "cafés in Laval",
+   "lead_score": 90,
+   "best_offer": "website",
+   "why": "Cafe Grace is an active local business with 234 strong reviews and a 4.7 rating, but they have no website at all.",
+   "opportunities": [
+    "Build a fast, modern website displaying the menu and location details",
+    "Add clear operating hours and contact information",
+    "Ensure mobile responsiveness for customers searching on their phones"
+   ],
+   "language": "fr",
+   "email_subject": "Site web pour Cafe Grace",
+   "message": "Bonjour, je vois que Cafe Grace a de superbes avis sur Google mais aucun site web pour présenter votre menu ou vos heures d'ouverture. Je m'appelle Hassan et je conçois des sites web rapides et adaptés aux téléphones pour les commerces locaux. J'aimerais vous aider à créer une présence en ligne simple pour attirer de nouveaux clients. Seriez-vous disponible pour un bref appel téléphonique cette semaine pour en discuter ? Hassan Awan https://itsha24.github.io/Portfolio/",
+   "emails": [],
+   "issues": [
+    "no website"
+   ],
+   "platform": [],
+   "ordering_booking": [],
+   "socials": [],
+   "copyright_year": null,
+   "https": null
+  },
+  {
+   "date_found": "2026-12-19",
+   "place_id": "ChIJGR-VOfwbyUwRvd7EdiM7JCE",
+   "name": "Coiffure Thyda",
+   "category": "Hair Salon",
+   "address": "3100 Rue Dandurand, Montréal, QC H1Y 1V1, Canada",
+   "phone": "(514) 722-8892",
+   "website": null,
+   "rating": 4.6,
+   "reviews": 173,
+   "maps_url": "https://maps.google.com/?cid=2388098725915713213&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "matched_query": "beauty salons in Rosemont, Montréal",
+   "lead_score": 90,
+   "best_offer": "booking_ordering",
+   "why": "Coiffure Thyda has 173 reviews with a 4.6 rating but no website, meaning they rely entirely on phone bookings.",
+   "opportunities": [
+    "Add a simple online booking system on their own site",
+    "Display services, pricing and opening hours clearly",
+    "Make it easy for new clients to find them on Google"
+   ],
+   "language": "fr",
+   "email_subject": "Réservation en ligne pour Coiffure Thyda",
+   "message": "Bonjour,\n\nJe suis tombé sur la fiche Google de Coiffure Thyda et j'ai vu que vous n'avez pas encore de site web pour vos clients.\n\nJe aide les salons de coiffure à mettre en place un système de réservation en ligne simple directement sur leur propre site, afin que vos clients puissent prendre rendez-vous sans avoir à appeler.\n\nSeriez-vous ouvert à un court échange cette semaine pour en discuter ?\n\nHassan Awan\nhttps://itsha24.github.io/Portfolio/",
+   "emails": [],
+   "issues": [
+    "no website"
+   ],
+   "platform": [],
+   "ordering_booking": [],
+   "socials": [],
+   "copyright_year": null,
+   "https": null
+  },
+  {
+   "date_found": "2026-12-19",
+   "place_id": "ChIJY4z7TEUZyUwRgYdJEGh8HBc",
+   "name": "Salon Leopold",
+   "category": "Hair Salon",
+   "address": "2325 Rue Beaubien E, Montréal, QC H2G 1N1, Canada",
+   "phone": "(514) 507-2322",
+   "website": null,
+   "rating": 4.8,
+   "reviews": 146,
+   "maps_url": "https://maps.google.com/?cid=1665342748611938177&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "matched_query": "beauty salons in Rosemont, Montréal",
+   "lead_score": 90,
+   "best_offer": "booking_ordering",
+   "why": "Salon Leopold has 146 reviews with a 4.8 rating and no website at all, meaning they rely entirely on phone calls or walk-ins for bookings.",
+   "opportunities": [
+    "Add online appointment booking directly on their own page",
+    "Set up a clean mobile-friendly site with their address, hours and services",
+    "Help clients book their haircuts without needing to call during busy hours"
+   ],
+   "language": "fr",
+   "email_subject": "Réservation en ligne pour Salon Leopold",
+   "message": "Bonjour,\n\nJe vois que Salon Leopold a une excellente réputation sur Google avec 146 avis, mais vous n'avez pas de site web pour permettre à vos clients de réserver en ligne.\n\nJe construis des sites simples et rapides pour les salons de coiffure, incluant un système de prise de rendez-vous en ligne sans commission.\n\nSeriez-vous ouvert à un court échange cette semaine pour en discuter ?\n\nHassan Awan\nhttps://itsha24.github.io/Portfolio/",
+   "emails": [],
+   "issues": [
+    "no website"
+   ],
+   "platform": [],
+   "ordering_booking": [],
+   "socials": [],
+   "copyright_year": null,
+   "https": null
+  },
+  {
+   "date_found": "2026-12-19",
+   "place_id": "ChIJtfvIh6AbyUwRHm_DzGGxhI8",
+   "name": "Sel & Sucre",
+   "category": "Restaurant",
+   "address": "143 Rue de la Commune E, Montréal, QC H2Y 1J1, Canada",
+   "phone": "(514) 866-0108",
+   "website": null,
+   "rating": 4.8,
+   "reviews": 127,
+   "maps_url": "https://maps.google.com/?cid=10341585677954805534&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "matched_query": "restaurants in Vieux-Montréal",
+   "lead_score": 90,
+   "best_offer": "booking_ordering",
+   "why": "Sel & Sucre has a high rating and many reviews with no website at all, meaning they rely entirely on walk-ins and phone calls.",
+   "opportunities": [
+    "Build a clean website with online ordering or booking",
+    "Display menu and hours clearly for tourists and locals",
+    "Capture direct orders without third-party commission fees"
+   ],
+   "language": "fr",
+   "email_subject": "Site web et commande en ligne pour Sel & Sucre",
+   "message": "Bonjour,\n\nJ'ai vu que Sel & Sucre a d'excellents avis sur Google mais ne semble pas avoir de site web pour la commande en ligne ou la consultation du menu.\n\nJe m'appelle Hassan et je conçois des sites web rapides et adaptés aux téléphones pour les restaurants de la région de Montréal. Je peux vous aider à mettre en place un système de commande en ligne simple.\n\nSeriez-vous disponible pour un court appel cette semaine?\n\nHassan Awan\nhttps://itsha24.github.io/Portfolio/",
+   "emails": [],
+   "issues": [
+    "no website"
+   ],
+   "platform": [],
+   "ordering_booking": [],
+   "socials": [],
+   "copyright_year": null,
+   "https": null
+  },
+  {
+   "date_found": "2026-12-19",
+   "place_id": "ChIJ-bCyc8IZyUwRZ-l3V4U1RpY",
+   "name": "SALON DE COIFFURE CÉLIA",
+   "category": "Hair Salon",
+   "address": "3379 Bd Rosemont, Montréal, QC H1X 1K7, Canada",
+   "phone": "(438) 887-4202",
+   "website": null,
+   "rating": 4.9,
+   "reviews": 107,
+   "maps_url": "https://maps.google.com/?cid=10828401200873335143&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "matched_query": "beauty salons in Rosemont, Montréal",
+   "lead_score": 90,
+   "best_offer": "booking_ordering",
+   "why": "This hair salon has a strong local reputation with 107 reviews and a 4.9 rating, but no website or online booking system.",
+   "opportunities": [
+    "Add online appointment booking directly for clients",
+    "Display service menus and pricing clearly",
+    "Show business hours and location details"
+   ],
+   "language": "fr",
+   "email_subject": "Réservation en ligne pour Salon de coiffure Célia",
+   "message": "Bonjour, en consultant votre fiche Google avec 107 avis excellents, j'ai remarqué que vous n'avez pas de site web pour permettre à vos clients de réserver directement en ligne. Je m'appelle Hassan Awan et je conçois des sites web simples avec prise de rendez-vous intégrée pour les commerces locaux de Montréal. Seriez-vous ouvert à un court appel pour en discuter?\n\nHassan Awan\nhttps://itsha24.github.io/Portfolio/",
+   "emails": [],
+   "issues": [
+    "no website"
+   ],
+   "platform": [],
+   "ordering_booking": [],
+   "socials": [],
+   "copyright_year": null,
+   "https": null
+  },
+  {
+   "date_found": "2026-12-19",
+   "place_id": "ChIJQ5PuOVcZyUwRg10bXLEhhZw",
+   "name": "Lyly-Co's Hair Salon",
+   "category": "Hair Salon",
+   "address": "2655 Bd Rosemont, Montréal, QC H1Y 1L3, Canada",
+   "phone": "(514) 374-8755",
+   "website": null,
+   "rating": 4.8,
+   "reviews": 104,
+   "maps_url": "https://maps.google.com/?cid=11278457887457500547&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "matched_query": "beauty salons in Rosemont, Montréal",
+   "lead_score": 90,
+   "best_offer": "booking_ordering",
+   "why": "You should contact this salon because they have 104 reviews with a 4.8 rating but no website for online appointments.",
+   "opportunities": [
+    "Add an online booking system so clients can reserve appointments directly",
+    "Create a clean, mobile-friendly website highlighting their services and hours"
+   ],
+   "language": "fr",
+   "email_subject": "Prise de rendez-vous en ligne pour Lyly-Co's Hair Salon",
+   "message": "Bonjour, je suis tombé sur la fiche Google de Lyly-Co's Hair Salon et j'ai vu que vous aviez d'excellents avis mais aucun site web pour la prise de rendez-vous. Je aide les salons à installer un système de réservation en ligne simple directement sur leur propre site, ce qui évite les appels téléphoniques constants. Seriez-vous ouvert à un court appel cette semaine pour en discuter ? Hassan Awan https://itsha24.github.io/Portfolio/",
+   "emails": [],
+   "issues": [
+    "no website"
+   ],
+   "platform": [],
+   "ordering_booking": [],
+   "socials": [],
+   "copyright_year": null,
+   "https": null
+  },
+  {
+   "date_found": "2026-12-19",
+   "place_id": "ChIJvztw8yAZyUwR0IRvM9SLSzQ",
+   "name": "A&B Beauty salon ,A&B বিউটি সেলুন",
+   "category": "Beauty Salon",
+   "address": "536 Rue Jean-Talon O, Montréal, QC H3N 1R5, Canada",
+   "phone": "(514) 806-0892",
+   "website": null,
+   "rating": 4.9,
+   "reviews": 99,
+   "maps_url": "https://maps.google.com/?cid=3768259256737826000&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "matched_query": "beauty salons in Rosemont, Montréal",
+   "lead_score": 90,
+   "best_offer": "website",
+   "why": "The salon has strong reviews and 99 ratings on Google but completely lacks a website, making it a prime candidate for a professional web presence.",
+   "opportunities": [
+    "Build a fast, mobile-friendly website",
+    "Display a complete list of beauty services and prices",
+    "Add a direct contact or booking method"
+   ],
+   "language": "fr",
+   "email_subject": "Site web pour A&B Beauty salon",
+   "message": "Bonjour, je suis tombé sur votre fiche Google pour A&B Beauty salon et j'ai vu que vous n'aviez pas encore de site web malgré vos excellents avis. Je construis des sites rapides et adaptés aux téléphones pour les entreprises locales à Montréal qui aident à centraliser les informations et attirer de nouveaux clients. Est-ce que cela vous dirait qu'on en discute brièvement cette semaine ? Hassan Awan https://itsha24.github.io/Portfolio/",
+   "emails": [],
+   "issues": [
+    "no website"
+   ],
+   "platform": [],
+   "ordering_booking": [],
+   "socials": [],
+   "copyright_year": null,
+   "https": null
+  },
+  {
+   "date_found": "2026-12-19",
+   "place_id": "ChIJdXdLURgiyUwRegiaTVUBylo",
+   "name": "Cafe Bistro IL Momento",
+   "category": "Cafe",
+   "address": "180 Boul. de la Concorde O., Laval, QC H7N 1H9, Canada",
+   "phone": "(450) 667-9300",
+   "website": "https://www.facebook.com/p/Cafe-Bistro-IL-Momento-100063540327321/",
+   "rating": 4.3,
+   "reviews": 120,
+   "maps_url": "https://maps.google.com/?cid=6542042874594855034&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "matched_query": "cafés in Laval",
+   "lead_score": 85,
+   "best_offer": "website",
+   "why": "The business has 120 reviews and a strong 4.3 rating in Laval, but relies entirely on a Facebook page instead of an official website.",
+   "opportunities": [
+    "Build a professional, mobile-friendly website with menu and location details",
+    "Add direct contact and hours information",
+    "Improve local search visibility"
+   ],
+   "language": "fr",
+   "email_subject": "Site web pour Cafe Bistro IL Momento",
+   "message": "Bonjour,\n\nJe suis tombé sur la page de Cafe Bistro IL Momento et j'ai vu que vous utilisez seulement une page Facebook pour votre présence en ligne.\n\nJe aide les cafés et restaurants locaux à se doter d'un site web simple et rapide qui présente bien leur menu et leurs informations pratiques.\n\nAuriez-vous dix minutes cette semaine pour en discuter?\n\nHassan Awan\nhttps://itsha24.github.io/Portfolio/",
+   "emails": [],
+   "issues": [
+    "only a social media page, no real website"
+   ],
+   "platform": [],
+   "ordering_booking": [],
+   "socials": [],
+   "copyright_year": null,
+   "https": null
+  },
+  {
+   "date_found": "2026-12-19",
+   "place_id": "ChIJdd3GtQsjyUwRYRJ9VHdCBwU",
+   "name": "Twenty Two Cafe",
+   "category": "Coffee Shop",
+   "address": "2982 Blvd. Saint-Martin O, Laval, QC H7T 0M8, Canada",
+   "phone": null,
+   "website": null,
+   "rating": 4.1,
+   "reviews": 119,
+   "maps_url": "https://maps.google.com/?cid=362331375312638561&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "matched_query": "cafés in Laval",
+   "lead_score": 85,
+   "best_offer": "website",
+   "why": "Twenty Two Cafe has 119 reviews and a 4.1 rating in Laval, but they have no website at all.",
+   "opportunities": [
+    "Create a clean, mobile-friendly website with menu and hours",
+    "Add a Google Business profile integration to capture local search traffic"
+   ],
+   "language": "fr",
+   "email_subject": "Site web pour Twenty Two Cafe",
+   "message": "Bonjour, Je vois que vous avez de bons avis pour Twenty Two Cafe à Laval, mais vous n'avez pas de site web pour afficher votre menu et vos heures d'ouverture. Je m'appelle Hassan et je conçois des sites web rapides et adaptés aux téléphones pour les commerces locaux. Aimeriez-vous discuter d'un site simple pour votre café? Hassan Awan https://itsha24.github.io/Portfolio/",
+   "emails": [],
+   "issues": [
+    "no website"
+   ],
+   "platform": [],
+   "ordering_booking": [],
+   "socials": [],
+   "copyright_year": null,
+   "https": null
+  },
+  {
+   "date_found": "2026-12-19",
+   "place_id": "ChIJs0bknu4myUwRGfo2wxpRLeA",
+   "name": "RESTAURANT Café Le Signet",
+   "category": "Restaurant",
+   "address": "664 Rue Saint-André, Laval, QC H7G 3A5, Canada",
+   "phone": "(450) 625-1222",
+   "website": null,
+   "rating": 4.5,
+   "reviews": 88,
+   "maps_url": "https://maps.google.com/?cid=16153656613833996825&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "matched_query": "cafés in Laval",
+   "lead_score": 85,
+   "best_offer": "booking_ordering",
+   "why": "This restaurant has 88 reviews and a 4.5 rating on Google, but no website at all for online menus or orders.",
+   "opportunities": [
+    "Build a clean mobile-friendly site with their menu and hours",
+    "Add direct online ordering or table reservation options",
+    "Help them get found on Google Search and Maps"
+   ],
+   "language": "fr",
+   "email_subject": "Visibilité en ligne pour RESTAURANT Café Le Signet",
+   "message": "Bonjour, Je suis tombé sur la fiche Google de votre restaurant et j'ai vu que vous n'avez pas encore de site web. Je suis un développeur web local basé près de Montréal et j'aide les restaurants à se doter d'un site simple pour présenter leur menu et recevoir des commandes en ligne sans intermédiaire. Seriez-vous ouvert à un court appel cette semaine pour en discuter ? Hassan Awan https://itsha24.github.io/Portfolio/",
+   "emails": [],
+   "issues": [
+    "no website"
+   ],
+   "platform": [],
+   "ordering_booking": [],
+   "socials": [],
+   "copyright_year": null,
+   "https": null
+  },
+  {
+   "date_found": "2026-12-19",
+   "place_id": "ChIJM3Dq2GgZyUwRuwFwP_b9F_s",
+   "name": "Salon De Coiffure Unisexe Mai Anh",
+   "category": "Hair Salon",
+   "address": "6414 Rue St-Hubert, Montréal, QC H2S 2M2, Canada",
+   "phone": "(514) 274-0290",
+   "website": null,
+   "rating": 4.8,
+   "reviews": 85,
+   "maps_url": "https://maps.google.com/?cid=18093209262052344251&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "matched_query": "beauty salons in Rosemont, Montréal",
+   "lead_score": 85,
+   "best_offer": "website",
+   "why": "This hair salon has a strong rating with 85 Google reviews but no website, making a professional site a high-value fix.",
+   "opportunities": [
+    "Build a fast, mobile-friendly website to showcase services and hours",
+    "Add contact information and a map for local clients"
+   ],
+   "language": "fr",
+   "email_subject": "Site web pour Salon De Coiffure Unisexe Mai Anh",
+   "message": "Bonjour, j'ai vu sur votre fiche Google que le Salon De Coiffure Unisexe Mai Anh a d'excellents avis mais ne possède pas de site web. Je m'appelle Hassan et je conçois des sites web rapides et adaptés aux téléphones pour les commerces locaux de Montréal. Un site simple permettrait à vos clients de trouver facilement vos services, vos heures d'ouverture et de vous contacter directement. Seriez-vous ouvert à un court échange pour en discuter? Hassan Awan https://itsha24.github.io/Portfolio/",
+   "emails": [],
+   "issues": [
+    "no website"
+   ],
+   "platform": [],
+   "ordering_booking": [],
+   "socials": [],
+   "copyright_year": null,
+   "https": null
+  },
+  {
+   "date_found": "2026-12-19",
+   "place_id": "ChIJcZwpMicjyUwRauYeocrnryk",
+   "name": ".CAFÉ",
+   "category": "Coffee Shop",
+   "address": "2323 A. des Laurentides, Laval, QC H7S 2J7, Canada",
+   "phone": "(450) 689-5162",
+   "website": null,
+   "rating": 4.4,
+   "reviews": 67,
+   "maps_url": "https://maps.google.com/?cid=3003874333951977066&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "matched_query": "cafés in Laval",
+   "lead_score": 85,
+   "best_offer": "website",
+   "why": ".CAFÉ has 67 reviews and a solid 4.4 rating on Google, but no website at all.",
+   "opportunities": [
+    "Build a clean mobile-friendly website showcasing their menu and hours",
+    "Add a clear location and contact page for local customers",
+    "Help them show up properly on local Google searches"
+   ],
+   "language": "fr",
+   "email_subject": "Un site web pour .CAFÉ",
+   "message": "Bonjour, je vois que .CAFÉ a de très bons avis sur Google à Laval mais n'a pas de site web pour présenter son menu et ses horaires. Je m'appelle Hassan et je conçois des sites web rapides et adaptés aux téléphones pour les commerces locaux. Seriez-vous ouvert à un court échange sur ce qu'un site simple pourrait vous apporter? Hassan Awan https://itsha24.github.io/Portfolio/",
+   "emails": [],
+   "issues": [
+    "no website"
+   ],
+   "platform": [],
+   "ordering_booking": [],
+   "socials": [],
+   "copyright_year": null,
+   "https": null
+  },
+  {
+   "date_found": "2026-12-19",
+   "place_id": "ChIJbbUnGFwZyUwRooQVuE3Gwic",
+   "name": "Salon De Coiffure Le Havre Pour Elle Et Lui",
+   "category": "Hair Salon",
+   "address": "1956 Bd Rosemont, Montréal, QC H2G 1S8, Canada",
+   "phone": "(514) 271-0814",
+   "website": null,
+   "rating": 5,
+   "reviews": 60,
+   "maps_url": "https://maps.google.com/?cid=2865070350064256162&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "matched_query": "beauty salons in Rosemont, Montréal",
+   "lead_score": 85,
+   "best_offer": "booking_ordering",
+   "why": "The salon has 60 reviews with a 5-star rating, indicating an active and established local business, but they have no website or online booking option.",
+   "opportunities": [
+    "Add a simple online booking page",
+    "Display service menus and pricing clearly",
+    "Show location and contact information"
+   ],
+   "language": "fr",
+   "email_subject": "Réservation en ligne pour Salon De Coiffure Le Havre",
+   "message": "Bonjour, je suis tombé sur votre fiche Google pour le Salon De Coiffure Le Havre et j'ai remarqué que vous n'avez pas de site web pour permettre à vos clients de réserver en ligne. Je m'appelle Hassan et je suis développeur web basé près de Montréal. Je aide les salons locaux à mettre en place un système de prise de rendez-vous simple directement sur leur propre site. Seriez-vous ouvert à un court appel pour en discuter?\n\nHassan Awan\nhttps://itsha24.github.io/Portfolio/",
+   "emails": [],
+   "issues": [
+    "no website"
+   ],
+   "platform": [],
+   "ordering_booking": [],
+   "socials": [],
+   "copyright_year": null,
+   "https": null
+  },
+  {
+   "date_found": "2026-12-19",
+   "place_id": "ChIJBZxBuDAdyUwRcfdT7CUsx8g",
+   "name": "Ma Beauté Chez imi",
+   "category": "Beauty Salon",
+   "address": "5992 Rue de Jumonville, Montréal, QC H1M 1R3, Canada",
+   "phone": "(514) 431-7515",
+   "website": "https://www.facebook.com/profile.php?id=100009263839668",
+   "rating": 4.9,
+   "reviews": 48,
+   "maps_url": "https://maps.google.com/?cid=14467580869341345649&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "matched_query": "beauty salons in Rosemont, Montréal",
+   "lead_score": 85,
+   "best_offer": "website",
+   "why": "This beauty salon has a high rating and 48 reviews on Google, but they only have a Facebook page instead of a professional website.",
+   "opportunities": [
+    "Build a clean and professional website for the salon",
+    "Add an online booking system so clients can reserve appointments directly",
+    "Showcase services, pricing, and client reviews in one place"
+   ],
+   "language": "fr",
+   "email_subject": "Site web pour Ma Beauté Chez imi",
+   "message": "Bonjour,\n\nJe suis tombé sur la page Facebook de Ma Beauté Chez imi et j'ai vu que vous n'avez pas encore de site web dédié pour votre salon.\n\nJe propose de créer des sites rapides et adaptés aux téléphones pour des entreprises d'ici, ce qui permet à vos clients de voir vos services et de réserver plus facilement. Seriez-vous disponible pour un court appel cette semaine pour en discuter ?\n\nHassan Awan\nhttps://itsha24.github.io/Portfolio/",
+   "emails": [],
+   "issues": [
+    "only a social media page, no real website"
+   ],
+   "platform": [],
+   "ordering_booking": [],
+   "socials": [],
+   "copyright_year": null,
+   "https": null
+  },
+  {
+   "date_found": "2026-12-19",
+   "place_id": "ChIJyddONVgayUwRdNFm_w7qDSI",
+   "name": "Garde Manger",
+   "category": "Seafood Restaurant",
+   "address": "408 R. Saint-François-Xavier, Montréal, QC H2Y 2S9, Canada",
+   "phone": "(514) 678-5044",
+   "website": "http://gardemanger.ca/",
+   "rating": 4.6,
+   "reviews": 1983,
+   "maps_url": "https://maps.google.com/?cid=2453874722122158452&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "matched_query": "restaurants in Vieux-Montréal",
+   "lead_score": 75,
+   "best_offer": "booking_ordering",
+   "why": "Garde Manger is a well-established restaurant with nearly 2000 reviews, but their Wix site only lists a phone number for reservations without direct online booking.",
+   "opportunities": [
+    "Add direct online table reservations to your site",
+    "Streamline the booking process for your customers",
+    "Keep full control over your reservations without third-party commissions"
+   ],
+   "language": "fr",
+   "email_subject": "Réservations en ligne pour Garde Manger",
+   "message": "Bonjour, je vois sur votre site que les réservations se font principalement par téléphone. Je m'appelle Hassan et je aide les restaurants de Montréal à installer un système de réservation en ligne directement sur leur propre site, ce qui évite aux clients de devoir appeler. Seriez-vous ouvert à en discuter brièvement cette semaine?\n\nHassan Awan\nhttps://itsha24.github.io/Portfolio/",
+   "emails": [
+    "admin@crownsalts.com"
+   ],
+   "issues": [
+    "no online booking, ordering or store found"
+   ],
+   "platform": [
+    "Wix"
+   ],
+   "ordering_booking": [],
+   "socials": [],
+   "copyright_year": null,
+   "https": true
+  },
+  {
+   "date_found": "2026-12-19",
+   "place_id": "ChIJx6lX-kwiyUwRrHQLYrbZ6k4",
+   "name": "Techno Café",
+   "category": "Cafe",
+   "address": "420 Boul. Armand-Frappier, Laval, QC H7V 4B4, Canada",
+   "phone": "(450) 687-1600",
+   "website": "https://www.instagram.com/technocafee/",
+   "rating": 4.8,
+   "reviews": 45,
+   "maps_url": "https://maps.google.com/?cid=5686596856860865708&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "matched_query": "cafés in Laval",
+   "lead_score": 75,
+   "best_offer": "website",
+   "why": "Techno Café has a strong local rating and active social media presence, but they rely entirely on an Instagram page instead of having their own dedicated website.",
+   "opportunities": [
+    "Build a professional standalone website to showcase their menu and location details",
+    "Make the site mobile-friendly for people searching for cafes on the go",
+    "Improve discoverability on Google search"
+   ],
+   "language": "fr",
+   "email_subject": "Un site web pour Techno Café",
+   "message": "Bonjour, j'ai vu que Techno Café utilise actuellement seulement une page Instagram pour sa présence en ligne. Aimeriez-vous doter votre café d'un site web professionnel pour présenter votre menu et vos informations pratiques? Je m'appelle Hassan Awan et je conçois des sites web rapides et adaptés aux téléphones pour les entreprises locales. Seriez-vous disponible cette semaine pour en discuter brièvement? Hassan Awan https://itsha24.github.io/Portfolio/",
+   "emails": [],
+   "issues": [
+    "only a social media page, no real website"
+   ],
+   "platform": [],
+   "ordering_booking": [],
+   "socials": [],
+   "copyright_year": null,
+   "https": null
+  },
+  {
+   "date_found": "2026-12-19",
+   "place_id": "ChIJFZfK_lgayUwRedvZcBKwZQo",
+   "name": "BARROCO",
+   "category": "French Restaurant",
+   "address": "312 Rue St-Paul Ouest, Montréal, QC H2Y 2A3, Canada",
+   "phone": "(514) 544-5800",
+   "website": "http://www.barroco.ca/",
+   "rating": 4.6,
+   "reviews": 1548,
+   "maps_url": "https://maps.google.com/?cid=749198506276281209&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "matched_query": "restaurants in Vieux-Montréal",
+   "lead_score": 65,
+   "best_offer": "booking_ordering",
+   "why": "Barroco is an established restaurant with high reviews, but their website lacks online booking or ordering.",
+   "opportunities": [
+    "Add a direct online reservation system to the website",
+    "Streamline table management for staff",
+    "Improve the digital booking experience for visitors"
+   ],
+   "language": "fr",
+   "email_subject": "Réservations en ligne pour Barroco",
+   "message": "Bonjour, je vois que votre site web pour Barroco ne propose pas de système de réservation en ligne direct. Je m'appelle Hassan Awan et je conçois des solutions de réservation en ligne simples pour les restaurants de Montréal. Il est souvent possible d'ajouter un module de réservation directement sur votre site pour éviter les appels téléphoniques et les intermédiaires. Auriez-vous dix minutes cette semaine pour en discuter ? Hassan Awan https://itsha24.github.io/Portfolio/",
+   "emails": [
+    "info@barroco.ca"
+   ],
+   "issues": [
+    "no online booking, ordering or store found"
+   ],
+   "platform": [
+    "Squarespace"
+   ],
+   "ordering_booking": [],
+   "socials": [
+    "facebook",
+    "instagram"
+   ],
+   "copyright_year": null,
+   "https": true
+  },
+  {
+   "date_found": "2026-12-19",
+   "place_id": "ChIJk96bhMEbyUwRkHr9QKLGGcI",
+   "name": "Anytime Fitness",
+   "category": "Gym",
+   "address": "741 Av. Viger O, Montréal, QC H3B 0A7, Canada",
+   "phone": "(438) 380-3459",
+   "website": "https://www.anytimefitness.quebec/gyms/9900090/montreal-qc-h3b-0a7/",
+   "rating": 4.9,
+   "reviews": 1571,
+   "maps_url": "https://maps.google.com/?cid=13986428517953141392&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "matched_query": "gyms in Mile End, Montréal",
+   "lead_score": 30,
+   "best_offer": "booking_ordering",
+   "why": "Anytime Fitness is a large global franchise with a corporate website template, making it a poor fit for a local freelance developer.",
+   "opportunities": [
+    "Corporate website management handled internally"
+   ],
+   "language": "en",
+   "email_subject": "Anytime Fitness Montreal",
+   "message": "Hello, I noticed your Montreal location on Avenue Viger. Since you are part of a global franchise network, your web presence is likely managed centrally. Do you have any local digital needs that fall outside corporate standards? Hassan Awan https://itsha24.github.io/Portfolio/",
+   "emails": [],
+   "issues": [
+    "not mobile-friendly",
+    "no online booking, ordering or store found"
+   ],
+   "platform": [],
+   "ordering_booking": [],
+   "socials": [],
+   "copyright_year": null,
+   "https": true
+  },
+  {
+   "date_found": "2026-12-19",
+   "place_id": "ChIJUQ2dMX4byUwRBShdWBzAAkw",
+   "name": "Anytime Fitness",
+   "category": "Gym",
+   "address": "733 Rue Cathcart, Montréal, QC H3B 5L6, Canada",
+   "phone": "(514) 874-9595",
+   "website": "https://www.anytimefitness.quebec/gyms/9900086/montreal-qc-h3b-5l6/",
+   "rating": 4.9,
+   "reviews": 1561,
+   "maps_url": "https://maps.google.com/?cid=5477151324810061829&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "matched_query": "gyms in Mile End, Montréal",
+   "lead_score": 15,
+   "best_offer": "booking_ordering",
+   "why": "This is an Anytime Fitness franchise location, which is part of a large international chain and not an independent small business.",
+   "opportunities": [
+    "Upgrade site to be mobile-friendly",
+    "Add online booking for gym tours or passes"
+   ],
+   "language": "fr",
+   "email_subject": "Amélioration du site de votre club",
+   "message": "Bonjour,\n\nJ'ai remarqué que votre page web pour la succursale de Montréal n'est pas optimale sur mobile.\n\nJe m'appelle Hassan et je construis des sites web rapides et adaptés aux téléphones pour les entreprises locales à Montréal. Seriez-vous ouvert à un court échange cette semaine pour en discuter ?\n\nBien à vous,\nHassan Awan\nhttps://itsha24.github.io/Portfolio/",
+   "emails": [],
+   "issues": [
+    "not mobile-friendly",
+    "no online booking, ordering or store found"
+   ],
+   "platform": [],
+   "ordering_booking": [],
+   "socials": [],
+   "copyright_year": null,
+   "https": true
+  },
+  {
+   "date_found": "2026-12-19",
+   "place_id": "ChIJlWVxZEIjyUwRl3oJkabWrTo",
+   "name": "Chez Lionel - Laval",
+   "category": "Restaurant",
+   "address": "2900 Boul. le Carrefour, Laval, QC H7T 2K9, Canada",
+   "phone": "(450) 688-8244",
+   "website": "https://www.chezlionel.ca/laval",
+   "rating": 4.6,
+   "reviews": 1776,
+   "maps_url": "https://maps.google.com/?cid=4228271636056996503&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "matched_query": "cafés in Laval",
+   "lead_score": 15,
+   "best_offer": "booking_ordering",
+   "why": "This is a well-established restaurant that already has a functional website with a reservation link, so they are not a good fit for this offer.",
+   "opportunities": [
+    "Optimize current reservation flow",
+    "Add direct online ordering if applicable"
+   ],
+   "language": "fr",
+   "email_subject": "Projet web - Chez Lionel Laval",
+   "message": "Bonjour, j'ai visité votre site web pour Chez Lionel à Laval et j'ai vu que vous proposez déjà des options de réservation en ligne. Je suis un développeur web basé près de Montréal et je me demande si vous cherchez à améliorer vos outils numériques actuels. Avez-vous besoin d'aide pour optimiser votre site cette année ? Hassan Awan https://itsha24.github.io/Portfolio/",
+   "emails": [],
+   "issues": [
+    "no online booking, ordering or store found"
+   ],
+   "platform": [],
+   "ordering_booking": [],
+   "socials": [
+    "facebook",
+    "instagram",
+    "linkedin",
+    "tiktok"
+   ],
+   "copyright_year": null,
+   "https": true
+  },
   {
    "date_found": "2026-12-12",
    "place_id": "ChIJC4eIjVwPyUwR8IkWsgCEIaM",
