@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T20:28:12+00:00",
+ "updated": "2026-12-22T02:22:16+00:00",
  "jobs": [
   {
    "date_found": "2026-12-21",
@@ -104,6 +104,35 @@
    "description": "About You You will build high-performance interfaces that power our promotional tools, segmentation dashboards, and real-time operational workflows used by game studios worldwide. This role requires strong technical skills, a product mindset, and a passion for crafting fast, elegant UIs at scale. À ",
    "description_source": "full posting",
    "source": "Adzuna",
+   "outreach_note": "Hi [Name], I recently applied to the Junior Frontend Developer role at Xsolla. With my background in React and building responsive web interfaces, I am confident I can contribute effectively to your team. Let us connect!",
+   "outreach_subject": "Junior Frontend Developer Application - Hassan Awan",
+   "outreach_email": "Hi [Name],\n\nI am writing to let you know that I have applied for the Junior Frontend Developer position at Xsolla in Montreal. \n\nDuring my recent software development experience, I have gained hands-on expertise building responsive web applications with React, consuming REST APIs, and working with modern frontend tools. I am very comfortable translating requirements into clean, performant user interfaces and collaborating closely with backend and product teams.\n\nI would appreciate a brief chat to discuss how my background aligns with your team's current projects.\n\nThank you for your time.\n\nHassan Awan\nPortfolio: https://itsha24.github.io/Portfolio/\nLinkedIn: https://www.linkedin.com/in/hawan24/"
+  },
+  {
+   "date_found": "2026-12-21",
+   "title": "Junior Microsoft SharePoint Developer",
+   "company": "West X Business Solutions",
+   "location": "Vancouver, Greater Vancouver",
+   "url": "https://www.adzuna.ca/details/6016366675?utm_medium=api&utm_source=67a2fd52",
+   "posted": "2026-12-21T18:22:57Z",
+   "keyword_matched": "junior developer",
+   "fit_score": 45,
+   "seniority": "junior",
+   "years_required": 1,
+   "matched_skills": [
+    "REST APIs"
+   ],
+   "missing_required": [
+    "SharePoint",
+    "Power Platform",
+    "Microsoft 365 administration",
+    "JavaScript/TypeScript"
+   ],
+   "dealbreakers_hit": [],
+   "reason": "This is a junior role, but it heavily requires Microsoft SharePoint and Power Platform administration which do not match your primary Java, C#, and QA automation background.",
+   "description": "Job DescriptionJob Description About Us We are a business-led, technology-enabled Microsoft consulting company specializing in helping organizations maximize the full potential of Microsoft 365 and Power Platform. From strategy and development to training and support, we deliver comprehensive soluti",
+   "description_source": "full posting",
+   "source": "Adzuna",
    "outreach_note": "",
    "outreach_subject": "",
    "outreach_email": ""
@@ -166,6 +195,67 @@
    ],
    "reason": "Your Java matches well, but this is explicitly a senior role requiring 5+ years of experience and leadership.",
    "description": "Job DescriptionJob DescriptionRole: Java Development Location: Montreal, QC-Hybrid-(3 days ofc) Duration: 6-12+ Months Job Description: You Are: This is a Senior Developer position. You are required to be a technologist with solid command on distributed development tools and tech-stack-primarily Jav",
+   "description_source": "full posting",
+   "source": "Adzuna",
+   "outreach_note": "",
+   "outreach_subject": "",
+   "outreach_email": ""
+  },
+  {
+   "date_found": "2026-12-21",
+   "title": "Python Test Automation Engineer",
+   "company": "Actalent",
+   "location": "Laval, Laval region",
+   "url": "https://www.adzuna.ca/details/6016363539?utm_medium=api&utm_source=67a2fd52",
+   "posted": "2026-12-21T18:13:55Z",
+   "keyword_matched": "software developer in test",
+   "fit_score": 25,
+   "seniority": "senior",
+   "years_required": 5,
+   "matched_skills": [
+    "QA test automation",
+    "REST APIs",
+    "Java"
+   ],
+   "missing_required": [
+    "5+ years of professional Python development experience",
+    "Pytest"
+   ],
+   "dealbreakers_hit": [
+    "Requires 5+ years of experience"
+   ],
+   "reason": "Your QA test automation and Java match the context, but it requires 5+ years of experience and hits your dealbreaker.",
+   "description": "Job DescriptionJob DescriptionPython Test Automation EngineerJob Description We are seeking a highly skilled Python Test Automation Engineer to design, develop, and maintain automation frameworks, engineering tools, and automated testing solutions for distributed, event-driven microservices. This is",
+   "description_source": "full posting",
+   "source": "Adzuna",
+   "outreach_note": "",
+   "outreach_subject": "",
+   "outreach_email": ""
+  },
+  {
+   "date_found": "2026-12-21",
+   "title": "Software Developer-HMI",
+   "company": "Actalent",
+   "location": "Anjou, Montréal",
+   "url": "https://www.adzuna.ca/details/6016357282?utm_medium=api&utm_source=67a2fd52",
+   "posted": "2026-12-21T18:08:49Z",
+   "keyword_matched": "C# developer",
+   "fit_score": 25,
+   "seniority": "intermediate",
+   "years_required": 3,
+   "matched_skills": [
+    "REST APIs"
+   ],
+   "missing_required": [
+    "modern C++",
+    "HMI development",
+    "legacy systems support"
+   ],
+   "dealbreakers_hit": [
+    "Requires 5+ years of experience"
+   ],
+   "reason": "Your background is in Java and C# backend and QA, but this role requires 3+ years of modern C++ and HMI development.",
+   "description": "Job DescriptionJob Description Titre du poste: Développeur de logiciels - IHM Description du poste Rejoignez une équipe dynamique en participant au développement, à la maintenance et à la modernisation d'applications d'Interface Homme-Machine (IHM) pour notre client dans l'industrie navale. Responsa",
    "description_source": "full posting",
    "source": "Adzuna",
    "outreach_note": "",
