@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T18:15:12+00:00",
+ "updated": "2026-12-24T00:43:34+00:00",
  "jobs": [
   {
    "date_found": "2026-12-23",
@@ -272,6 +272,34 @@
   },
   {
    "date_found": "2026-12-23",
+   "title": "Full Stack Developer",
+   "company": "neurohire.ai",
+   "location": "Canada",
+   "url": "https://www.adzuna.ca/details/6018780631?utm_medium=api&utm_source=67a2fd52",
+   "posted": "2026-12-23T17:36:12Z",
+   "keyword_matched": "backend developer",
+   "fit_score": 30,
+   "seniority": "junior",
+   "years_required": 0,
+   "matched_skills": [
+    "Java",
+    "REST APIs",
+    "SQL / PostgreSQL"
+   ],
+   "missing_required": [
+    "Master's degree in Computer Science, Software Engineering, Information Technology, Computer Engineering, or a related field."
+   ],
+   "dealbreakers_hit": [],
+   "reason": "Your Java and API skills match well, but the posting requires a Master's degree in Computer Science or a related field, making it a poor fit.",
+   "description": "NeuroHire is seeking a motivated and detail-oriented Full Stack Developer to design, develop, and maintain modern web applications. This entry-level opportunity is ideal for recent graduates with a strong foundation in frontend development, backend programming, database management, and software engi",
+   "description_source": "full posting",
+   "source": "Adzuna",
+   "outreach_note": "",
+   "outreach_subject": "",
+   "outreach_email": ""
+  },
+  {
+   "date_found": "2026-12-23",
    "title": "Software Developer - Infrastructure",
    "company": "Avidbots",
    "location": "Williamsburg, Waterloo region",
@@ -363,6 +391,61 @@
    "description": "Job Summary We are seeking a Software Developer II to join the Bourgault Product Development team in Saskatoon. This role will design, develop, test, and maintain customer-facing software for Bourgault Connect and the BIC. The developer will contribute to cloud, web, mobile, and system-integration w",
    "description_source": "full posting",
    "source": "Adzuna",
+   "outreach_note": "",
+   "outreach_subject": "",
+   "outreach_email": ""
+  },
+  {
+   "date_found": "2026-12-23",
+   "title": "Programmer Systems Analyst III",
+   "company": "University of British Columbia",
+   "location": "Greater Vancouver, British Columbia",
+   "url": "https://www.adzuna.ca/details/6018113965?utm_medium=api&utm_source=67a2fd52",
+   "posted": "2026-12-23T05:34:02Z",
+   "keyword_matched": "Java developer",
+   "fit_score": 25,
+   "seniority": "senior",
+   "years_required": null,
+   "matched_skills": [
+    "REST APIs",
+    "QA test automation"
+   ],
+   "missing_required": [
+    "enterprise architecture",
+    "advanced integration strategy"
+   ],
+   "dealbreakers_hit": [],
+   "reason": "Your background matches REST APIs and QA, but this is a senior Programmer Systems Analyst III role requiring leading enterprise architecture and integration strategy, which is well above your junior level.",
+   "description": "Job Title Programmer Systems Analyst III Job Category M&P - AAPS Job Profile AAPS Salaried - Information Systems and Technology, Level E Job Family Group Staff - Non Union Department OCIO | Enterprise Automation and Service Delivery Compensation Range $10,459.67 - $15,675.58 CAD Monthly The Compensa",
+   "description_source": "full posting",
+   "source": "Adzuna",
+   "outreach_note": "",
+   "outreach_subject": "",
+   "outreach_email": ""
+  },
+  {
+   "date_found": "2026-12-23",
+   "title": "Engineering & Product Enablement Partner",
+   "company": "GitLab",
+   "location": "Remote",
+   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8998998002",
+   "posted": "2026-12-23T20:23:57+00:00",
+   "keyword_matched": "company board",
+   "fit_score": 15,
+   "seniority": "senior",
+   "years_required": null,
+   "matched_skills": [],
+   "missing_required": [
+    "Experience running enablement programs across engineering and product",
+    "Technical curriculum and workshop design",
+    "Executive-level learning roadmap development",
+    "AI-assisted development training expertise"
+   ],
+   "dealbreakers_hit": [],
+   "reason": "This is a senior talent enablement and training leadership role rather than a software development position, hitting your avoid_roles list for Lead positions.",
+   "description": "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the ",
+   "description_source": "full posting",
+   "source": "GitLab careers",
    "outreach_note": "",
    "outreach_subject": "",
    "outreach_email": ""
@@ -520,6 +603,33 @@
    "outreach_note": null,
    "outreach_subject": null,
    "outreach_email": null
+  },
+  {
+   "date_found": "2026-12-23",
+   "title": "Biomedical Engineer - Mechanical Design",
+   "company": "THORASYS Thoracic Medical Systems",
+   "location": "Montréal, Québec",
+   "url": "https://www.adzuna.ca/details/6018115585?utm_medium=api&utm_source=67a2fd52",
+   "posted": "2026-12-23T05:35:01Z",
+   "keyword_matched": "QA developer",
+   "fit_score": 10,
+   "seniority": "intermediate",
+   "years_required": 3,
+   "matched_skills": [],
+   "missing_required": [
+    "Biomedical Engineering",
+    "Mechanical Design",
+    "CAD",
+    "SolidWorks"
+   ],
+   "dealbreakers_hit": [],
+   "reason": "This is a mechanical design and biomedical engineering role which is completely outside your software development and QA background.",
+   "description": "Biomedical Engineer - Mechanical Design To support our ambitious R&D team in developing next-generation medical devices, we are seeking an experienced and motivated Biomedical Engineer with a strong background in mechanical design. Reporting to the R&D leadership, you will play a key role in designi",
+   "description_source": "full posting",
+   "source": "Adzuna",
+   "outreach_note": "",
+   "outreach_subject": "",
+   "outreach_email": ""
   },
   {
    "date_found": "2026-12-23",
