@@ -1,6 +1,34 @@
 {
- "updated": "2026-12-24T18:00:10+00:00",
+ "updated": "2026-12-25T00:39:07+00:00",
  "jobs": [
+  {
+   "date_found": "2026-12-24",
+   "title": "Junior Software Engineer/Developer",
+   "company": "Prolucid Technologies",
+   "location": "Mississauga, Peel region",
+   "url": "https://www.adzuna.ca/details/6018861625?utm_medium=api&utm_source=67a2fd52",
+   "posted": "2026-12-23T18:10:08Z",
+   "keyword_matched": "junior software developer",
+   "fit_score": 88,
+   "seniority": "junior",
+   "years_required": 0,
+   "matched_skills": [
+    "C# / ASP.NET",
+    "SQL / PostgreSQL",
+    "React",
+    "AWS",
+    "REST APIs"
+   ],
+   "missing_required": [],
+   "dealbreakers_hit": [],
+   "reason": "This is a genuine junior role (0-3 years) with a flexible tech stack where your C#, ASP.NET, and SQL background aligns directly with their tooling.",
+   "description": "Job DescriptionJob DescriptionSolve problems that matter. Every single day. Are you passionate about using technology to make a real-world impact? At Prolucid, great engineering starts with understanding the problem, not just writing code. You'll do more than ship code: you'll help power life-changi",
+   "description_source": "full posting",
+   "source": "Adzuna",
+   "outreach_note": "Hi [Name], I noticed Prolucid is hiring a Junior Software Engineer/Developer. With 2 years of software engineering experience working across backend systems in C#/.NET and SQL, I believe my background aligns well with your team's mission. I would love to connect.",
+   "outreach_subject": "Junior Software Engineer/Developer application - Hassan Awan",
+   "outreach_email": "Hi [Name],\n\nI recently applied for the Junior Software Engineer/Developer role at Prolucid Technologies and wanted to briefly introduce myself.\n\nI have two years of professional software development experience working across the stack, with solid hands-on experience in C#, ASP.NET, and PostgreSQL. I appreciate Prolucid's pragmatic approach to engineering and problem solving across high-stakes industries, and I am excited about the opportunity to contribute reliable code to your client projects.\n\nCould we arrange a quick chat this week, or could you point me toward the right person on the engineering team?\n\nBest regards,\n\nHassan Awan\nawan.hassan@outlook.com\nhttps://itsha24.github.io/Portfolio/\nhttps://www.linkedin.com/in/hawan24/"
+  },
   {
    "date_found": "2026-12-24",
    "title": "Développeur(euse) web junior – laravel / vue.js",
@@ -592,6 +620,64 @@
    ],
    "reason": "Your background is in software development and QA automation, but this role asks for 7 to 10 years in senior product management and hits your dealbreaker for experience requirements.",
    "description": "Role Overview Buyers at manufacturing companies spend their days sending RFQs, comparing supplier quotes, issuing purchase orders, chasing order confirmations and tracking receptions, mostly from their mailbox and ERP, while their suppliers answer from plain email with attachments. As Product Builde",
+   "description_source": "full posting",
+   "source": "Adzuna",
+   "outreach_note": "",
+   "outreach_subject": "",
+   "outreach_email": ""
+  },
+  {
+   "date_found": "2026-12-24",
+   "title": "Account Development Representative - Canada",
+   "company": "Samsara",
+   "location": "Beloeil, La Vallée-du-Richelieu",
+   "url": "https://www.adzuna.ca/details/6020121083?utm_medium=api&utm_source=67a2fd52",
+   "posted": "2026-12-24T12:54:23Z",
+   "keyword_matched": "junior developer",
+   "fit_score": 10,
+   "seniority": "unclear",
+   "years_required": null,
+   "matched_skills": [],
+   "missing_required": [
+    "Software development"
+   ],
+   "dealbreakers_hit": [],
+   "reason": "This posting appears to be for a sales role (Account Development Representative) with scrambled insurance manager text, which hits your avoid_roles entry for pure sales roles.",
+   "description": "Corporate Insurance Manager – North America. Acara Solutions is currently recruiting for a Corporate Insurance Manager on behalf of our client, a global leader in rail transportation, manufacturing... Overview Of Your Future Role At BBA. You'll report to the Principal Director, Legal Affairs, and pl",
+   "description_source": "full posting",
+   "source": "Adzuna",
+   "outreach_note": "",
+   "outreach_subject": "",
+   "outreach_email": ""
+  },
+  {
+   "date_found": "2026-12-24",
+   "title": "Backend PHP Developer",
+   "company": "Smooth Commerce",
+   "location": "Canada",
+   "url": "https://www.adzuna.ca/details/6020077631?utm_medium=api&utm_source=67a2fd52",
+   "posted": "2026-12-24T12:20:28Z",
+   "keyword_matched": "backend developer",
+   "fit_score": 10,
+   "seniority": "senior",
+   "years_required": 6,
+   "matched_skills": [
+    "PHP / Laravel",
+    "REST APIs"
+   ],
+   "missing_required": [
+    "Symfony",
+    "MySQL",
+    "Redis",
+    "Docker",
+    "Ansible",
+    "AWS"
+   ],
+   "dealbreakers_hit": [
+    "Requires 5+ years of experience"
+   ],
+   "reason": "Your PHP skills match, but it requires 6 years of experience and hits your dealbreaker for 5+ years.",
+   "description": "Job DescriptionJob Description Backend PHP Developer About Smooth Commerce: Smooth Commerce is a dynamic B2B SaaS platform specializing in first-party white-label web and application-based digital ordering, customer marketing, and loyalty systems. Our primary market is the restaurant technology sect",
    "description_source": "full posting",
    "source": "Adzuna",
    "outreach_note": "",
