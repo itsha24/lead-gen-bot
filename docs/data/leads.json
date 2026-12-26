@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T16:10:55+00:00",
+ "updated": "2026-12-26T17:03:43+00:00",
  "offers": {
   "website": "New website or redesign",
   "online_store": "Shopify / online store",
@@ -8,6 +8,853 @@
   "custom_tool": "Custom web app or internal tool"
  },
  "leads": [
+  {
+   "date_found": "2026-12-26",
+   "place_id": "ChIJzVXGs30ZyUwRklwbgo1zHa0",
+   "name": "Jeans Jeans Jeans",
+   "category": "Clothing Store",
+   "address": "5575 Av. Casgrain, Montréal, QC H2T 2A7, Canada",
+   "phone": "(514) 279-3303",
+   "website": "http://www.jeansjeansjeans.ca/",
+   "rating": 4.8,
+   "reviews": 1908,
+   "maps_url": "https://maps.google.com/?cid=12474253594496556178&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "matched_query": "clothing stores in Mile End, Montréal",
+   "lead_score": 90,
+   "best_offer": "online_store",
+   "why": "Jeans Jeans Jeans has a 4.8 rating with nearly 2000 reviews and an active physical location in Montreal, but their website is not mobile-friendly and lacks an online store.",
+   "opportunities": [
+    "Build a mobile-friendly Shopify online store so customers can browse and buy jeans online",
+    "Modernize the website layout to match your established reputation in the Mile End",
+    "Add a product catalogue and secure online payment options"
+   ],
+   "language": "fr",
+   "email_subject": "Boutique en ligne pour Jeans Jeans Jeans",
+   "message": "Bonjour. J'ai visité votre site web et j'ai remarqué qu'il n'est pas adapté aux appareils mobiles et qu'il manque une boutique en ligne pour vos clients. Je m'appelle Hassan et je suis développeur web basé à Montréal. J'ai conçu et bâti la boutique Shopify pour Cats and Totes en partant de zéro, incluant la mise en page, le thème et le catalogue de produits. Je pourrais vous aider à mettre en place une boutique en ligne simple et efficace pour vos jeans. Seriez-vous disponible cette semaine pour en discuter brièvement ? Hassan Awan https://itsha24.github.io/Portfolio/",
+   "emails": [
+    "info@jeansjeansjeans.ca"
+   ],
+   "issues": [
+    "not mobile-friendly",
+    "no online booking, ordering or store found"
+   ],
+   "platform": [],
+   "ordering_booking": [],
+   "socials": [
+    "facebook",
+    "instagram"
+   ],
+   "copyright_year": null,
+   "https": true
+  },
+  {
+   "date_found": "2026-12-26",
+   "place_id": "ChIJp3i4xmsayUwRtOb3hJf8rT4",
+   "name": "Salon Mike & co",
+   "category": "Hair Salon",
+   "address": "1616 Rue Sainte-Catherine Ouest, Montréal, QC H3H 1L7, Canada",
+   "phone": "(514) 846-2800",
+   "website": null,
+   "rating": 4.9,
+   "reviews": 152,
+   "maps_url": "https://maps.google.com/?cid=4516543729023575732&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "matched_query": "hair salons in Saint-Henri, Montréal",
+   "lead_score": 90,
+   "best_offer": "booking_ordering",
+   "why": "This hair salon has a strong local reputation with 152 reviews and a 4.9 rating, but no website at all for online bookings.",
+   "opportunities": [
+    "Add an online booking system directly on their own site",
+    "Display a clear service menu and pricing",
+    "Make it easy for clients to book appointments outside of phone hours"
+   ],
+   "language": "fr",
+   "email_subject": "Réservation en ligne pour Salon Mike & co",
+   "message": "Bonjour, je suis tombé sur votre fiche Google pour Salon Mike & co et j'ai vu que vous n'avez pas de site web pour permettre à vos clients de réserver directement en ligne. Je suis développeur web basé dans la région de Montréal et je construis des systèmes de réservation simples pour les salons de coiffure qui n'obligent plus vos clients à passer par un appel téléphonique. Seriez-vous ouvert à un court appel cette semaine pour en discuter ? Hassan Awan https://itsha24.github.io/Portfolio/",
+   "emails": [],
+   "issues": [
+    "no website"
+   ],
+   "platform": [],
+   "ordering_booking": [],
+   "socials": [],
+   "copyright_year": null,
+   "https": null
+  },
+  {
+   "date_found": "2026-12-26",
+   "place_id": "ChIJL62o2jYbyUwRhnpjavboJ5w",
+   "name": "Dani coiffeur",
+   "category": "Hair Salon",
+   "address": "2055 Rue St Mathieu, Montréal, QC H3H 2J2, Canada",
+   "phone": "(514) 572-4868",
+   "website": "https://bit.ly/DaniCoiffure",
+   "rating": 4.9,
+   "reviews": 649,
+   "maps_url": "https://maps.google.com/?cid=11252218339052976774&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "matched_query": "hair salons in Saint-Henri, Montréal",
+   "lead_score": 85,
+   "best_offer": "booking_ordering",
+   "why": "This salon has 649 great reviews and high engagement, but currently relies entirely on phone calls for appointments.",
+   "opportunities": [
+    "Add a direct online booking page to make scheduling easier for clients",
+    "Replace the basic Google Sites layout with a modern, mobile-friendly design",
+    "Display pricing and services clearly so new visitors can choose without calling"
+   ],
+   "language": "fr",
+   "email_subject": "Prise de rendez-vous en ligne pour Dani Coiffeur",
+   "message": "Bonjour,\n\nJe suis tombé sur votre page Dani Coiffeur et j'ai vu que vos clients doivent appeler pour prendre rendez-vous.\n\nJe aide les salons à installer un système de réservation en ligne simple directement sur leur site, ce qui évite les appels manqués et remplit l'agenda automatiquement.\n\nEst-ce que cela vous dirait d'en discuter brièvement cette semaine ?\n\nHassan Awan\nhttps://itsha24.github.io/Portfolio/",
+   "emails": [
+    "danito26@live.com"
+   ],
+   "issues": [
+    "no online booking, ordering or store found"
+   ],
+   "platform": [],
+   "ordering_booking": [],
+   "socials": [],
+   "copyright_year": 2024,
+   "https": true
+  },
+  {
+   "date_found": "2026-12-26",
+   "place_id": "ChIJwZOdwYVFfi0R99_gIwtB6c8",
+   "name": "Mala Mtl",
+   "category": "Store",
+   "address": "4665 Boul. Saint-Laurent, Montréal, QC H2T 1R2, Canada",
+   "phone": null,
+   "website": "https://www.instagram.com/malamtl",
+   "rating": 4.9,
+   "reviews": 152,
+   "maps_url": "https://maps.google.com/?cid=14981577151527051255&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "matched_query": "clothing stores in Mile End, Montréal",
+   "lead_score": 85,
+   "best_offer": "online_store",
+   "why": "Mala Mtl has 152 reviews and a 4.9 rating with strong local presence on Saint-Laurent, but they only use Instagram instead of an online store.",
+   "opportunities": [
+    "Build a dedicated online store to showcase and sell products directly",
+    "Set up a professional product catalogue and secure payments",
+    "Provide a central place for customers to shop beyond social media"
+   ],
+   "language": "fr",
+   "email_subject": "Boutique en ligne pour Mala Mtl",
+   "message": "Bonjour,\n\nJe vois que Mala Mtl utilise actuellement Instagram pour présenter ses produits au lieu d'avoir son propre site web.\n\nJe m'appelle Hassan Awan et je conçois des boutiques en ligne pour les commerces locaux. J'ai par exemple conçu et bâti la boutique Shopify de Cats and Totes de zéro, incluant la mise en page, le thème et le catalogue de produits.\n\nSeriez-vous ouvert à discuter d'une solution simple pour vendre directement sur votre propre site web?\n\nHassan Awan\nhttps://itsha24.github.io/Portfolio/",
+   "emails": [],
+   "issues": [
+    "only a social media page, no real website"
+   ],
+   "platform": [],
+   "ordering_booking": [],
+   "socials": [],
+   "copyright_year": null,
+   "https": null
+  },
+  {
+   "date_found": "2026-12-26",
+   "place_id": "ChIJN0mAfX4byUwRb7KjllCwS1Y",
+   "name": "KURIOSITY",
+   "category": "Gift Shop",
+   "address": "32 R. Notre Dame O, Montréal, QC H2Y 1S6, Canada",
+   "phone": "(514) 419-4299",
+   "website": null,
+   "rating": 4,
+   "reviews": 97,
+   "maps_url": "https://maps.google.com/?cid=6218257570686284399&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "matched_query": "boutiques in Vieux-Montréal",
+   "lead_score": 85,
+   "best_offer": "online_store",
+   "why": "This gift shop has 97 reviews and a good rating in Montreal, but no website at all, making them a strong candidate for an online store.",
+   "opportunities": [
+    "Build a new Shopify online store from scratch with a complete product catalogue",
+    "Set up secure online payments and shipping options",
+    "Create a mobile-friendly shopping experience for local and regional customers"
+   ],
+   "language": "fr",
+   "email_subject": "Votre boutique KURIOSITY en ligne",
+   "message": "Bonjour. En consultant votre fiche pour KURIOSITY, j'ai remarqué que vous n'avez pas de site web pour présenter vos produits. Je m'appelle Hassan Awan et je conçois des boutiques en ligne sur mesure pour les commerces locaux. J'ai par exemple conçu la boutique Shopify pour Cats and Totes de zéro, incluant la mise en page et le catalogue de produits. Je pourrais vous aider à lancer votre propre boutique en ligne pour vendre vos articles directement à vos clients. Seriez-vous disponible pour un court appel cette semaine pour en discuter?\n\nHassan Awan\nhttps://itsha24.github.io/Portfolio/\nawan.hassan@outlook.com",
+   "emails": [],
+   "issues": [
+    "no website"
+   ],
+   "platform": [],
+   "ordering_booking": [],
+   "socials": [],
+   "copyright_year": null,
+   "https": null
+  },
+  {
+   "date_found": "2026-12-26",
+   "place_id": "ChIJF3gcnlcayUwR8szlefBWs20",
+   "name": "Delano Design Inc",
+   "category": "Clothing Store",
+   "address": "70 Rue St-Paul Ouest, Montréal, QC H2Y 3W2, Canada",
+   "phone": "(514) 286-5005",
+   "website": null,
+   "rating": 4.2,
+   "reviews": 69,
+   "maps_url": "https://maps.google.com/?cid=7904757361802595570&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "matched_query": "boutiques in Vieux-Montréal",
+   "lead_score": 85,
+   "best_offer": "online_store",
+   "why": "This clothing store has no website at all despite having 69 reviews and an active location in Montreal.",
+   "opportunities": [
+    "Build a complete Shopify online store with custom layout and theme",
+    "Set up a product catalogue to sell clothing online",
+    "Configure secure online payment processing"
+   ],
+   "language": "fr",
+   "email_subject": "Boutique en ligne pour Delano Design Inc",
+   "message": "Bonjour, je vois que votre boutique Delano Design Inc sur la rue St-Paul n'a pas encore de site web pour vendre vos vêtements en ligne. Je m'appelle Hassan et je conçois des boutiques en ligne sur mesure pour les commerces locaux. J'ai notamment conçu et bâti la boutique Shopify pour Cats and Totes de A à Z, incluant la mise en page, le thème et le catalogue de produits. Seriez-vous ouvert à discuter d'une solution pour vendre vos collections sur le web? Hassan Awan https://itsha24.github.io/Portfolio/",
+   "emails": [],
+   "issues": [
+    "no website"
+   ],
+   "platform": [],
+   "ordering_booking": [],
+   "socials": [],
+   "copyright_year": null,
+   "https": null
+  },
+  {
+   "date_found": "2026-12-26",
+   "place_id": "ChIJyZgWz5sQyUwRz1T1tpkNyPM",
+   "name": "Salon Tête du Toro / barber",
+   "category": "Hair Salon",
+   "address": "Canada, 4661 R. Notre Dame O #101, Montréal, QC H4C 1S7, Canada",
+   "phone": null,
+   "website": "http://www.facebook.com/tetedutoro",
+   "rating": 4.8,
+   "reviews": 45,
+   "maps_url": "https://maps.google.com/?cid=17566305300409308367&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "matched_query": "hair salons in Saint-Henri, Montréal",
+   "lead_score": 85,
+   "best_offer": "website",
+   "why": "This active barbershop with a strong 4.8 rating has no dedicated website and relies entirely on a Facebook page.",
+   "opportunities": [
+    "Create a clean, mobile-friendly website with your address, hours and services",
+    "Add an online booking section so clients can schedule appointments easily",
+    "Display customer reviews and photos of your work"
+   ],
+   "language": "fr",
+   "email_subject": "Site web pour Salon Tête du Toro",
+   "message": "Bonjour, je suis tombé sur votre page Facebook pour le Salon Tête du Toro et j'ai vu que vous n'aviez pas de site web dédié. Je suis un développeur web local basé à Montréal. Je peux concevoir un site rapide et adapté aux téléphones qui présente vos services et permet à vos clients de réserver directement en ligne. Seriez-vous disponible cette semaine pour un court appel afin d'en discuter ? Hassan Awan https://itsha24.github.io/Portfolio/",
+   "emails": [],
+   "issues": [
+    "only a social media page, no real website"
+   ],
+   "platform": [],
+   "ordering_booking": [],
+   "socials": [],
+   "copyright_year": null,
+   "https": null
+  },
+  {
+   "date_found": "2026-12-26",
+   "place_id": "ChIJnVcwgYkZyUwRuFIp4MlrJWg",
+   "name": "Boutique Take Three",
+   "category": "Store",
+   "address": "5594 Boul. Saint-Laurent, Montréal, QC H2T 1S9, Canada",
+   "phone": null,
+   "website": "https://www.instagram.com/boutiquetakethree?igsh=MW1xMm1reW45aW0wag%3D%3D&utm_source=qr",
+   "rating": 4.9,
+   "reviews": 44,
+   "maps_url": "https://maps.google.com/?cid=7504522868876202680&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "matched_query": "clothing stores in Mile End, Montréal",
+   "lead_score": 85,
+   "best_offer": "online_store",
+   "why": "Boutique Take Three has a great rating and 44 reviews on Google, but only uses an Instagram page instead of an e-commerce website.",
+   "opportunities": [
+    "Build a complete Shopify online store with custom product catalogue",
+    "Set up direct online ordering and payments",
+    "Drive traffic from Instagram to a professional storefront"
+   ],
+   "language": "fr",
+   "email_subject": "Boutique Take Three - Site web e-commerce",
+   "message": "Bonjour,\n\nJe vois que Boutique Take Three a une belle présence sur Instagram mais n'a pas encore de site web transactionnel pour vos clients de Montréal.\n\nJe suis développeur web basé près de Montréal et j'ai récemment conçu la boutique en ligne Cats and Totes de A à Z, incluant la mise en place du catalogue de produits et des paiements.\n\nPouvez-vous me dire si vous vendez déjà vos produits en ligne par un autre moyen?\n\nHassan Awan\nhttps://itsha24.github.io/Portfolio/",
+   "emails": [],
+   "issues": [
+    "only a social media page, no real website"
+   ],
+   "platform": [],
+   "ordering_booking": [],
+   "socials": [],
+   "copyright_year": null,
+   "https": null
+  },
+  {
+   "date_found": "2026-12-26",
+   "place_id": "ChIJhzZCsJ0QyUwRgz2Vm2te5XA",
+   "name": "Salon Laurent Elle Et Lui",
+   "category": "Hair Salon",
+   "address": "520 Pl. Saint-Henri, Montréal, QC H4C 2R9, Canada",
+   "phone": "(514) 937-3677",
+   "website": null,
+   "rating": 4.5,
+   "reviews": 39,
+   "maps_url": "https://maps.google.com/?cid=8135012118179429763&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "matched_query": "hair salons in Saint-Henri, Montréal",
+   "lead_score": 85,
+   "best_offer": "website",
+   "why": "The salon has no website at all despite a solid 4.5 rating and 39 reviews, meaning they are missing out on local search traffic and new clients.",
+   "opportunities": [
+    "Build a clean, mobile-friendly website",
+    "Add clear contact information and hours",
+    "Display services and pricing clearly"
+   ],
+   "language": "fr",
+   "email_subject": "Visibilité en ligne pour Salon Laurent Elle Et Lui",
+   "message": "Bonjour, Je suis tombé sur votre salon de coiffure sur Google et j'ai remarqué que vous n'avez pas de site web pour présenter vos services. Un site simple et rapide permettrait à vos clients de trouver facilement vos coordonnées, vos horaires et de voir vos prestations directement depuis leur téléphone. Seriez-vous ouvert à en discuter lors d'un court appel cette semaine ? Hassan Awan https://itsha24.github.io/Portfolio/",
+   "emails": [],
+   "issues": [
+    "no website"
+   ],
+   "platform": [],
+   "ordering_booking": [],
+   "socials": [],
+   "copyright_year": null,
+   "https": null
+  },
+  {
+   "date_found": "2026-12-26",
+   "place_id": "ChIJAyC7pVQZyUwRv6UG8-xBGNw",
+   "name": "Friperie Phoenix",
+   "category": "Clothing Store",
+   "address": "5133 Av. du Parc, Montréal, QC H2V 4G3, Canada",
+   "phone": "(514) 569-1339",
+   "website": null,
+   "rating": 4.6,
+   "reviews": 36,
+   "maps_url": "https://maps.google.com/?cid=15859498573730588095&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "matched_query": "clothing stores in Mile End, Montréal",
+   "lead_score": 85,
+   "best_offer": "online_store",
+   "why": "Friperie Phoenix is an established clothing store with 36 positive reviews on Google but completely lacks a website or online store.",
+   "opportunities": [
+    "Build a clean online store to showcase their vintage and second-hand clothing",
+    "Enable local customers to browse items before visiting the shop on Avenue du Parc",
+    "Set up a dedicated e-commerce platform like Shopify"
+   ],
+   "language": "fr",
+   "email_subject": "Boutique en ligne pour Friperie Phoenix",
+   "message": "Bonjour, je suis tombé sur votre page Google et j'ai vu que vous n'aviez pas encore de site web pour présenter vos vêtements. Je m'appelle Hassan et je aide les boutiques d'ici à se lancer en ligne, comme je l'ai fait pour la boutique Cats and Totes en créant leur boutique Shopify sur mesure. Est-ce que cela vous dirait de discuter de la mise en place d'une vitrine en ligne simple pour vos clients à Montréal ? Hassan Awan https://itsha24.github.io/Portfolio/",
+   "emails": [],
+   "issues": [
+    "no website"
+   ],
+   "platform": [],
+   "ordering_booking": [],
+   "socials": [],
+   "copyright_year": null,
+   "https": null
+  },
+  {
+   "date_found": "2026-12-26",
+   "place_id": "ChIJIQqw0fMZyUwRH38WKxgf6Cg",
+   "name": "Boutique Thrifterie",
+   "category": "Clothing Store",
+   "address": "79 Av. Fairmount O, Montréal, QC H2T 2M3, Canada",
+   "phone": "(514) 278-9202",
+   "website": "https://www.instagram.com/style_lookgood/",
+   "rating": 4.8,
+   "reviews": 35,
+   "maps_url": "https://maps.google.com/?cid=2947640144776560415&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "matched_query": "clothing stores in Mile End, Montréal",
+   "lead_score": 85,
+   "best_offer": "online_store",
+   "why": "Boutique Thrifterie is an established clothing store with solid reviews but only uses an Instagram profile instead of a dedicated e-commerce website.",
+   "opportunities": [
+    "Build a complete online Shopify storefront for product sales",
+    "Organize a product catalogue with proper categories and payment processing"
+   ],
+   "language": "fr",
+   "email_subject": "Boutique Thrifterie - Site web et boutique en ligne",
+   "message": "Bonjour, je vois que Boutique Thrifterie utilise actuellement seulement Instagram pour présenter vos vêtements et accessoires. J'ai récemment conçu la boutique en ligne Shopify pour Cats and Totes (https://catsandtotes.com) de zéro, incluant le design et le catalogue de produits. Je me demandais si vous aviez pour projet de lancer un site web marchand pour permettre à vos clients d'acheter directement en ligne. Seriez-vous disponible pour un court appel cette semaine afin d'en discuter ? Hassan Awan https://itsha24.github.io/Portfolio/",
+   "emails": [],
+   "issues": [
+    "only a social media page, no real website"
+   ],
+   "platform": [],
+   "ordering_booking": [],
+   "socials": [],
+   "copyright_year": null,
+   "https": null
+  },
+  {
+   "date_found": "2026-12-26",
+   "place_id": "ChIJu0NiMSwVyUwR9ATk2VfHxqo",
+   "name": "Truc et Style Coiffure et Esthétique",
+   "category": "Beauty Salon",
+   "address": "121 Rue Labelle, Châteauguay, QC J6K 1X6, Canada",
+   "phone": "(450) 691-1164",
+   "website": null,
+   "rating": 4.7,
+   "reviews": 34,
+   "maps_url": "https://maps.google.com/?cid=12305742211968140532&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "matched_query": "hair salons in Châteauguay",
+   "lead_score": 85,
+   "best_offer": "booking_ordering",
+   "why": "This salon has 34 reviews with a 4.7 rating and no website, meaning they likely miss out on after-hours bookings.",
+   "opportunities": [
+    "Add a booking page for haircuts and aesthetic treatments",
+    "Display business hours, address and services clearly",
+    "Make the site easy to view on mobile phones"
+   ],
+   "language": "fr",
+   "email_subject": "Truc et Style Coiffure et Esthétique et les réservations en ligne",
+   "message": "Bonjour,\n\nEn consultant votre fiche pour Truc et Style Coiffure et Esthétique, j'ai remarqué que vous n'avez pas de site web pour permettre à vos clients de réserver directement en ligne.\n\nJe m'appelle Hassan Awan et je conçois des sites web simples avec prise de rendez-vous intégrée pour les salons de la région de Châteauguay, ce qui évite de tout gérer par téléphone.\n\nSeriez-vous ouvert à un court appel pour en discuter ?\n\nHassan Awan\nhttps://itsha24.github.io/Portfolio/\n121 Rue Labelle, Châteauguay, QC J6K 1X6, Canada",
+   "emails": [],
+   "issues": [
+    "no website"
+   ],
+   "platform": [],
+   "ordering_booking": [],
+   "socials": [],
+   "copyright_year": null,
+   "https": null
+  },
+  {
+   "date_found": "2026-12-26",
+   "place_id": "ChIJWYIheH4ZyUwRXP8fsJCCghM",
+   "name": "Les Étoffes",
+   "category": "Clothing Store",
+   "address": "5253 Boul. Saint-Laurent, Montréal, QC H2T 1S4, Canada",
+   "phone": "(514) 544-5500",
+   "website": null,
+   "rating": 4.7,
+   "reviews": 30,
+   "maps_url": "https://maps.google.com/?cid=1405829591634804572&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "matched_query": "clothing stores in Mile End, Montréal",
+   "lead_score": 85,
+   "best_offer": "online_store",
+   "why": "Les Étoffes is a well-rated clothing boutique with 30 reviews on Saint-Laurent Boulevard in Montreal, but they have no website at all.",
+   "opportunities": [
+    "Build a complete Shopify online store with a custom layout and product catalogue",
+    "Set up secure online payments for local and international shipping",
+    "Connect social media channels to the new storefront"
+   ],
+   "language": "fr",
+   "email_subject": "Boutique Les Étoffes / Vente en ligne",
+   "message": "Bonjour,\n\nJe suis tombé sur votre fiche Google pour Les Étoffes sur le boulevard Saint-Laurent et j'ai remarqué que vous n'avez pas de site web pour présenter vos collections de vêtements.\n\nJe suis développeur web basé dans la région de Montréal et je conçois des boutiques en ligne sur Shopify. J'ai par exemple conçu et bâti la boutique en ligne pour Cats and Totes de zéro, incluant la mise en page, le thème et le catalogue de produits.\n\nSeriez-vous ouvert à en discuter lors d'un bref appel cette semaine pour voir comment rendre vos pièces accessibles en ligne?\n\nHassan Awan\nhttps://itsha24.github.io/Portfolio/",
+   "emails": [],
+   "issues": [
+    "no website"
+   ],
+   "platform": [],
+   "ordering_booking": [],
+   "socials": [],
+   "copyright_year": null,
+   "https": null
+  },
+  {
+   "date_found": "2026-12-26",
+   "place_id": "ChIJtZXqZ2QQyUwRCyrEny2RBpo",
+   "name": "Centre Dentaire De L'Eglise",
+   "category": "Dentist",
+   "address": "3982 Rue Wellington, Verdun, QC H4G 1V3, Canada",
+   "phone": "(514) 767-4220",
+   "website": null,
+   "rating": 4.5,
+   "reviews": 28,
+   "maps_url": "https://maps.google.com/?cid=11098717956841155083&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "matched_query": "dental clinics in Verdun, Montréal",
+   "lead_score": 85,
+   "best_offer": "website",
+   "why": "This dental clinic has 28 reviews with a 4.5 rating but completely lacks a website, making it a high-intent prospect for a professional web presence.",
+   "opportunities": [
+    "Build a professional mobile-friendly website with clinic hours and services",
+    "Add a contact section or online appointment request form",
+    "Showcase clinic location and contact details for Verdun patients"
+   ],
+   "language": "fr",
+   "email_subject": "Centre Dentaire De L'Eglise - site web",
+   "message": "Bonjour,\n\nJe suis passé devant votre fiche Google pour le Centre Dentaire De L'Eglise et j'ai remarqué que vous n'avez pas de site web pour présenter vos services aux patients de Verdun.\n\nJe aide les entreprises locales à se doter d'un site web rapide, moderne et adapté aux téléphones pour faciliter la prise de contact.\n\nAuriez-vous dix minutes cette semaine pour en discuter ?\n\nHassan Awan\nhttps://itsha24.github.io/Portfolio/\n\n2500000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+   "emails": [],
+   "issues": [
+    "no website"
+   ],
+   "platform": [],
+   "ordering_booking": [],
+   "socials": [],
+   "copyright_year": null,
+   "https": null
+  },
+  {
+   "date_found": "2026-12-26",
+   "place_id": "ChIJ4f5CphtryUwR9D01dLc5D84",
+   "name": "Studio Exotico",
+   "category": "Barber shop",
+   "address": "10 Rue Morand, Châteauguay, QC J6K 5E2, Canada",
+   "phone": "(514) 574-5686",
+   "website": null,
+   "rating": 5,
+   "reviews": 23,
+   "maps_url": "https://maps.google.com/?cid=14848149956555259380&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "matched_query": "hair salons in Châteauguay",
+   "lead_score": 85,
+   "best_offer": "booking_ordering",
+   "why": "Studio Exotico has a perfect 5-star rating across 23 reviews in Châteauguay, but has no website at all, only taking appointments by phone.",
+   "opportunities": [
+    "Build a simple online booking system on their own site",
+    "Display business hours, address and services clearly for local searches"
+   ],
+   "language": "fr",
+   "email_subject": "Réservation en ligne pour Studio Exotico",
+   "message": "Bonjour, j'ai vu que Studio Exotico a d'excellents avis sur Google mais ne dispose pas encore de site web pour la prise de rendez-vous. Je m'appelle Hassan Awan, je suis développeur web basé à Châteauguay. Je peux vous installer un système de réservation en ligne simple directement sur votre propre site pour que vos clients puissent planifier leurs coupes facilement. Seriez-vous disponible pour un court appel cette semaine afin d'en discuter ? Hassan Awan https://itsha24.github.io/Portfolio/",
+   "emails": [],
+   "issues": [
+    "no website"
+   ],
+   "platform": [],
+   "ordering_booking": [],
+   "socials": [],
+   "copyright_year": null,
+   "https": null
+  },
+  {
+   "date_found": "2026-12-26",
+   "place_id": "ChIJm7QFSTMRyUwR6LyeyXCM9ZI",
+   "name": "Beautyloft",
+   "category": "Beauty Salon",
+   "address": "4035 Saint Ambroise St Ste 417, Montreal, QC H4C 2E1, Canada",
+   "phone": null,
+   "website": "https://www.facebook.com/p/Beautyloft-Mtl-100084008199792/",
+   "rating": 5,
+   "reviews": 22,
+   "maps_url": "https://maps.google.com/?cid=10589524514878438632&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "matched_query": "hair salons in Saint-Henri, Montréal",
+   "lead_score": 85,
+   "best_offer": "booking_ordering",
+   "why": "Beautyloft has 22 five-star reviews on Google and is active, but currently relies solely on a Facebook page instead of a dedicated website for bookings.",
+   "opportunities": [
+    "Set up a dedicated website with online appointment booking",
+    "Display services and pricing clearly for clients",
+    "Avoid relying only on social media for new client inquiries"
+   ],
+   "language": "fr",
+   "email_subject": "Réservation en ligne pour Beautyloft",
+   "message": "Bonjour, je suis tombé sur votre page Facebook Beautyloft et j'ai vu vos excellents avis avec 5 étoiles. Je remarque que vous n'avez pas de site web propre pour permettre à vos clients de réserver directement en ligne. Je aide les salons locaux à mettre en place des systèmes de réservation simples sur leur propre site pour éviter les appels téléphoniques constants. Seriez-vous ouvert à un court échange pour en discuter ? \n\nHassan Awan\nhttps://itsha24.github.io/Portfolio/",
+   "emails": [],
+   "issues": [
+    "only a social media page, no real website"
+   ],
+   "platform": [],
+   "ordering_booking": [],
+   "socials": [],
+   "copyright_year": null,
+   "https": null
+  },
+  {
+   "date_found": "2026-12-26",
+   "place_id": "ChIJm-HFInwbyUwRhFXpx6tX3CI",
+   "name": "Sukei Salon Coiffure",
+   "category": "Beauty Salon",
+   "address": "4055 Sainte-Catherine St. West #181, Westmount, QC H3Z 3J8, Canada",
+   "phone": "(514) 566-9985",
+   "website": "https://www.instagram.com/sukeisalon_coiffure/",
+   "rating": 4.5,
+   "reviews": 84,
+   "maps_url": "https://maps.google.com/?cid=2511979087470876036&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "matched_query": "hair salons in Saint-Henri, Montréal",
+   "lead_score": 80,
+   "best_offer": "website",
+   "why": "Sukei Salon Coiffure is well-established with 84 reviews and a 4.5 rating, but relies entirely on an Instagram page instead of a proper website for bookings.",
+   "opportunities": [
+    "Build a professional, mobile-friendly website with booking info",
+    "Display service menus and pricing clearly for new clients",
+    "Improve local search presence beyond social media"
+   ],
+   "language": "fr",
+   "email_subject": "Sukei Salon Coiffure - Site Web",
+   "message": "Bonjour, je remarque que Sukei Salon Coiffure utilise uniquement une page Instagram pour sa présence en ligne. Aimeriez-vous disposer d'un site web simple et rapide pour présenter vos services et faciliter la prise de rendez-vous pour vos clients ? Je m'appelle Hassan, je suis un développeur local et je construis des sites web modernes pour les entreprises de la région. Seriez-vous disponible pour un court appel cette semaine afin d'en discuter ? Hassan Awan https://itsha24.github.io/Portfolio/",
+   "emails": [],
+   "issues": [
+    "only a social media page, no real website"
+   ],
+   "platform": [],
+   "ordering_booking": [],
+   "socials": [],
+   "copyright_year": null,
+   "https": null
+  },
+  {
+   "date_found": "2026-12-26",
+   "place_id": "ChIJXzSeSRQZyUwRdCes0fF9HHk",
+   "name": "Red Dog Studio",
+   "category": null,
+   "address": "2207 Bd Rosemont, Montréal, QC H2G 2M6, Canada",
+   "phone": "(579) 957-9994",
+   "website": "https://www.instagram.com/studioreddogmtl?igsh=dmV6cnRxMGZ2cGRu",
+   "rating": 5,
+   "reviews": 21,
+   "maps_url": "https://maps.google.com/?cid=8726988655495489396&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "matched_query": "yoga studios in Rosemont, Montréal",
+   "lead_score": 80,
+   "best_offer": "website",
+   "why": "This active local business with solid reviews only uses an Instagram profile as their website, making a dedicated website a high-value fix.",
+   "opportunities": [
+    "Build a professional dedicated website to replace the Instagram-only link",
+    "Showcase their portfolio or services clearly for potential clients",
+    "Add a direct contact or consultation booking form"
+   ],
+   "language": "fr",
+   "email_subject": "Red Dog Studio et votre présence en ligne",
+   "message": "Bonjour,\n\nJe suis tombé sur la page Instagram de Red Dog Studio et j'ai vu que vous n'avez pas encore de site web dédié pour présenter vos services. Avoir un site simple et rapide permet souvent de centraliser vos informations et d'attirer plus de clients sur Google.\n\nJe m'appelle Hassan et je conçois des sites web clairs et adaptés pour les entreprises locales à Montréal.\n\nSeriez-vous ouvert à un court échange pour discuter de ce qu'on pourrait mettre en place?\n\nHassan Awan\nhttps://itsha24.github.io/Portfolio/",
+   "emails": [],
+   "issues": [
+    "only a social media page, no real website"
+   ],
+   "platform": [],
+   "ordering_booking": [],
+   "socials": [],
+   "copyright_year": null,
+   "https": null
+  },
+  {
+   "date_found": "2026-12-26",
+   "place_id": "ChIJ4WEB13kayUwR1KsLURbtEyU",
+   "name": "Centre Dentaire Amari",
+   "category": "Dentist",
+   "address": "1838 R. Notre Dame O, Montréal, QC H3J 1M5, Canada",
+   "phone": "(514) 925-3368",
+   "website": "https://www.411sante.com/dentiste/montreal/griffintown-1/soins-dentaires-griffintown.htm",
+   "rating": 4.6,
+   "reviews": 693,
+   "maps_url": "https://maps.google.com/?cid=2671739684065618900&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "matched_query": "dental clinics in Verdun, Montréal",
+   "lead_score": 75,
+   "best_offer": "website",
+   "why": "The clinic has high review volume indicating they are well established, but their current online presence relies on a directory page rather than a dedicated modern website.",
+   "opportunities": [
+    "Build a dedicated modern website for Centre Dentaire Amari",
+    "Add direct online booking to simplify patient appointments",
+    "Ensure patients land on your own domain instead of a directory listing"
+   ],
+   "language": "fr",
+   "email_subject": "Site web pour le Centre Dentaire Amari",
+   "message": "Bonjour, je vois que le Centre Dentaire Amari utilise actuellement une page de répertoire sur 411 Santé plutôt qu'un site web dédié. Je m'appelle Hassan Awan et je conçois des sites web rapides et adaptés aux appareils mobiles pour les cliniques et entreprises locales à Montréal. Je peux vous aider à mettre en place un site propre avec une option de prise de rendez-vous en ligne pour vos patients. Seriez-vous disponible pour un court appel cette semaine afin d'en discuter? Hassan Awan https://itsha24.github.io/Portfolio/",
+   "emails": [],
+   "issues": [
+    "no online booking, ordering or store found"
+   ],
+   "platform": [],
+   "ordering_booking": [],
+   "socials": [
+    "facebook",
+    "instagram"
+   ],
+   "copyright_year": 2026,
+   "https": true
+  },
+  {
+   "date_found": "2026-12-26",
+   "place_id": "ChIJbzVLuY8fyUwRx0deNhfNeBw",
+   "name": "Communauté Thaï Yoga & Divine Tantra",
+   "category": "Community Center",
+   "address": "6584 Assomption Blvd #2, Montreal, QC H1T 2N1, Canada",
+   "phone": "(438) 453-3161",
+   "website": "https://www.facebook.com/share/19aJodwadc/",
+   "rating": 5,
+   "reviews": 26,
+   "maps_url": "https://maps.google.com/?cid=2051615129847351239&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "matched_query": "yoga studios in Rosemont, Montréal",
+   "lead_score": 75,
+   "best_offer": "website",
+   "why": "You should contact them because they rely entirely on a Facebook page instead of an official website, despite having solid reviews.",
+   "opportunities": [
+    "Build a professional website to present classes and services",
+    "Add an online booking section for yoga and tantra sessions",
+    "Centralize contact and schedule information"
+   ],
+   "language": "fr",
+   "email_subject": "Communauté Thaï Yoga & Divine Tantra - site web",
+   "message": "Bonjour, j'ai vu que la Communauté Thaï Yoga & Divine Tantra utilise actuellement une page Facebook pour se présenter. Je m'appelle Hassan et je suis développeur web basé près de Montréal. Je construis des sites rapides et adaptés aux téléphones pour les entreprises d'ici qui veulent un espace en ligne professionnel. Aimeriez-vous voir un exemple de site simple pour présenter vos cours et faciliter les inscriptions? Hassan Awan https://itsha24.github.io/Portfolio/",
+   "emails": [],
+   "issues": [
+    "only a social media page, no real website"
+   ],
+   "platform": [],
+   "ordering_booking": [],
+   "socials": [],
+   "copyright_year": null,
+   "https": null
+  },
+  {
+   "date_found": "2026-12-26",
+   "place_id": "ChIJuWQ9Xn8RyUwR1yvqPvz__IY",
+   "name": "Dr Qian Jingfang",
+   "category": "Dentist",
+   "address": "4627 Rue de Verdun, Verdun, QC H4G 1M6, Canada",
+   "phone": "(514) 871-8999",
+   "website": null,
+   "rating": 3.6,
+   "reviews": 26,
+   "maps_url": "https://maps.google.com/?cid=9726930754065804247&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "matched_query": "dental clinics in Verdun, Montréal",
+   "lead_score": 75,
+   "best_offer": "booking_ordering",
+   "why": "This dental clinic has no website and only takes appointments by phone, making it a strong candidate for an online booking solution.",
+   "opportunities": [
+    "Create a simple professional website with an online booking system for patients",
+    "Display clinic hours, location, and services clearly",
+    "Make it easy for new patients to request appointments directly online"
+   ],
+   "language": "fr",
+   "email_subject": "Prise de rendez-vous en ligne pour votre cabinet dentaire",
+   "message": "Bonjour Dr Qian Jingfang, j'ai remarqué que votre cabinet sur la rue de Verdun n'a pas de site web et que vos patients doivent passer uniquement par le téléphone pour prendre rendez-vous. Je m'appelle Hassan et je aide les professionnels de la santé à mettre en place des solutions de réservation en ligne simples pour faciliter la vie des patients. Seriez-vous ouvert à un court échange sur la façon d'intégrer la prise de rendez-vous sur un site adapté à votre cabinet? Cordialement, Hassan Awan https://itsha24.github.io/Portfolio/",
+   "emails": [],
+   "issues": [
+    "no website"
+   ],
+   "platform": [],
+   "ordering_booking": [],
+   "socials": [],
+   "copyright_year": null,
+   "https": null
+  },
+  {
+   "date_found": "2026-12-26",
+   "place_id": "ChIJzVeAIWsayUwRHKIRhaoQuLk",
+   "name": "Salon de Coiffure SLiJ",
+   "category": "Hair Salon",
+   "address": "2285 Rue St Mathieu Suite 104, Montréal, QC H3H 2J7, Canada",
+   "phone": "(514) 652-7477",
+   "website": "https://slij.ca/",
+   "rating": 4.4,
+   "reviews": 729,
+   "maps_url": "https://maps.google.com/?cid=13382464617294438940&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "matched_query": "hair salons in Saint-Henri, Montréal",
+   "lead_score": 50,
+   "best_offer": "booking_ordering",
+   "why": "This hair salon has a WordPress website with no online booking system found, but lead score is limited because their site is active and functional.",
+   "opportunities": [
+    "Add a direct online booking system so clients can reserve appointments without calling",
+    "Streamline the appointment scheduling process for staff"
+   ],
+   "language": "en",
+   "email_subject": "Online booking for Salon de Coiffure SLiJ",
+   "message": "Hello,\n\nI noticed on your website that clients looking for hair services at Salon de Coiffure SLiJ have to call to book their appointments. I help downtown Montreal businesses add simple online booking directly to their site so customers can reserve at any time without picking up the phone.\n\nWould you be open to a quick look at how an integrated booking system could work for your salon?\n\nHassan Awan\nhttps://itsha24.github.io/Portfolio/",
+   "emails": [],
+   "issues": [
+    "no online booking, ordering or store found"
+   ],
+   "platform": [
+    "WordPress"
+   ],
+   "ordering_booking": [],
+   "socials": [
+    "facebook",
+    "instagram",
+    "linkedin",
+    "tiktok"
+   ],
+   "copyright_year": 2026,
+   "https": true
+  },
+  {
+   "date_found": "2026-12-26",
+   "place_id": "ChIJvaFbrgwQyUwR-IDjwTY2QZw",
+   "name": "Centre Dentaire Île des Sœurs",
+   "category": "Dental Clinic",
+   "address": "1 Pl. du Commerce #100, Verdun, QC H3E 1A2, Canada",
+   "phone": "(514) 769-3939",
+   "website": "https://www.dentisteids.com/",
+   "rating": 4.8,
+   "reviews": 586,
+   "maps_url": "https://maps.google.com/?cid=11259340152211996920&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "matched_query": "dental clinics in Verdun, Montréal",
+   "lead_score": 45,
+   "best_offer": "booking_ordering",
+   "why": "The clinic has 586 reviews and a 4.8 rating, but their website only offers phone calls for booking appointments.",
+   "opportunities": [
+    "Add a secure online appointment booking system",
+    "Streamline new patient intake forms digitally"
+   ],
+   "language": "fr",
+   "email_subject": "Prise de rendez-vous en ligne pour le Centre Dentaire Île des Sœurs",
+   "message": "Bonjour,\n\nEn visitant votre site web, j'ai remarqué que vos patients doivent appeler au 514-769-3939 pour fixer un rendez-vous.\n\nJe m'appelle Hassan et je aide les cliniques à installer un système de réservation en ligne directement sur leur site, ce qui simplifie la gestion des plages horaires sans passer par des plateformes tierces.\n\nSeriez-vous ouvert à un court échange cette semaine pour en discuter ?\n\nHassan Awan\nhttps://itsha24.github.io/Portfolio/",
+   "emails": [
+    "info@dentisteids.com"
+   ],
+   "issues": [
+    "no online booking, ordering or store found"
+   ],
+   "platform": [
+    "Wix"
+   ],
+   "ordering_booking": [],
+   "socials": [
+    "facebook",
+    "instagram"
+   ],
+   "copyright_year": 2026,
+   "https": true
+  },
+  {
+   "date_found": "2026-12-26",
+   "place_id": "ChIJgyOiv2kayUwRS3IhYcqlWRk",
+   "name": "Oracare Dentist Downtown Dentiste Montreal",
+   "category": "Dentist",
+   "address": "1181 R. Bishop #100, Montréal, QC H3G 0C6, Canada",
+   "phone": "(514) 504-3368",
+   "website": "http://www.oracaredentist.com/",
+   "rating": 4.9,
+   "reviews": 1960,
+   "maps_url": "https://maps.google.com/?cid=1826673412507005515&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "matched_query": "dental clinics in Verdun, Montréal",
+   "lead_score": 35,
+   "best_offer": "booking_ordering",
+   "why": "This dental clinic already has a functioning website with online booking options mentioned in the excerpt, making them well served.",
+   "opportunities": [
+    "Improve existing booking flow"
+   ],
+   "language": "en",
+   "email_subject": "Oracare Dentist website and booking",
+   "message": "Hello, I noticed on your website that patients can book appointments online. I am a local web developer based in the Montreal area. If you are ever looking to streamline your digital patient intake or update your site functionality, I would be glad to discuss how I can help. Would you be open to a quick chat this week? Best, Hassan Awan https://itsha24.github.io/Portfolio/",
+   "emails": [],
+   "issues": [
+    "no online booking, ordering or store found"
+   ],
+   "platform": [],
+   "ordering_booking": [],
+   "socials": [
+    "facebook",
+    "instagram"
+   ],
+   "copyright_year": 2026,
+   "https": true
+  },
+  {
+   "date_found": "2026-12-26",
+   "place_id": "ChIJH1lQy1UayUwRaUKBtKz7mOg",
+   "name": "Bonsecours Market",
+   "category": "Event Venue",
+   "address": "350 Rue Saint-Paul E, Montréal, QC H2Y 1H2, Canada",
+   "phone": "(514) 872-5547",
+   "website": "https://www.marchebonsecours.qc.ca/fr/index.html",
+   "rating": 4.1,
+   "reviews": 8621,
+   "maps_url": "https://maps.google.com/?cid=16760422732440617577&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "matched_query": "boutiques in Vieux-Montréal",
+   "lead_score": 25,
+   "best_offer": "website",
+   "why": "Marché Bonsecours is a historic municipal venue and market complex with thousands of reviews and an established site, making it too large for a standard small business freelance engagement.",
+   "opportunities": [
+    "Moderniser l'affichage sur mobile",
+    "Ajouter une section de réservation en ligne pour les salles"
+   ],
+   "language": "fr",
+   "email_subject": "Refonte du site du Marché Bonsecours",
+   "message": "Bonjour. En consultant le site du Marché Bonsecours, j'ai remarqué qu'il n'est pas optimisé pour les appareils mobiles. Je m'appelle Hassan Awan et je suis développeur web basé à Montréal. Je conçois des sites web rapides et adaptés à toutes les tailles d'écran pour les organisations d'ici. Seriez-vous ouvert à un court appel cette semaine pour en discuter ? Hassan Awan https://itsha24.github.io/Portfolio/",
+   "emails": [],
+   "issues": [
+    "not mobile-friendly",
+    "no online booking, ordering or store found"
+   ],
+   "platform": [],
+   "ordering_booking": [],
+   "socials": [],
+   "copyright_year": null,
+   "https": true
+  },
   {
    "date_found": "2026-12-19",
    "place_id": "ChIJGyNigDsjyUwRGYuPiOdiJ-Q",
