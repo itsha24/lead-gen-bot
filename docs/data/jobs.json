@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T16:59:26+00:00",
+ "updated": "2026-12-26T23:59:19+00:00",
  "jobs": [
   {
    "date_found": "2026-12-26",
@@ -33,6 +33,59 @@
   },
   {
    "date_found": "2026-12-26",
+   "title": "Software Engineer - Canada",
+   "company": "DataVisor",
+   "location": "Canada",
+   "url": "https://www.adzuna.ca/details/6022001187?utm_medium=api&utm_source=67a2fd52",
+   "posted": "2026-12-26T12:17:19Z",
+   "keyword_matched": "Java developer",
+   "fit_score": 65,
+   "seniority": "junior",
+   "years_required": 1,
+   "matched_skills": [
+    "Java",
+    "SQL",
+    "Python",
+    "Spring Framework"
+   ],
+   "missing_required": [],
+   "dealbreakers_hit": [],
+   "reason": "Your Java and SQL match well for this junior-friendly 1-5 years role, though it leans towards machine learning and big data systems.",
+   "description": "Job DescriptionJob Description DataVisor is the world’s leading AI-powered Fraud and Risk Platform that delivers the best overall detection coverage in the industry. With an open SaaS platform that supports easy consolidation and enrichment of any data, DataVisor's solution scales infinitely and ena",
+   "description_source": "full posting",
+   "source": "Adzuna",
+   "outreach_note": "Hi [Name], I applied for the Software Engineer role at DataVisor. With my background in Java and backend development, I am eager to contribute to your real-time streaming systems. Would you be open to a quick chat? https://itsha24.github.io/Portfolio/",
+   "outreach_subject": "Application for Software Engineer - Hassan Awan",
+   "outreach_email": "Hi [Name],\n\nI recently applied for the Software Engineer position at DataVisor and wanted to reach out directly. Given my professional background in Java development and backend systems, I am very interested in the platform team's work on real-time detection and data processing.\n\nDuring my experience, I have built robust backend solutions using Java and SQL, which aligns well with the technical stack you use for your machine learning pipelines. I would love to bring my technical skills and eagerness to learn to DataVisor.\n\nDo you have time for a brief chat this week, or could you point me to the right person on the platform team?\n\nBest regards,\n\nHassan Awan\nPortfolio: https://itsha24.github.io/Portfolio/\nLinkedIn: https://www.linkedin.com/in/hawan24/"
+  },
+  {
+   "date_found": "2026-12-26",
+   "title": "AI Enablement Trainer/Engineer (Markham, ON)",
+   "company": "Bitovi",
+   "location": "Markham, York region",
+   "url": "https://www.adzuna.ca/details/6021501050?utm_medium=api&utm_source=67a2fd52",
+   "posted": "2026-12-26T00:38:55Z",
+   "keyword_matched": "QA developer",
+   "fit_score": 35,
+   "seniority": "intermediate",
+   "years_required": null,
+   "matched_skills": [],
+   "missing_required": [
+    "AI enablement training experience",
+    "consulting experience",
+    "public speaking and training curriculum creation"
+   ],
+   "dealbreakers_hit": [],
+   "reason": "Your background is in software development and QA automation, but this role focuses heavily on AI training, consulting, and public speaking rather than software engineering.",
+   "description": "Job DescriptionJob Description Who We Are Bitovi helps companies create better software and applications. We’re driven by the desire to provide value - to our clients, the technology community, and our incredible team. Every day, we design and build a wide variety of high-profile applications. We di",
+   "description_source": "full posting",
+   "source": "Adzuna",
+   "outreach_note": "",
+   "outreach_subject": "",
+   "outreach_email": ""
+  },
+  {
+   "date_found": "2026-12-26",
    "title": "Fresh Sales Account Representative, Ethnic",
    "company": "Export Packers",
    "location": "Brampton, Peel region",
@@ -50,6 +103,252 @@
    "dealbreakers_hit": [],
    "reason": "This is a sales account representative role, which hits your avoid_roles criteria for pure sales positions.",
    "description": "Job DescriptionJob Description About the Company Export Packers Company Limited is a multi-faceted, growth-oriented international food company. Since 1937, this privately owned family company based in Ontario, Canada, has built itself into a global food expert, providing exceptional service and inno",
+   "description_source": "full posting",
+   "source": "Adzuna",
+   "outreach_note": "",
+   "outreach_subject": "",
+   "outreach_email": ""
+  },
+  {
+   "date_found": "2026-12-26",
+   "title": "Greenhouse Experience Specialist",
+   "company": "Deloitte",
+   "location": "Montréal, Québec",
+   "url": "https://www.adzuna.ca/details/6021354141?utm_medium=api&utm_source=67a2fd52",
+   "posted": "2026-12-25T20:29:27Z",
+   "keyword_matched": "junior developer",
+   "fit_score": 30,
+   "seniority": "intermediate",
+   "years_required": 4,
+   "matched_skills": [],
+   "missing_required": [
+    "client-facing professional services experience",
+    "workshop facilitation"
+   ],
+   "dealbreakers_hit": [
+    "Requires 5+ years of experience"
+   ],
+   "reason": "Your score is capped at 30 because this role requires 3-5 years of client-facing professional services experience and falls under avoid_roles as a pure consulting and client experience specialist role rather than software development.",
+   "description": "Job Type: Permanent Work Model: Hybrid Reference code: 135688 Primary Location: Montreal, QC All Available Locations: Montreal, QC Our Purpose At Deloitte, our Purpose is to make an impact that matters. We exist to inspire and help our people, organizations, communities, and countries to thrive by b",
+   "description_source": "full posting",
+   "source": "Adzuna",
+   "outreach_note": "",
+   "outreach_subject": "",
+   "outreach_email": ""
+  },
+  {
+   "date_found": "2026-12-26",
+   "title": "SAP Cloud Developer",
+   "company": "Qubittron Consulting Inc.",
+   "location": "Canada",
+   "url": "https://www.adzuna.ca/land/ad/6021988461?se=cGRt-ocB8hG2b-p5ZLn6Ew&utm_medium=api&utm_source=67a2fd52&v=D0EAADB7F5670067F9C7EA22FFDA69830203665F",
+   "posted": "2026-12-26T12:09:28Z",
+   "keyword_matched": "junior developer",
+   "fit_score": 30,
+   "seniority": "junior",
+   "years_required": null,
+   "matched_skills": [],
+   "missing_required": [
+    "SAP Business Technology Platform",
+    "SAP UI5"
+   ],
+   "dealbreakers_hit": [],
+   "reason": "Your background is in Java and backend development, but this role requires specific SAP BTP and SAP UI5 skills which you do not have.",
+   "description": "Job Description Job Description Position Overview: We are looking for a motivated and enthusiastic Junior SAP Developer with a passion for learning and growing within the SAP ecosystem. The ideal candidate will have foundational knowledge and some hands-on experience with SAP Business Technology Pla",
+   "description_source": "snippet",
+   "source": "Adzuna",
+   "outreach_note": "",
+   "outreach_subject": "",
+   "outreach_email": ""
+  },
+  {
+   "date_found": "2026-12-26",
+   "title": "Software Engineer",
+   "company": "Larus Technologies",
+   "location": "Ottawa, Ottawa region",
+   "url": "https://www.adzuna.ca/details/6022013553?utm_medium=api&utm_source=67a2fd52",
+   "posted": "2026-12-26T12:22:04Z",
+   "keyword_matched": "software developer in test",
+   "fit_score": 30,
+   "seniority": "senior",
+   "years_required": 5,
+   "matched_skills": [
+    "Java",
+    "REST APIs",
+    "SQL / PostgreSQL"
+   ],
+   "missing_required": [
+    "5+ years of direct experience",
+    "2 years in Python",
+    "Canadian Government security clearance"
+   ],
+   "dealbreakers_hit": [
+    "Requires 5+ years of experience",
+    "Requires security clearance"
+   ],
+   "reason": "Your Java and REST API skills match, but it requires 5+ years of experience and a Canadian Government security clearance, which hits your dealbreakers.",
+   "description": "Job DescriptionJob Description Full-time: 37.5 Hours per week, Monday to Friday Location: Ottawa Office (3 days per week / hybrid), 170 Laurier Ave West, Suite 310, Ottawa, ON K1P 5V5 Ottawa-based Home Office (2 days per week) Reporting To: Technology Director Salary Range: $90,000 to $140,000 Type ",
+   "description_source": "full posting",
+   "source": "Adzuna",
+   "outreach_note": "",
+   "outreach_subject": "",
+   "outreach_email": ""
+  },
+  {
+   "date_found": "2026-12-26",
+   "title": "Curam Tester",
+   "company": "Deloitte",
+   "location": "Ottawa, Ottawa region",
+   "url": "https://www.adzuna.ca/details/6021354121?utm_medium=api&utm_source=67a2fd52",
+   "posted": "2026-12-25T20:29:27Z",
+   "keyword_matched": "software developer in test",
+   "fit_score": 30,
+   "seniority": "intermediate",
+   "years_required": 3,
+   "matched_skills": [
+    "QA test automation"
+   ],
+   "missing_required": [
+    "Cúram Business Application Suite",
+    "government or public-sector IT transformation projects"
+   ],
+   "dealbreakers_hit": [
+    "Requires security clearance"
+   ],
+   "reason": "Your QA test automation matches well, but this role requires 3-6 years of experience, specific Cúram SPM knowledge, and hits your security clearance dealbreaker.",
+   "description": "Job Type: Permanent Work Model: Hybrid Reference code: 135663 Primary Location: Ottawa, ON All Available Locations: Ottawa, ON; Brossard, QC; Burlington, ON; Calgary, AB; Edmonton, AB; Fredericton, NB; Halifax, NS; Kitchener, ON; Laval, QC; Moncton, NB; Montreal, QC; Quebec City, QC; Regina, SK; Sai",
+   "description_source": "full posting",
+   "source": "Adzuna",
+   "outreach_note": "",
+   "outreach_subject": "",
+   "outreach_email": ""
+  },
+  {
+   "date_found": "2026-12-26",
+   "title": "Family Law Clerk - Hybrid",
+   "company": "Ignite Talent Solutions",
+   "location": "Milton, Halton",
+   "url": "https://www.adzuna.ca/details/6022047630?utm_medium=api&utm_source=67a2fd52",
+   "posted": "2026-12-26T12:54:50Z",
+   "keyword_matched": "backend developer",
+   "fit_score": 30,
+   "seniority": "senior",
+   "years_required": 5,
+   "matched_skills": [
+    "C#",
+    "SQL / PostgreSQL"
+   ],
+   "missing_required": [
+    ".NET Core",
+    "Web APIs",
+    "Azure",
+    "Docker",
+    "Kubernetes"
+   ],
+   "dealbreakers_hit": [
+    "Requires 5+ years of experience"
+   ],
+   "reason": "Your background has C#, but this Senior .NET Developer role requires 5+ years of experience and senior architecture responsibilities, and it also hit your dealbreaker for 5+ years.",
+   "description": "Arvato offers you one of the most dynamic work environments you can imagine. We are growing, innovating and we solve the challenges of our clients around the world every day. How do we do it? With ... CA$35.00–CA$55.00 hourly AFIMAC Canada is seeking experienced Close Protection Agents to join our e",
+   "description_source": "full posting",
+   "source": "Adzuna",
+   "outreach_note": "",
+   "outreach_subject": "",
+   "outreach_email": ""
+  },
+  {
+   "date_found": "2026-12-26",
+   "title": "Java Developer | Montreal, Quebec, Canada H3C 2N6 (Onsite/Hybrid)",
+   "company": "RCG Infosoft",
+   "location": "Montréal, Québec",
+   "url": "https://www.adzuna.ca/details/6020220727?utm_medium=api&utm_source=67a2fd52",
+   "posted": "2026-12-24T18:04:58Z",
+   "keyword_matched": "Java developer",
+   "fit_score": 30,
+   "seniority": "intermediate",
+   "years_required": 3,
+   "matched_skills": [
+    "Java",
+    "Spring Boot",
+    "SQL / PostgreSQL"
+   ],
+   "missing_required": [
+    "multi-threading and concurrent programming",
+    "low-latency systems",
+    "Test-Driven Development (TDD)"
+   ],
+   "dealbreakers_hit": [
+    "Requires 5+ years of experience"
+   ],
+   "reason": "Your Java and Spring Boot match, but this role requires 3 to 15 years of experience which hits your dealbreaker.",
+   "description": "Job DescriptionJob Description Java Developer (3 to 15 years) Location: Montreal, Quebec, Canada H3C 2N6 Work Mode: Day 1 onsite, hybrid 3 days in office mandatory. Job Type: Full-Time Permanent Software Development: Develop, maintain, and enhance enterprise-level Java applications. Leverage the Spr",
+   "description_source": "full posting",
+   "source": "Adzuna",
+   "outreach_note": "",
+   "outreach_subject": "",
+   "outreach_email": ""
+  },
+  {
+   "date_found": "2026-12-26",
+   "title": "Développeur(euse) CloudOps / CloudOps Developer",
+   "company": "Genetec",
+   "location": "Montréal, Québec",
+   "url": "https://www.adzuna.ca/details/6019809915?utm_medium=api&utm_source=67a2fd52",
+   "posted": "2026-12-24T06:16:57Z",
+   "keyword_matched": "C# developer",
+   "fit_score": 30,
+   "seniority": "intermediate",
+   "years_required": 4,
+   "matched_skills": [
+    "C# / ASP.NET",
+    "REST APIs"
+   ],
+   "missing_required": [
+    "Microsoft Azure / AWS infrastructure",
+    "Terraform",
+    "CI/CD pipelines",
+    "PowerShell or Bash"
+   ],
+   "dealbreakers_hit": [
+    "Requires 5+ years of experience"
+   ],
+   "reason": "Your C# and API skills match this CloudOps role, but it requires 3 to 5 years of experience in DevOps/SRE and hits your dealbreaker for experience requirements.",
+   "description": "Job DescriptionJob Description La dynamique de votre équipe : CloudOps est une petite équipe qui conçoit et maintient les outils nécessaires au déploiement et à l’exploitation des infrastructures infonuagiques de nos clients. Vous aurez l’occasion de mettre à profit votre passion pour les technologi",
+   "description_source": "full posting",
+   "source": "Adzuna",
+   "outreach_note": "",
+   "outreach_subject": "",
+   "outreach_email": ""
+  },
+  {
+   "date_found": "2026-12-26",
+   "title": "Java Full Stack Developer",
+   "company": "CYNET SYSTEMS",
+   "location": "Toronto, Ontario",
+   "url": "https://www.adzuna.ca/details/6021992378?utm_medium=api&utm_source=67a2fd52",
+   "posted": "2026-12-26T12:13:53Z",
+   "keyword_matched": "Java developer",
+   "fit_score": 25,
+   "seniority": "intermediate",
+   "years_required": 3,
+   "matched_skills": [
+    "Java",
+    "Spring Boot",
+    "REST APIs",
+    "React"
+   ],
+   "missing_required": [
+    "Scala",
+    "Kafka",
+    "Big Data technologies",
+    "Azure",
+    "OpenShift"
+   ],
+   "dealbreakers_hit": [
+    "Requires 5+ years of experience"
+   ],
+   "reason": "Your Java and Spring Boot match well, but this role requires 3+ years of experience and hits your dealbreaker.",
+   "description": "Job DescriptionJob Description Job Overview: Requirement/Must Have: 3+ years of experience in front end technologies such as Vue or React. Extensive experience in developing and maintaining applications using Scala/Java. Proficient in building scalable and robust applications using Spring Framework ",
    "description_source": "full posting",
    "source": "Adzuna",
    "outreach_note": "",
@@ -91,6 +390,140 @@
   },
   {
    "date_found": "2026-12-26",
+   "title": "Underwriting Specialist, Technical Risks (Montreal or Quebec City)",
+   "company": "Northbridge Financial Corporation",
+   "location": "Montréal, Québec",
+   "url": "https://www.adzuna.ca/details/6020359187?utm_medium=api&utm_source=67a2fd52",
+   "posted": "2026-12-24T23:21:31Z",
+   "keyword_matched": "junior developer",
+   "fit_score": 15,
+   "seniority": "senior",
+   "years_required": null,
+   "matched_skills": [],
+   "missing_required": [],
+   "dealbreakers_hit": [],
+   "reason": "Full posting requires 10+ years — filtered without AI.",
+   "description": "What it's like to be a Northbridge Underwriting Specialist Northbridge Insurance Underwriting Specialistcustomize solutions for our clients when they need advice on technical risks. They work closely with our extensive broker network to develop unique solutions for all classes of risk while being re",
+   "description_source": "full posting",
+   "source": "Adzuna",
+   "outreach_note": null,
+   "outreach_subject": null,
+   "outreach_email": null
+  },
+  {
+   "date_found": "2026-12-26",
+   "title": "Electrical Engineer",
+   "company": "Fuze HR Solutions Inc.",
+   "location": "Halifax, Halifax region",
+   "url": "https://www.adzuna.ca/details/6022017241?utm_medium=api&utm_source=67a2fd52",
+   "posted": "2026-12-26T12:23:10Z",
+   "keyword_matched": "junior developer",
+   "fit_score": 15,
+   "seniority": "senior",
+   "years_required": null,
+   "matched_skills": [],
+   "missing_required": [],
+   "dealbreakers_hit": [],
+   "reason": "Full posting requires 10+ years — filtered without AI.",
+   "description": "Job DescriptionJob Description Senior Electrical Engineer Location: Remote OR Halifax, Nova Scotia Job Type: Full-Time, Permanent Relocation Assistance: Available for qualified candidates Remote opportunity for the right candidate An established multidisciplinary architectural and engineering consul",
+   "description_source": "full posting",
+   "source": "Adzuna",
+   "outreach_note": null,
+   "outreach_subject": null,
+   "outreach_email": null
+  },
+  {
+   "date_found": "2026-12-26",
+   "title": "AI Developer Specialist - Commercial and Global Specialty Lines",
+   "company": "Intact Financial",
+   "location": "Montréal, Québec",
+   "url": "https://www.adzuna.ca/details/6022046577?utm_medium=api&utm_source=67a2fd52",
+   "posted": "2026-12-26T12:54:01Z",
+   "keyword_matched": "software developer in test",
+   "fit_score": 15,
+   "seniority": "senior",
+   "years_required": null,
+   "matched_skills": [],
+   "missing_required": [],
+   "dealbreakers_hit": [],
+   "reason": "Full posting requires 8+ years — filtered without AI.",
+   "description": "Our employees are at the heart of everything we do. Together, we help people, businesses, and society prosper in good times and be resilient in bad times. Our employee promise represents Intact's commitment to you in exchange for living our Values, striving to do your best work, being open to change",
+   "description_source": "full posting",
+   "source": "Adzuna",
+   "outreach_note": null,
+   "outreach_subject": null,
+   "outreach_email": null
+  },
+  {
+   "date_found": "2026-12-26",
+   "title": "Curam Developer",
+   "company": "Deloitte",
+   "location": "Ottawa, Ottawa region",
+   "url": "https://www.adzuna.ca/details/6021354119?utm_medium=api&utm_source=67a2fd52",
+   "posted": "2026-12-25T20:29:27Z",
+   "keyword_matched": "backend developer",
+   "fit_score": 15,
+   "seniority": "senior",
+   "years_required": 5,
+   "matched_skills": [
+    "Java",
+    "REST APIs",
+    "SQL / PostgreSQL"
+   ],
+   "missing_required": [
+    "Cúram Developer",
+    "Cúram Social Enterprise Management platform",
+    "Workflow Engine",
+    "Cúram Intelligent Evidence Gathering (IEG)",
+    "Cúram Business Rules (CER)"
+   ],
+   "dealbreakers_hit": [
+    "Requires 5+ years of experience",
+    "Requires security clearance"
+   ],
+   "reason": "Your Java background is a match, but this role requires 5+ years of experience specifically as a Cúram Developer, security clearance, and seniority that exceeds your current level.",
+   "description": "Job Type: Permanent Work Model: Hybrid Reference code: 135641 Primary Location: Ottawa, ON All Available Locations: Ottawa, ON; Brossard, QC; Burlington, ON; Calgary, AB; Edmonton, AB; Fredericton, NB; Halifax, NS; Kitchener, ON; Laval, QC; Moncton, NB; Montreal, QC; Quebec City, QC; Regina, SK; Sai",
+   "description_source": "full posting",
+   "source": "Adzuna",
+   "outreach_note": "",
+   "outreach_subject": "",
+   "outreach_email": ""
+  },
+  {
+   "date_found": "2026-12-26",
+   "title": "Java Springboot Specialist",
+   "company": "J M Group Inc",
+   "location": "Toronto, Ontario",
+   "url": "https://www.adzuna.ca/details/6022011950?utm_medium=api&utm_source=67a2fd52",
+   "posted": "2026-12-26T12:21:31Z",
+   "keyword_matched": "Java developer",
+   "fit_score": 15,
+   "seniority": "senior",
+   "years_required": 6,
+   "matched_skills": [
+    "Java",
+    "Spring Boot",
+    "REST APIs"
+   ],
+   "missing_required": [
+    "Apigee",
+    "Kafka",
+    "RabbitMQ",
+    "microservices architecture"
+   ],
+   "dealbreakers_hit": [
+    "Requires 5+ years of experience"
+   ],
+   "reason": "Your Java and Spring Boot match, but it requires 6 to 8 years of experience and senior enterprise skills like Apigee which hits your dealbreaker.",
+   "description": "Job DescriptionJob Description We are hiring for a Java Spring Boot Specialist . This role focuses on enterprise application development, microservices, and API management. The ideal candidate has 6–8 years of software development experience, strong Java and Spring Boot skills, and hands-on Apigee e",
+   "description_source": "full posting",
+   "source": "Adzuna",
+   "outreach_note": "",
+   "outreach_subject": "",
+   "outreach_email": ""
+  },
+  {
+   "date_found": "2026-12-26",
    "title": "Software Developer",
    "company": "Advanced Tech Search - QuantumScale",
    "location": "Toronto, Ontario",
@@ -110,6 +543,87 @@
    "outreach_note": null,
    "outreach_subject": null,
    "outreach_email": null
+  },
+  {
+   "date_found": "2026-12-26",
+   "title": "Curam Business Analyst",
+   "company": "Deloitte",
+   "location": "Ottawa, Ottawa region",
+   "url": "https://www.adzuna.ca/details/6021354122?utm_medium=api&utm_source=67a2fd52",
+   "posted": "2026-12-25T20:29:27Z",
+   "keyword_matched": "backend developer",
+   "fit_score": 10,
+   "seniority": "intermediate",
+   "years_required": 3,
+   "matched_skills": [],
+   "missing_required": [
+    "Cúram Business Application Suite",
+    "Business Analysis experience"
+   ],
+   "dealbreakers_hit": [
+    "Requires security clearance"
+   ],
+   "reason": "Your background is in software development and QA automation, but this role requires 3-6 years of Cúram Business Analyst experience and triggers your dealbreaker for security clearance.",
+   "description": "Job Type: Permanent Work Model: Hybrid Reference code: 135665 Primary Location: Ottawa, ON All Available Locations: Ottawa, ON; Brossard, QC; Burlington, ON; Calgary, AB; Edmonton, AB; Fredericton, NB; Halifax, NS; Kitchener, ON; Laval, QC; Moncton, NB; Montreal, QC; Quebec City, QC; Regina, SK; Sai",
+   "description_source": "full posting",
+   "source": "Adzuna",
+   "outreach_note": "",
+   "outreach_subject": "",
+   "outreach_email": ""
+  },
+  {
+   "date_found": "2026-12-26",
+   "title": "Architecte de solutions Power Platform (Remote)",
+   "company": "Kabesa Solutions",
+   "location": "Canada",
+   "url": "https://www.adzuna.ca/details/6020222152?utm_medium=api&utm_source=67a2fd52",
+   "posted": "2026-12-24T18:08:13Z",
+   "keyword_matched": "développeur junior",
+   "fit_score": 0,
+   "seniority": "senior",
+   "years_required": 10,
+   "matched_skills": [
+    "SQL"
+   ],
+   "missing_required": [
+    "Microsoft Power Platform",
+    "Power Apps",
+    "Power Automate",
+    "Power BI",
+    "Dataverse"
+   ],
+   "dealbreakers_hit": [
+    "Requires 5+ years of experience"
+   ],
+   "reason": "This is a senior architecture role requiring 10+ years of experience and hits your avoid roles for senior positions.",
+   "description": "Job DescriptionJob Description Résumé du poste : Nous recherchons un Architecte de Solutions Power Platform hautement qualifié pour rejoindre notre équipe. Le candidat retenu jouera un rôle clé dans la conception et la mise en œuvre de solutions exploitant la Power Platform de Microsoft. Vous serez ",
+   "description_source": "full posting",
+   "source": "Adzuna",
+   "outreach_note": "",
+   "outreach_subject": "",
+   "outreach_email": ""
+  },
+  {
+   "date_found": "2026-12-26",
+   "title": "Apprentice Service Technician",
+   "company": "Hanover Volkswagen",
+   "location": "Hanover, Grey",
+   "url": "https://www.adzuna.ca/details/6022047186?utm_medium=api&utm_source=67a2fd52",
+   "posted": "2026-12-26T12:54:16Z",
+   "keyword_matched": "software developer in test",
+   "fit_score": 0,
+   "seniority": "unclear",
+   "years_required": null,
+   "matched_skills": [],
+   "missing_required": [],
+   "dealbreakers_hit": [],
+   "reason": "This is a completely unrelated role in the legal/automotive field rather than software development.",
+   "description": "Non-Union, Permanent, Full-time. Classification 9 ($96,223- $118,137). This posting is for a pre-existing vacancy. CA$17.95 hourly Permanent, Full-time If you are a self-starter who is also good at following direction, and has a passion for cars and making them look their absolute best, this is the ",
+   "description_source": "full posting",
+   "source": "Adzuna",
+   "outreach_note": "",
+   "outreach_subject": "",
+   "outreach_email": ""
   },
   {
    "date_found": "2026-12-26",
