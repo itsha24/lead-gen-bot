@@ -1,6 +1,32 @@
 {
- "updated": "2026-12-27T17:32:01+00:00",
+ "updated": "2026-12-28T00:12:08+00:00",
  "jobs": [
+  {
+   "date_found": "2026-12-27",
+   "title": "Technical Consultant I Junior Software Engineer (36069)",
+   "company": "Myticas Consulting",
+   "location": "Toronto, Ontario",
+   "url": "https://www.adzuna.ca/details/6021837271?utm_medium=api&utm_source=67a2fd52",
+   "posted": "2026-12-26T07:58:25Z",
+   "keyword_matched": "software developer in test",
+   "fit_score": 85,
+   "seniority": "junior",
+   "years_required": 2,
+   "matched_skills": [
+    "REST APIs",
+    "SQL / PostgreSQL",
+    "QA test automation"
+   ],
+   "missing_required": [],
+   "dealbreakers_hit": [],
+   "reason": "Your 2 years of professional experience, QA background, and API knowledge match this junior technical consultant role well.",
+   "description": "Technical Consultant I / Junior Software Engineer SaaS | Banking Technology | Financial Services | Software Development Location: Toronto, Ontario – Hybrid (3–4 Days Onsite per Week) Employment Type: Permanent, Full-Time Openings: 2 Salary: $65,000 CAD Annually Experience Required: 2 Years Vacation:",
+   "description_source": "full posting",
+   "source": "Adzuna",
+   "outreach_note": "Hi, I just applied to the Technical Consultant I / Junior Software Engineer role at Myticas Consulting. With 2 years of professional software development experience and a strong background in REST APIs and testing, I am confident in my ability to contribute effectively to your SaaS…",
+   "outreach_subject": "Application: Technical Consultant I / Junior Software Engineer - Hassan Awan",
+   "outreach_email": "Hi [Name],\n\nI am writing to let you know that I have applied for the Technical Consultant I / Junior Software Engineer position at Myticas Consulting in Toronto.\n\nWith two years of professional software development experience, I bring a solid foundation in building and integrating REST APIs, writing and executing tests, and working with SQL databases. During my previous roles, I have gained hands-on experience troubleshooting software defects, collaborating with cross-functional teams, and supporting application integrations.\n\nGiven the hybrid structure in Toronto, I am well-positioned to meet the onsite requirements. I would welcome the opportunity to discuss how my background aligns with your team's needs.\n\nBest regards,\n\nHassan Awan\nhttps://itsha24.github.io/Portfolio/\nhttps://www.linkedin.com/in/hawan24/"
+  },
   {
    "date_found": "2026-12-27",
    "title": "Full Stack Engineer",
@@ -56,6 +82,32 @@
   },
   {
    "date_found": "2026-12-27",
+   "title": "Développeur(euse) logiciel / Software Developer - C#/.NET",
+   "company": "Genetec",
+   "location": "Montréal, Québec",
+   "url": "https://www.adzuna.ca/details/6021279637?utm_medium=api&utm_source=67a2fd52",
+   "posted": "2026-12-25T18:08:31Z",
+   "keyword_matched": "C# developer",
+   "fit_score": 68,
+   "seniority": "junior",
+   "years_required": null,
+   "matched_skills": [
+    "C# / ASP.NET",
+    "REST APIs",
+    "QA test automation"
+   ],
+   "missing_required": [],
+   "dealbreakers_hit": [],
+   "reason": "Your C# and QA automation skills match well for this junior software developer role, though it involves complex distributed systems.",
+   "description": "Job DescriptionJob Description La dynamique de votre équipe : Êtes-vous intéressé à travailler pour une entreprise de haute technologie de premier plan sur un produit de classe mondiale ? Le groupe vidéo travaille sur sa prochaine génération de services d'enregistrement - une solution de surveillanc",
+   "description_source": "full posting",
+   "source": "Adzuna",
+   "outreach_note": "Hi [Name], I recently applied for the Software Developer role at Genetec. With my background in C# and backend development, I am eager to contribute to your video streaming solutions. I would welcome a brief conversation about the team. https://www.linkedin.com/in/hawan24/",
+   "outreach_subject": "Application: Software Developer - C#/.NET",
+   "outreach_email": "Hi [Name],\n\nI have recently applied for the Software Developer position on the video group team at Genetec in Montreal. \n\nWith my professional background in software development focusing on C#, REST APIs, and test automation, I am confident in my ability to contribute effectively to your recording services and backend features. My experience includes building robust backend components and collaborating closely with QA teams.\n\nI would appreciate a brief chat to discuss how my skills align with your team's current projects, or to connect with the right person on the hiring team.\n\nBest regards,\n\nHassan Awan\nhttps://itsha24.github.io/Portfolio/\nhttps://www.linkedin.com/in/hawan24/"
+  },
+  {
+   "date_found": "2026-12-27",
    "title": "Java Kafka Developer",
    "company": "Macpower Digital Assets Edge Private Limited",
    "location": "Montréal, Québec",
@@ -85,6 +137,65 @@
    "outreach_note": "Hi, I recently applied for the Java Kafka Developer role. My background includes strong Java and Spring Boot development alongside REST APIs and SQL, making me a good fit for this backend scope. Would love to connect.",
    "outreach_subject": "Application: Java Kafka Developer - Hassan Awan",
    "outreach_email": "Hi Hiring Team,\n\nI recently applied for the Java Kafka Developer role at Macpower Digital Assets Edge. With two years of professional software development experience, my background aligns well with the technical requirements of this position. Specifically, I bring strong hands-on experience with Java, Spring Boot, REST APIs, and relational databases like SQL and MySQL from my previous software development work. While I am continuously expanding my skillset into messaging frameworks, my core Java and backend foundation enables me to ramp up quickly on distributed systems and enterprise tooling. I would appreciate the opportunity to discuss how my backend development experience can support your engineering team.\n\nBest regards,\n\nHassan Awan\nPortfolio: https://itsha24.github.io/Portfolio/\nLinkedIn: https://www.linkedin.com/in/hawan24/"
+  },
+  {
+   "date_found": "2026-12-27",
+   "title": "Full-Stack Application Developer Java / Python| Remote",
+   "company": "Artech LLC",
+   "location": "Markham, York region",
+   "url": "https://www.adzuna.ca/details/6022703524?utm_medium=api&utm_source=67a2fd52",
+   "posted": "2026-12-27T06:19:55Z",
+   "keyword_matched": "Java developer",
+   "fit_score": 65,
+   "seniority": "junior",
+   "years_required": null,
+   "matched_skills": [
+    "Java",
+    "Python",
+    "REST APIs",
+    "SQL",
+    "AWS"
+   ],
+   "missing_required": [
+    "NoSQL"
+   ],
+   "dealbreakers_hit": [],
+   "reason": "Your Java, Python, and API skills match this remote full-stack role well, though it is a contract position with some missing NoSQL experience.",
+   "description": "Job DescriptionJob DescriptionTitle : Full-Stack Application Developer – Java / Python Location: Remote Duration : 6 Months Introduction We are seeking a talented and motivated individual to join our team as a Full-Stack Application Developer. This role requires expertise in both Java and Python to ",
+   "description_source": "full posting",
+   "source": "Adzuna",
+   "outreach_note": "Hi, I applied for the Full-Stack Application Developer role. With my background in Java backend development and REST APIs, I can help deliver robust software solutions for your team. I would love to connect.",
+   "outreach_subject": "Application: Full-Stack Application Developer - Hassan Awan",
+   "outreach_email": "Hi Artech Team,\n\nI recently applied for the Full-Stack Application Developer position and wanted to reach out directly. With two years of professional software development experience, I bring strong capabilities in Java and RESTful API development, alongside working experience with Python and cloud platforms like AWS. I am comfortable working in remote environments and collaborating with cross-functional teams to build and maintain high-quality applications.\n\nCould you let me know if my background aligns with what you are looking for, or who the best person to speak with regarding this opening might be?\n\nBest regards,\n\nHassan Awan\nPortfolio: https://itsha24.github.io/Portfolio/\nLinkedIn: https://www.linkedin.com/in/hawan24/"
+  },
+  {
+   "date_found": "2026-12-27",
+   "title": "Java Developer -Kafka",
+   "company": "CYNET SYSTEMS",
+   "location": "Montréal, Québec",
+   "url": "https://www.adzuna.ca/details/6020992749?utm_medium=api&utm_source=67a2fd52",
+   "posted": "2026-12-25T12:15:17Z",
+   "keyword_matched": "Java developer",
+   "fit_score": 60,
+   "seniority": "intermediate",
+   "years_required": null,
+   "matched_skills": [
+    "Java",
+    "Spring Boot",
+    "REST APIs",
+    "SQL / PostgreSQL"
+   ],
+   "missing_required": [
+    "Kafka"
+   ],
+   "dealbreakers_hit": [],
+   "reason": "Your Java and Spring Boot experience match well, but this intermediate role expects independent delivery and enterprise ownership with no explicit junior level specified.",
+   "description": "Job DescriptionJob Description Pay Range: XXXhr - XXXhr Key Responsibilities: Design, develop, test, deploy and support enterprise applications using Java and related technologies. Participate throughout the software development lifecycle, contributing to analysis, solution design, implementation, t",
+   "description_source": "full posting",
+   "source": "Adzuna",
+   "outreach_note": "Hi [Name], I recently applied for the Java Developer -Kafka position. With my background in Java and Spring Boot backend development, I can help your team build and support scalable REST services. Would love to connect.",
+   "outreach_subject": "Application for Java Developer -Kafka - Hassan Awan",
+   "outreach_email": "Hi [Name], I am writing to let you know that I have applied for the Java Developer -Kafka position in Montreal. During my professional experience, I have built robust backend services and REST APIs using Java and Spring Boot, alongside relational databases like SQL. I am comfortable collaborating with cross-functional teams and translating requirements into technical solutions. I would love to briefly discuss how my background aligns with your team's current needs or find out who the right contact is for this role. Thank you for your time. Best, Hassan Awan Portfolio: https://itsha24.github.io/Portfolio/ LinkedIn: https://www.linkedin.com/in/hawan24/"
   },
   {
    "date_found": "2026-12-27",
@@ -140,6 +251,166 @@
    "dealbreakers_hit": [],
    "reason": "Your React skills match, but it is an intermediate frontend role requiring TypeScript and Node.js with heavy on-site expectations in Toronto.",
    "description": "Job DescriptionJob Description Role Name: Frontend Engineer (Contract) - React and Node.JS Location: Toronto 4 days a week on site, F2F interview required. Frontend Engineer (React & Node.js) - Contract Role Overview Seeking a Frontend Engineer with strong React, TypeScript, JavaScript and Node.js e",
+   "description_source": "full posting",
+   "source": "Adzuna",
+   "outreach_note": "",
+   "outreach_subject": "",
+   "outreach_email": ""
+  },
+  {
+   "date_found": "2026-12-27",
+   "title": "Développeur(euse) Logiciel / Software Developer- .NET (Cloud Platform)",
+   "company": "Genetec",
+   "location": "Montréal, Québec",
+   "url": "https://www.adzuna.ca/details/6021002198?utm_medium=api&utm_source=67a2fd52",
+   "posted": "2026-12-25T12:19:40Z",
+   "keyword_matched": "junior developer",
+   "fit_score": 45,
+   "seniority": "intermediate",
+   "years_required": null,
+   "matched_skills": [
+    "C# / ASP.NET",
+    "REST APIs"
+   ],
+   "missing_required": [
+    "React",
+    "Microsoft Azure",
+    "Docker",
+    "Kubernetes",
+    "Terraform"
+   ],
+   "dealbreakers_hit": [],
+   "reason": "Your C# matches, but the role asks you to mentor junior developers and requires several tools you lack like Azure, Docker, and Kubernetes, making it a stretch.",
+   "description": "Job DescriptionJob Description La dynamique de votre équipe : Dans votre rôle de développeur logiciel, vous serez dans une position unique pour exploiter et approfondir vos connaissances dans le développement de systèmes infonuagiques distribués à la fine pointe de la technologie. Vous acquerrez une",
+   "description_source": "full posting",
+   "source": "Adzuna",
+   "outreach_note": "",
+   "outreach_subject": "",
+   "outreach_email": ""
+  },
+  {
+   "date_found": "2026-12-27",
+   "title": "Python Developer",
+   "company": "LanceSoft Inc",
+   "location": "Montréal, Québec",
+   "url": "https://www.adzuna.ca/details/6021018610?utm_medium=api&utm_source=67a2fd52",
+   "posted": "2026-12-25T12:26:10Z",
+   "keyword_matched": "backend developer",
+   "fit_score": 35,
+   "seniority": "intermediate",
+   "years_required": null,
+   "matched_skills": [
+    "REST APIs"
+   ],
+   "missing_required": [
+    "Python",
+    "FastAPI",
+    "Agentic AI",
+    "Vulnerability Management"
+   ],
+   "dealbreakers_hit": [],
+   "reason": "This is a specialized AI and security role requiring Python, FastAPI, and Agentic AI expertise, which falls outside your core backend and QA stack.",
+   "description": "Job DescriptionJob Description Python Developer with strong hands-on expertise in Python programming, Agentic AI, FastAPI, and Vulnerability Management. The ideal candidate should have a strong background in developing scalable backend applications, building AI-powered autonomous agents, and integra",
+   "description_source": "full posting",
+   "source": "Adzuna",
+   "outreach_note": "",
+   "outreach_subject": "",
+   "outreach_email": ""
+  },
+  {
+   "date_found": "2026-12-27",
+   "title": "AI  Python",
+   "company": "LanceSoft Inc",
+   "location": "Montréal, Québec",
+   "url": "https://www.adzuna.ca/details/6020991567?utm_medium=api&utm_source=67a2fd52",
+   "posted": "2026-12-25T12:13:59Z",
+   "keyword_matched": "backend developer",
+   "fit_score": 35,
+   "seniority": "intermediate",
+   "years_required": null,
+   "matched_skills": [
+    "PostgreSQL",
+    "REST APIs"
+   ],
+   "missing_required": [
+    "Python",
+    "FastAPI",
+    "AI/ML and Generative AI applications",
+    "LLMs and NLP"
+   ],
+   "dealbreakers_hit": [],
+   "reason": "This role requires intermediate-level experience and deep expertise in Python, FastAPI, and AI/ML technologies which are in your learning category.",
+   "description": "Job DescriptionJob Description We are looking for an experienced AI Python Developer with strong expertise in Python, FastAPI, and AI/ML technologies. The ideal candidate will be responsible for designing, developing, and deploying scalable AI-powered applications and backend services. Key Responsib",
+   "description_source": "full posting",
+   "source": "Adzuna",
+   "outreach_note": "",
+   "outreach_subject": "",
+   "outreach_email": ""
+  },
+  {
+   "date_found": "2026-12-27",
+   "title": "Intermediate Software Developer - Backend (Mobile Platform)",
+   "company": "Medfar",
+   "location": "Montréal, Québec",
+   "url": "https://www.adzuna.ca/details/6021290403?utm_medium=api&utm_source=67a2fd52",
+   "posted": "2026-12-25T18:13:52Z",
+   "keyword_matched": "backend developer",
+   "fit_score": 30,
+   "seniority": "intermediate",
+   "years_required": 4,
+   "matched_skills": [
+    "C# / ASP.NET",
+    "SQL / PostgreSQL",
+    "REST APIs",
+    "QA test automation"
+   ],
+   "missing_required": [
+    ".NET",
+    "SQL Server",
+    "microservices",
+    "CI/CD workflows",
+    "cloud environments"
+   ],
+   "dealbreakers_hit": [
+    "Requires 5+ years of experience"
+   ],
+   "reason": "Your C# and SQL skills match well, but this role requires 4+ years of experience and hits your dealbreaker for experience requirements.",
+   "description": "Job DescriptionJob DescriptionCompany Description MEDFAR Clinical Solutions was founded in 2010 by two aeronautical engineers who realized that the healthcare system was not exploiting the full potential of technology. Supported by a large community of medical experts and focused on clinical success",
+   "description_source": "full posting",
+   "source": "Adzuna",
+   "outreach_note": "",
+   "outreach_subject": "",
+   "outreach_email": ""
+  },
+  {
+   "date_found": "2026-12-27",
+   "title": "Performance Tester",
+   "company": "Tecsys Inc.",
+   "location": "Montréal, Québec",
+   "url": "https://www.adzuna.ca/details/6020993789?utm_medium=api&utm_source=67a2fd52",
+   "posted": "2026-12-25T12:16:14Z",
+   "keyword_matched": "backend developer",
+   "fit_score": 30,
+   "seniority": "intermediate",
+   "years_required": 5,
+   "matched_skills": [
+    "Java",
+    "SQL / PostgreSQL",
+    "AWS (S3)",
+    "Python",
+    "REST APIs"
+   ],
+   "missing_required": [
+    "5+ years of performance engineering experience",
+    "JMeter",
+    "Kubernetes performance tuning",
+    "Datadog APM"
+   ],
+   "dealbreakers_hit": [
+    "Requires 5+ years of experience"
+   ],
+   "reason": "Your Java and PostgreSQL match well, but this role requires 5+ years of experience and triggers your dealbreaker.",
+   "description": "Job DescriptionJob Description Description At Tecsys, the software we deliver helps hospitals, pharmacies and distributors get what they need, when they need it. Every role here contributes to that outcome. Why this role matters As a Performance Tester, you’ll go beyond running load tests. Given an ",
    "description_source": "full posting",
    "source": "Adzuna",
    "outreach_note": "",
@@ -235,6 +506,34 @@
    "reason": "Your Java background matches the backend extension requirement, but this role requires 3 years of hands-on SAP MDK and SAP BTP experience along with mandatory SAP certifications which you do not have.",
    "description": "Job DescriptionJob DescriptionJoin Our Team at Saskatchewan Power Corporation We are seeking a skilled professional to join our dynamic team based in Regina, Saskatchewan. Known for its vibrant community and excellent quality of life, Regina offers a great environment for both work and play. If you ",
    "description_source": "full posting",
+   "source": "Adzuna",
+   "outreach_note": "",
+   "outreach_subject": "",
+   "outreach_email": ""
+  },
+  {
+   "date_found": "2026-12-27",
+   "title": "Java developer with Devops",
+   "company": "Nityo Infotech",
+   "location": "Toronto, Ontario",
+   "url": "https://www.adzuna.ca/details/6022872037?utm_medium=api&utm_source=67a2fd52",
+   "posted": "2026-12-27T12:19:08Z",
+   "keyword_matched": "Java developer",
+   "fit_score": 15,
+   "seniority": "senior",
+   "years_required": null,
+   "matched_skills": [
+    "Java"
+   ],
+   "missing_required": [
+    "microservices architecture",
+    "CI/CD pipelines",
+    "leadership/mentorship"
+   ],
+   "dealbreakers_hit": [],
+   "reason": "This is a senior role requiring you to lead, mentor, and manage a team and provide architectural guidance, which exceeds your junior scope and hits your avoid_roles.",
+   "description": "Job Description Job Description Job Description: Lead, mentor, and manage a team of Java/J2EE developers in designing, developing, and maintaining microservices-based applications. Provide technical guidance on architecture, best practices, coding standards, and code reviews. Design and develop micr",
+   "description_source": "snippet",
    "source": "Adzuna",
    "outreach_note": "",
    "outreach_subject": "",
@@ -349,6 +648,40 @@
    "dealbreakers_hit": [],
    "reason": "This role is focused on mainframe testing and requires senior-level quality engineering leadership and risk management responsibilities, which does not match your junior developer or automation background.",
    "description": "Job DescriptionJob DescriptionROLE: MAINFRAME TESTING TORONTO - HYBRID - FULLTIME Perform hands-on testing within the Credit Cards functional area, including test planning, design, case creation, and execution to deliver quality outcomes. Bring prior QE experience in Mainframe and API testing. Provi",
+   "description_source": "full posting",
+   "source": "Adzuna",
+   "outreach_note": "",
+   "outreach_subject": "",
+   "outreach_email": ""
+  },
+  {
+   "date_found": "2026-12-27",
+   "title": "Analyste-Programmeur",
+   "company": "NOVIPRO",
+   "location": "Saint-Hyacinthe, Les Maskoutains",
+   "url": "https://www.adzuna.ca/details/6021505575?utm_medium=api&utm_source=67a2fd52",
+   "posted": "2026-12-26T00:42:43Z",
+   "keyword_matched": "C# developer",
+   "fit_score": 0,
+   "seniority": "senior",
+   "years_required": 15,
+   "matched_skills": [
+    "C# / ASP.NET",
+    "SQL / PostgreSQL"
+   ],
+   "missing_required": [
+    "AL (Business Central)",
+    "SQL Server",
+    "Entity Developer",
+    "ERP systems",
+    "PowerShell",
+    "15 years of experience"
+   ],
+   "dealbreakers_hit": [
+    "Requires 5+ years of experience"
+   ],
+   "reason": "Your C# and SQL match, but it requires 15 years of experience, making this a senior role well above your level.",
+   "description": "Job DescriptionJob Description Notre client, une entreprise manufacturière et de distribution située à Saint-Hyacinthe, cherche actuellement un analyste-programmeur pour un poste permanent. Ils recrutent un(e) analyste-programmeur intermédiaire talentueux(se) et dynamique pour rejoindre leur équipe ",
    "description_source": "full posting",
    "source": "Adzuna",
    "outreach_note": "",
