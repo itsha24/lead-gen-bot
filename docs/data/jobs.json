@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T18:43:42+00:00",
+ "updated": "2026-12-31T01:16:52+00:00",
  "jobs": [
   {
    "date_found": "2026-12-30",
@@ -35,6 +35,36 @@
   },
   {
    "date_found": "2026-12-30",
+   "title": "Data Engineer",
+   "company": "Amphenol HSIO",
+   "location": "Markham, York region",
+   "url": "https://www.adzuna.ca/details/6023711096?utm_medium=api&utm_source=67a2fd52",
+   "posted": "2026-12-28T12:22:42Z",
+   "keyword_matched": "test automation engineer",
+   "fit_score": 35,
+   "seniority": "intermediate",
+   "years_required": null,
+   "matched_skills": [
+    "SQL / PostgreSQL",
+    "Python",
+    "REST APIs"
+   ],
+   "missing_required": [
+    "Azure Data Factory",
+    "Fabric",
+    "ETL pipeline architecture"
+   ],
+   "dealbreakers_hit": [],
+   "reason": "This is a Data Engineer role rather than software development or QA, matching your avoid_roles for data/ML positions, and it requires deep data engineering tech like Azure and ETL pipelines.",
+   "description": "Job DescriptionJob Description Amphenol Communications Solutions (ACS), a division of Amphenol Corporation, is a world leader in interconnect solutions for Communications, Mobile, RF, Optics, and Commercial electronics markets. Amphenol Corporation is one of the world’s largest designers and manufac",
+   "description_source": "full posting",
+   "source": "Adzuna",
+   "outreach_note": "",
+   "outreach_subject": "",
+   "outreach_email": ""
+  },
+  {
+   "date_found": "2026-12-30",
    "title": "Backend Engineer, Client Portal",
    "company": "EvenUp",
    "location": "Canada",
@@ -57,6 +87,80 @@
    ],
    "reason": "Your backend background matches parts of the stack, but it requires over 3 years of experience and hits your dealbreaker.",
    "description": "Job DescriptionJob Description EvenUp is on a mission to close the justice gap using technology and AI. We empower personal injury lawyers and victims to get the justice they deserve. Our products enable law firms to secure faster settlements, higher payouts, and better outcomes for victims injured ",
+   "description_source": "full posting",
+   "source": "Adzuna",
+   "outreach_note": "",
+   "outreach_subject": "",
+   "outreach_email": ""
+  },
+  {
+   "date_found": "2026-12-30",
+   "title": "Spécialiste DevOps / DevOps Specialist - Dynamics 365 & Azure DevOps",
+   "company": "Genetec",
+   "location": "Montréal, Québec",
+   "url": "https://www.adzuna.ca/details/6023700830?utm_medium=api&utm_source=67a2fd52",
+   "posted": "2026-12-28T12:14:23Z",
+   "keyword_matched": "QA developer",
+   "fit_score": 15,
+   "seniority": "senior",
+   "years_required": null,
+   "matched_skills": [],
+   "missing_required": [],
+   "dealbreakers_hit": [],
+   "reason": "Full posting requires 5+ years — filtered without AI.",
+   "description": "Job DescriptionJob Description La dynamique de votre équipe : Nous recherchons un(e) Spécialiste DevOps compétent(e) et proactif(ve) pour rejoindre notre équipe en pleine croissance, afin de soutenir la livraison continue des solutions Microsoft Dynamics 365 Finance & Operations et Customer Engageme",
+   "description_source": "full posting",
+   "source": "Adzuna",
+   "outreach_note": null,
+   "outreach_subject": null,
+   "outreach_email": null
+  },
+  {
+   "date_found": "2026-12-30",
+   "title": "Systems Testing/QA Specialist",
+   "company": "Zortech Solutions",
+   "location": "Kitchener, Waterloo region",
+   "url": "https://www.adzuna.ca/details/6024188048?utm_medium=api&utm_source=67a2fd52",
+   "posted": "2026-12-29T00:26:26Z",
+   "keyword_matched": "QA developer",
+   "fit_score": 15,
+   "seniority": "senior",
+   "years_required": null,
+   "matched_skills": [],
+   "missing_required": [],
+   "dealbreakers_hit": [],
+   "reason": "Full posting requires 10+ years — filtered without AI.",
+   "description": "Job DescriptionJob Description RQ09248 - Systems Testing/QA Specialist – Senior Office location - Toronto, ON / Rate - $70/HR Description • Provides advice on the testing strategy, test plans, the selection of testing tools, and the identification of resources required for testing. • Plans and organ",
+   "description_source": "full posting",
+   "source": "Adzuna",
+   "outreach_note": null,
+   "outreach_subject": null,
+   "outreach_email": null
+  },
+  {
+   "date_found": "2026-12-30",
+   "title": "IAM technical expert specialized in SailPoint IIQ - Canada",
+   "company": "Saransh Inc",
+   "location": "Montréal, Québec",
+   "url": "https://www.adzuna.ca/details/6023940534?utm_medium=api&utm_source=67a2fd52",
+   "posted": "2026-12-28T18:14:36Z",
+   "keyword_matched": "Java developer",
+   "fit_score": 15,
+   "seniority": "senior",
+   "years_required": 5,
+   "matched_skills": [
+    "Java"
+   ],
+   "missing_required": [
+    "SailPoint IIQ",
+    "Beanshell",
+    "IAM expertise"
+   ],
+   "dealbreakers_hit": [
+    "Requires 5+ years of experience"
+   ],
+   "reason": "Your Java skill is a match, but this senior role requires 5-8 years of experience and specialized IAM expertise in SailPoint IIQ that you do not have.",
+   "description": "Job DescriptionJob Description Role: IAM technical expert specialized in SailPoint IIQ Location: Montréal, QC- Canada (Hybrid - Twice a week onsite is must) Job Type: Contract Job Description: The position requires expert knowledge of IAM tools, risk controls, and best practices, as well as a strong",
    "description_source": "full posting",
    "source": "Adzuna",
    "outreach_note": "",
