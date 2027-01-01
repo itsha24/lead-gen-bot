@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T19:01:20+00:00",
+ "updated": "2027-01-01T01:35:51+00:00",
  "jobs": [
   {
    "date_found": "2026-12-31",
@@ -31,6 +31,38 @@
    "outreach_note": "Hi, I just applied to the Software Developer in Test role at OneSpan. With my background in Java, Spring Boot, and QA test automation, I would love to connect and discuss how I can contribute to your team. Best, Hassan",
    "outreach_subject": "Application: Software Developer in Test - Hassan Awan",
    "outreach_email": "Hi [Name],\n\nI am writing to let you know that I have applied for the Software Developer in Test position at OneSpan in Montreal. Given my background in Java, Spring Boot, and QA test automation, I believe my skills align well with the technical requirements of your team.\n\nDuring my previous contract and internship roles, I gained hands-on experience building automated test frameworks and working with REST APIs and backend services. I am comfortable collaborating across teams to ensure high software quality standards.\n\nDo you have a few minutes for a quick chat this week, or could you point me to the right person to speak with regarding this role?\n\nBest regards,\n\nHassan Awan\nhttps://itsha24.github.io/Portfolio/\nhttps://www.linkedin.com/in/hawan24/"
+  },
+  {
+   "date_found": "2026-12-31",
+   "title": "AI Data Engineer - Head Office",
+   "company": "OpenRoad Auto Group",
+   "location": "Richmond, Elgin region",
+   "url": "https://www.adzuna.ca/details/6026421849?utm_medium=api&utm_source=67a2fd52",
+   "posted": "2026-12-31T06:18:48Z",
+   "keyword_matched": "backend developer",
+   "fit_score": 35,
+   "seniority": "intermediate",
+   "years_required": 3,
+   "matched_skills": [
+    "REST APIs",
+    "SQL",
+    "AWS"
+   ],
+   "missing_required": [
+    "GCP",
+    "Python",
+    "data engineering",
+    "Generative AI / LLMs (production experience)",
+    "CI/CD, Docker, Kubernetes, Terraform"
+   ],
+   "dealbreakers_hit": [],
+   "reason": "This AI Data Engineer role is a data science / ML research role requiring a graduate degree or advanced engineering experience, which hits your avoid_roles list and requires 3+ years of experience.",
+   "description": "Job DescriptionJob Description DRIVING POSSIBILITIES. Position : AI Data Engineer Status : Full-Time Location : Head Office, Richmond, British Columbia Department : Business Technology Compensation: $90,000 - $130,000 per annum We believe in doing good for our customers and for ourselves. Whether it",
+   "description_source": "full posting",
+   "source": "Adzuna",
+   "outreach_note": "",
+   "outreach_subject": "",
+   "outreach_email": ""
   },
   {
    "date_found": "2026-12-31",
@@ -113,6 +145,65 @@
    "dealbreakers_hit": [],
    "reason": "Your C# matches desktop tasks, but this is an embedded systems role requiring C/C++ firmware and hardware knowledge outside your core stack.",
    "description": "As an Embedded Systems Software Developer, you will assist in the research and development of new embedded control systems, instrumentation, and displays. This role will also develop, test, and deploy embedded software crucial to the operation of the machine control systems used in equipment for the",
+   "description_source": "full posting",
+   "source": "Adzuna",
+   "outreach_note": "",
+   "outreach_subject": "",
+   "outreach_email": ""
+  },
+  {
+   "date_found": "2026-12-31",
+   "title": "QA Automation Engineer || Calgary, AB (Hybrid)",
+   "company": "Zodiac Solutions",
+   "location": "Calgary, Calgary region",
+   "url": "https://www.adzuna.ca/details/6025805874?utm_medium=api&utm_source=67a2fd52",
+   "posted": "2026-12-30T12:16:19Z",
+   "keyword_matched": "QA automation engineer",
+   "fit_score": 30,
+   "seniority": "senior",
+   "years_required": null,
+   "matched_skills": [
+    "QA test automation",
+    "SQL / PostgreSQL"
+   ],
+   "missing_required": [
+    "Selenium",
+    "JIRA"
+   ],
+   "dealbreakers_hit": [],
+   "reason": "This QA Automation Engineer role requires senior responsibilities like leading testing activities, implementing frameworks, and mentoring junior team members, making it too senior for you.",
+   "description": "Job DescriptionJob Description Position: QA Automation Engineer Location: Calgary, AB (Hybrid) Duration: Fulltime Any Domain: (Banking/Mortgage/ Finance/Insurance) Job Description: Key Skills & Competencies: Manual and Automated Testing (Selenium, QTP, TestComplete) Test Planning, Design, & Strategy",
+   "description_source": "full posting",
+   "source": "Adzuna",
+   "outreach_note": "",
+   "outreach_subject": "",
+   "outreach_email": ""
+  },
+  {
+   "date_found": "2026-12-31",
+   "title": "Product Engineer",
+   "company": "hireVouch",
+   "location": "Toronto, Ontario",
+   "url": "https://www.adzuna.ca/details/6026671843?utm_medium=api&utm_source=67a2fd52",
+   "posted": "2026-12-31T12:20:55Z",
+   "keyword_matched": "backend developer",
+   "fit_score": 30,
+   "seniority": "intermediate",
+   "years_required": 3,
+   "matched_skills": [
+    "REST APIs"
+   ],
+   "missing_required": [
+    "TypeScript",
+    "Node",
+    "Express",
+    "Next.js"
+   ],
+   "dealbreakers_hit": [
+    "Requires 5+ years of experience"
+   ],
+   "reason": "Your background matches some integration concepts, but it requires 3 to 8 years of experience and stack skills like TypeScript and Node that you do not have.",
+   "description": "Job DescriptionJob Description ​This is a place for people who want to work at the frontier: an AI company building the infrastructure other AI companies run on, not one bolting AI onto an existing product. We move fast, go deep, and are building the tools superintelligence will rely on to gather da",
    "description_source": "full posting",
    "source": "Adzuna",
    "outreach_note": "",
@@ -214,6 +305,50 @@
    "outreach_note": "",
    "outreach_subject": "",
    "outreach_email": ""
+  },
+  {
+   "date_found": "2026-12-31",
+   "title": "EMC Engineer (Bombardier)",
+   "company": "Tranzeal Inc.",
+   "location": "Toronto, Ontario",
+   "url": "https://www.adzuna.ca/details/6026422602?utm_medium=api&utm_source=67a2fd52",
+   "posted": "2026-12-31T06:20:18Z",
+   "keyword_matched": "junior developer",
+   "fit_score": 15,
+   "seniority": "senior",
+   "years_required": null,
+   "matched_skills": [],
+   "missing_required": [],
+   "dealbreakers_hit": [],
+   "reason": "Full posting requires 15+ years — filtered without AI.",
+   "description": "Job DescriptionJob Description EMC Qualification & Certification (EMI, HIRF, LIRF, Lightning, Electrostatics) RTCA DO-160, SAE ARPs, FAA/TCCA/EASA Regulations EMC Analysis, Compliance & Certification Reports Aircraft OEM / Aerospace EMC Experience EMC Testing, Validation & Design Reviews Location : ",
+   "description_source": "full posting",
+   "source": "Adzuna",
+   "outreach_note": null,
+   "outreach_subject": null,
+   "outreach_email": null
+  },
+  {
+   "date_found": "2026-12-31",
+   "title": "RQ09396 - Systems Testing/QA Specialist - Intermediate",
+   "company": "Zortech Solutions",
+   "location": "Toronto, Ontario",
+   "url": "https://www.adzuna.ca/details/6026671176?utm_medium=api&utm_source=67a2fd52",
+   "posted": "2026-12-31T12:19:42Z",
+   "keyword_matched": "Java developer",
+   "fit_score": 15,
+   "seniority": "senior",
+   "years_required": null,
+   "matched_skills": [],
+   "missing_required": [],
+   "dealbreakers_hit": [],
+   "reason": "Full posting requires 5+ years — filtered without AI.",
+   "description": "Job DescriptionJob Description RQ09396 - Systems Testing/QA Specialist – Intermediate Closing Date/Time: 2025-06-11, 12:00 p.m. EST Hybrid: 3 Days onsite / 2 days remote Office Location :Ministry of Public and Business Service Delivery and Procurement, 222 Jarvis St Security Level: CRJMC Rate: $48 T",
+   "description_source": "full posting",
+   "source": "Adzuna",
+   "outreach_note": null,
+   "outreach_subject": null,
+   "outreach_email": null
   },
   {
    "date_found": "2026-12-31",
@@ -416,6 +551,58 @@
    ],
    "reason": "Your C# skills match, but it is a senior technical lead role requiring 15+ years of experience and hits your avoid_roles criteria.",
    "description": "Application Deadline: 12/27/2026 Address: 100 King Street West Job Family Group: Technology Leads the design, development, implementation, and support of enterprise applications built on modern technologies including .NET, Angular, AWS cloud services, and AI-enabled development platforms . Serves as",
+   "description_source": "full posting",
+   "source": "Adzuna",
+   "outreach_note": "",
+   "outreach_subject": "",
+   "outreach_email": ""
+  },
+  {
+   "date_found": "2026-12-31",
+   "title": "Public Relations Account Executive",
+   "company": "NKPR",
+   "location": "Toronto, Ontario",
+   "url": "https://www.adzuna.ca/details/6026669654?utm_medium=api&utm_source=67a2fd52",
+   "posted": "2026-12-31T12:16:54Z",
+   "keyword_matched": "junior developer",
+   "fit_score": 0,
+   "seniority": "intermediate",
+   "years_required": 3,
+   "matched_skills": [],
+   "missing_required": [
+    "Public relations experience",
+    "Media relations",
+    "Communications"
+   ],
+   "dealbreakers_hit": [],
+   "reason": "This is a public relations role requiring 3+ years of PR agency experience, which does not match your software development background and hits your avoid_roles criteria for pure sales or marketing-adjacent fields.",
+   "description": "Job DescriptionJob Description Join NKPR NKPR is a Toronto-based communications agency specializing in public relations, marketing, digital strategy and talent representation. Founded by Natasha Koifman in 2002, we partner with leading brands across real estate, hospitality, lifestyle, design, techn",
+   "description_source": "full posting",
+   "source": "Adzuna",
+   "outreach_note": "",
+   "outreach_subject": "",
+   "outreach_email": ""
+  },
+  {
+   "date_found": "2026-12-31",
+   "title": "Learning Consultant",
+   "company": "GTT, LLC",
+   "location": "Toronto, Ontario",
+   "url": "https://www.adzuna.ca/details/6026672266?utm_medium=api&utm_source=67a2fd52",
+   "posted": "2026-12-31T12:21:37Z",
+   "keyword_matched": "software developer in test",
+   "fit_score": 0,
+   "seniority": "senior",
+   "years_required": null,
+   "matched_skills": [],
+   "missing_required": [
+    "strategic consulting",
+    "change management",
+    "stakeholder management"
+   ],
+   "dealbreakers_hit": [],
+   "reason": "This is a Learning Consultant role focused on training strategy and change management rather than software development, which is outside your target field.",
+   "description": "Job DescriptionJob Description Learning Consultant Alternate/Related Job Titles: Learning Business Partner Learning Business Manager Learning Solutions Architect Location: Toronto, ON Onsite Flexibility: Hybrid 4 days in office Contract Details Position Type: Contract Contract Duration: 12 months (e",
    "description_source": "full posting",
    "source": "Adzuna",
    "outreach_note": "",
