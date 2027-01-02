@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T19:02:55+00:00",
+ "updated": "2027-01-02T01:32:20+00:00",
  "jobs": [
   {
    "date_found": "2027-01-01",
@@ -149,6 +149,39 @@
   },
   {
    "date_found": "2027-01-01",
+   "title": "IT - Application Developer / Engineer 2",
+   "company": "Mindlance",
+   "location": "Markham, York region",
+   "url": "https://www.adzuna.ca/details/6028767732?utm_medium=api&utm_source=67a2fd52",
+   "posted": "2027-01-01T18:15:26Z",
+   "keyword_matched": "Java developer",
+   "fit_score": 35,
+   "seniority": "intermediate",
+   "years_required": null,
+   "matched_skills": [
+    "Java",
+    "C# / ASP.NET",
+    "Python",
+    "SQL / PostgreSQL",
+    "REST APIs"
+   ],
+   "missing_required": [
+    "Computer architecture (CPU, memory hierarchy, cache)",
+    "Firmware & hardware architecture (x86/ARM)",
+    "Product security & industrial standards (TCG, NIST, FIPS)",
+    "Encryption & key management architecture"
+   ],
+   "dealbreakers_hit": [],
+   "reason": "While you match the Java, C#, and SQL stack, this intermediate role demands extensive experience and specialized knowledge in hardware architecture, firmware, and low-level product security.",
+   "description": "Job DescriptionJob DescriptionSoftware Development Engineer - THE ROLE: As a key member of our Business Enterprise Applications team with focus within our IT Global Operations & Supply Chain team, you will use your expert software engineering skills applied to managing product security. When you joi",
+   "description_source": "full posting",
+   "source": "Adzuna",
+   "outreach_note": "",
+   "outreach_subject": "",
+   "outreach_email": ""
+  },
+  {
+   "date_found": "2027-01-01",
    "title": "Software Analyst",
    "company": "LanceSoft Inc",
    "location": "Toronto, Ontario",
@@ -206,6 +239,125 @@
    "outreach_note": "",
    "outreach_subject": "",
    "outreach_email": ""
+  },
+  {
+   "date_found": "2027-01-01",
+   "title": "Programmer Analyst - C#/NET - Banking",
+   "company": "Tech Talent International",
+   "location": "Montréal, Québec",
+   "url": "https://www.adzuna.ca/details/6028479855?utm_medium=api&utm_source=67a2fd52",
+   "posted": "2027-01-01T12:18:40Z",
+   "keyword_matched": "C# developer",
+   "fit_score": 28,
+   "seniority": "intermediate",
+   "years_required": 3,
+   "matched_skills": [
+    "C# / ASP.NET",
+    "REST APIs",
+    "SQL / PostgreSQL",
+    "Git"
+   ],
+   "missing_required": [
+    "3-5+ years of .NET / C# development experience",
+    "2+ years of multithreading experience",
+    "MongoDB",
+    "MQ Series",
+    "Oracle",
+    "Experience working with financial products"
+   ],
+   "dealbreakers_hit": [],
+   "reason": "While your C# background and bilingualism align, the role requires at least 3 to 5 years of .NET experience, multithreading expertise, and banking domain knowledge.",
+   "description": "Job DescriptionJob Description Tech Talent International (SI) supplies technical talent to a variety of clients ranging from Fortune 100/500/1000 companies to small and mid-sized organizations in Canada/US and Europe. We currently have a role as a Programmer Analyst - C#/.NET - Banking with our larg",
+   "description_source": "full posting",
+   "source": "Adzuna",
+   "outreach_note": "",
+   "outreach_subject": "",
+   "outreach_email": ""
+  },
+  {
+   "date_found": "2027-01-01",
+   "title": "Software Tester",
+   "company": "Actalent",
+   "location": "Oakville, Halton",
+   "url": "https://www.adzuna.ca/details/6028479973?utm_medium=api&utm_source=67a2fd52",
+   "posted": "2027-01-01T12:18:46Z",
+   "keyword_matched": "test automation engineer",
+   "fit_score": 25,
+   "seniority": "intermediate",
+   "years_required": 4,
+   "matched_skills": [
+    "QA test automation",
+    "SQL",
+    "Regression Testing"
+   ],
+   "missing_required": [
+    "4-5 years of testing experience",
+    "Verification & Validation (V&V) Testing",
+    "Manual testing protocols"
+   ],
+   "dealbreakers_hit": [],
+   "reason": "The role requires 4-5 years of experience and is fully on-site in Oakville while you are based in Montreal.",
+   "description": "Job DescriptionJob Description Software Test Engineer Job Description Join a dynamic and expanding team dedicated to supporting neurological medical device projects. This role offers intermediate-level testers the opportunity to gain hands-on experience with integrated hardware and software systems,",
+   "description_source": "full posting",
+   "source": "Adzuna",
+   "outreach_note": "",
+   "outreach_subject": "",
+   "outreach_email": ""
+  },
+  {
+   "date_found": "2027-01-01",
+   "title": "Site Reliability Engineer",
+   "company": "Tecsys Inc.",
+   "location": "Montréal, Québec",
+   "url": "https://www.adzuna.ca/details/6026109657?utm_medium=api&utm_source=67a2fd52",
+   "posted": "2026-12-31T00:21:12Z",
+   "keyword_matched": "Java developer",
+   "fit_score": 20,
+   "seniority": "intermediate",
+   "years_required": null,
+   "matched_skills": [
+    "Java",
+    "Python",
+    "AWS"
+   ],
+   "missing_required": [
+    "Kubernetes",
+    "Terraform",
+    "Datadog",
+    "Site Reliability Engineering",
+    "CI/CD release automation",
+    "Incident management"
+   ],
+   "dealbreakers_hit": [],
+   "reason": "This is an SRE/DevOps position requiring deep experience with Kubernetes, Terraform, and incident command at scale, which falls outside your core software development and QA automation experience.",
+   "description": "Job DescriptionJob Description At Tecsys, the software we deliver keeps hospitals, pharmacies and distributors supplied with what they need, when they need it. Every role here connects to that outcome. Why This Role Matters As a Site Reliability Engineer, you will join our Network and Security Opera",
+   "description_source": "full posting",
+   "source": "Adzuna",
+   "outreach_note": "",
+   "outreach_subject": "",
+   "outreach_email": ""
+  },
+  {
+   "date_found": "2027-01-01",
+   "title": "Software Developer II",
+   "company": "LMI Technologies",
+   "location": "Burnaby, Greater Vancouver",
+   "url": "https://www.adzuna.ca/details/6026109577?utm_medium=api&utm_source=67a2fd52",
+   "posted": "2026-12-31T00:20:51Z",
+   "keyword_matched": "QA automation engineer",
+   "fit_score": 15,
+   "seniority": "senior",
+   "years_required": null,
+   "matched_skills": [],
+   "missing_required": [],
+   "dealbreakers_hit": [],
+   "reason": "Full posting requires 5+ years — filtered without AI.",
+   "description": "Job DescriptionJob Description This is your chance to be a key driver of LMI's GoPxL product platform. GoPxL is the next-generation platform behind the 3D sensors that are the \"eyes\" of industrial automation, and we have just built its core architecture. You'll be building new features, influencing ",
+   "description_source": "full posting",
+   "source": "Adzuna",
+   "outreach_note": null,
+   "outreach_subject": null,
+   "outreach_email": null
   },
   {
    "date_found": "2027-01-01",
